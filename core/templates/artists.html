@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+{% block title %}Artists — The Photo Project{% endblock %}
+
+{% block content %}
+<div id="artists-app">
+  <!-- Controls -->
+  <div class="mb-5 flex items-center gap-3 flex-wrap">
+    <input type="text" id="search" placeholder="Search by name, nationality, medium, era…"
+      autocomplete="off"
+      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-72 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
+    <div class="flex gap-1" id="review-filters">
+      <button data-f="all"        class="rf-btn active">All</button>
+      <button data-f="reviewed"   class="rf-btn">Reviewed</button>
+      <button data-f="unreviewed" class="rf-btn">Unreviewed</button>
+    </div>
+    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+  </div>
+
+  <!-- Grid -->
+  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading artists…</p>
+  </div>
+
+  <!-- Pagination -->
+  <div id="pager" class="mt-8 flex items-center gap-3 justify-center text-sm"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<style>
+  .rf-btn {
+    font-size: 0.75rem; padding: 0.2rem 0.75rem; border-radius: 0.25rem;
+    border: 1px solid #d6d3d1; color: #78716c; cursor: pointer; transition: all 0.1s;
+  }
+  .rf-btn:hover { background: #f5f5f4; }
+  .rf-btn.active { background: #1c1917; color: #fff; border-color: #1c1917; }
+  .artist-card { transition: border-color 0.1s, background 0.1s; }
+  .artist-card:hover { border-color: #a8a29e; }
+</style>
+
+<script>
+(function () {
+  const REVIEWED_KEY = 'photo_reviewed';
+  const PER_PAGE = 60;
+
+  let all = [], filtered = [], page = 0, reviewFilter = 'all', query = '';
+
+  /* ── localStorage helpers ── */
+  const getReviewed = () => {
+    try { return new Set(JSON.parse(localStorage.getItem(REVIEWED_KEY) || '[]')); }
+    catch { return new Set(); }
+  };
+  const saveReviewed = (s) => localStorage.setItem(REVIEWED_KEY, JSON.stringify([...s]));
+
+  window.toggleReview = function (id, e) {
+    e.preventDefault(); e.stopPropagation();
+    const r = getReviewed();
+    r.has(id) ? r.delete(id) : r.add(id);
+    saveReviewed(r);
+    render();
+  };
+
+  window.goPage = function (p) { page = p; renderGrid(); window.scrollTo(0, 0); };
+
+  /* ── Filtering ── */
+  function applyFilters() {
+    const q = query.toLowerCase();
+    const r = getReviewed();
+    filtered = all.filter(a => {
+      if (q) {
+        const hay = [a.name, a.nationality, a.era,
+          (a.medium || []).join(' '), a.why_matter,
+          (a.tags || []).join(' ')].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      if (reviewFilter === 'reviewed') return r.has(a.id);
+      if (reviewFilter === 'unreviewed') return !r.has(a.id);
+      return true;
+    });
+    page = 0;
+  }
+
+  /* ── HTML helpers ── */
+  const esc = s => s == null ? '' : String(s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  function cardHTML(a, r) {
+    const isR = r.has(a.id);
+    const life = [
+      a.birth_year || '',
+      a.death_year ? '–' + a.death_year : a.birth_year ? '–' : ''
+    ].join('');
+    const meta = [life, a.nationality, a.era].filter(Boolean).join(' · ');
+    return `
+      <div class="relative border rounded-md p-4 bg-white artist-card
+                  ${isR ? 'border-green-400 bg-green-50' : 'border-stone-200'}">
+        <a href="/artists/${a.id}/" class="block pr-8 focus:outline-none">
+          <h3 class="serif text-lg leading-snug">${esc(a.name)}</h3>
+          ${meta ? `<p class="text-xs text-stone-400 mt-0.5">${esc(meta)}</p>` : ''}
+          ${(a.medium || []).length ? `<p class="text-xs text-stone-600 mt-1">${esc(a.medium.join(', '))}</p>` : ''}
+          ${a.why_matter ? `<p class="text-sm text-stone-700 mt-2 line-clamp-3">${esc(a.why_matter)}</p>` : ''}
+          ${(a.tags || []).length ? `<div class="mt-2 flex flex-wrap gap-1">
+            ${a.tags.slice(0, 4).map(t => `<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">${esc(t)}</span>`).join('')}
+          </div>` : ''}
+        </a>
+        <button onclick="toggleReview('${esc(a.id)}', event)"
+          title="${isR ? 'Remove review mark' : 'Mark as reviewed'}"
+          class="absolute top-3 right-3 w-6 h-6 rounded border-2 flex items-center justify-center text-xs
+                 ${isR ? 'bg-green-500 border-green-500 text-white' : 'border-stone-300 hover:border-stone-500'}">
+          ${isR ? '✓' : ''}
+        </button>
+      </div>`;
+  }
+
+  /* ── Render ── */
+  function renderGrid() {
+    const r = getReviewed();
+    const total = filtered.length;
+    const start = page * PER_PAGE;
+    const slice = filtered.slice(start, start + PER_PAGE);
+    const totalPages = Math.ceil(total / PER_PAGE);
+
+    document.getElementById('count').textContent =
+      `${total.toLocaleString()} of ${all.length.toLocaleString()} · ${r.size} reviewed`;
+
+    const grid = document.getElementById('grid');
+    grid.innerHTML = slice.length
+      ? slice.map(a => cardHTML(a, r)).join('')
+      : '<p class="text-stone-400 text-sm col-span-full py-12 text-center">No artists match.</p>';
+
+    const pager = document.getElementById('pager');
+    if (totalPages <= 1) { pager.innerHTML = ''; return; }
+    pager.innerHTML = `
+      ${page > 0 ? `<button onclick="goPage(${page - 1})" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">← Prev</button>` : ''}
+      <span class="text-stone-400">Page ${page + 1} of ${totalPages}</span>
+      ${page < totalPages - 1 ? `<button onclick="goPage(${page + 1})" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">Next →</button>` : ''}`;
+  }
+
+  function render() { applyFilters(); renderGrid(); }
+
+  /* ── Event wiring ── */
+  let timer;
+  document.getElementById('search').addEventListener('input', e => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { query = e.target.value; render(); }, 180);
+  });
+
+  document.querySelectorAll('.rf-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      reviewFilter = btn.dataset.f;
+      document.querySelectorAll('.rf-btn').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+  });
+
+  /* ── Load data ── */
+  fetch('/api/artists/?slim=1')
+    .then(r => r.json())
+    .then(data => {
+      all = data.items.sort((a, b) => a.name.localeCompare(b.name));
+      render();
+      document.getElementById('footer-count').textContent =
+        `${all.length.toLocaleString()} artists`;
+    })
+    .catch(() => {
+      document.getElementById('grid').innerHTML =
+        '<p class="text-red-500 text-sm col-span-full py-12 text-center">Failed to load. Is the server running?</p>';
+    });
+})();
+</script>
+{% endblock %}

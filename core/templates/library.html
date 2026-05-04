@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% block title %}Library — The Photo Project{% endblock %}
+
+{% block content %}
+<div id="lib-app">
+  <div class="mb-5 flex items-center gap-3 flex-wrap">
+    <input type="text" id="search" placeholder="Search title, author, notes…"
+      autocomplete="off"
+      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-72 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
+    <div class="flex gap-1" id="type-filter">
+      <button data-f="all"     class="lf-btn active">All</button>
+      <button data-f="book"    class="lf-btn">Books</button>
+      <button data-f="essay"   class="lf-btn">Essays</button>
+      <button data-f="journal" class="lf-btn">Journals</button>
+    </div>
+    <div class="flex gap-1 ml-2" id="status-filter">
+      <button data-s="all"       class="sf-btn active">All status</button>
+      <button data-s="read"      class="sf-btn">Read</button>
+      <button data-s="reading"   class="sf-btn">Reading</button>
+      <button data-s="unread"    class="sf-btn">Unread</button>
+    </div>
+    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+  </div>
+
+  <div id="list" class="space-y-3">
+    <p class="text-stone-400 text-sm py-12 text-center">Loading library…</p>
+  </div>
+</div>
+
+<!-- Detail modal -->
+<div id="detail-overlay" class="hidden fixed inset-0 bg-black/40 z-30 flex items-start justify-center pt-16 px-4" onclick="closeDetail(event)">
+  <div id="detail-panel"
+       class="bg-white rounded-lg shadow-xl max-w-2xl w-full max-h-[80vh] overflow-y-auto p-8 relative"
+       onclick="event.stopPropagation()">
+    <button onclick="closeDetail()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-700 text-xl leading-none">×</button>
+    <div id="detail-body"></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<style>
+  .lf-btn, .sf-btn {
+    font-size: 0.75rem; padding: 0.2rem 0.75rem; border-radius: 0.25rem;
+    border: 1px solid #d6d3d1; color: #78716c; cursor: pointer; transition: all 0.1s;
+  }
+  .lf-btn:hover, .sf-btn:hover { background: #f5f5f4; }
+  .lf-btn.active, .sf-btn.active { background: #1c1917; color: #fff; border-color: #1c1917; }
+  .status-pill {
+    display: inline-block; font-size: 0.65rem; padding: 0.1rem 0.5rem;
+    border-radius: 9999px; font-weight: 500;
+  }
+</style>
+
+<script>
+(function () {
+  const STATUS_COLORS = {
+    unread: 'bg-stone-200 text-stone-600',
+    reading: 'bg-amber-200 text-amber-900',
+    read: 'bg-emerald-200 text-emerald-900',
+    reference: 'bg-sky-200 text-sky-900',
+    abandoned: 'bg-rose-200 text-rose-900',
+  };
+
+  let all = [], typeFilter = 'all', statusFilter = 'all', query = '';
+
+  const esc = s => s == null ? '' : String(s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  function statusPill(s) {
+    const cls = STATUS_COLORS[s] || 'bg-stone-100 text-stone-500';
+    return `<span class="status-pill ${cls}">${esc(s)}</span>`;
+  }
+
+  function applyFilters() {
+    const q = query.toLowerCase();
+    return all.filter(l => {
+      if (q) {
+        const hay = [l.title, (l.authors || []).join(' '), l.description,
+          l.notes, (l.tags || []).join(' ')].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      if (typeFilter !== 'all' && l.type !== typeFilter) return false;
+      if (statusFilter !== 'all' && l.reading_status !== statusFilter) return false;
+      return true;
+    });
+  }
+
+  function render() {
+    const filtered = applyFilters();
+    document.getElementById('count').textContent =
+      `${filtered.length} of ${all.length}`;
+
+    const list = document.getElementById('list');
+    if (!filtered.length) {
+      list.innerHTML = '<p class="text-stone-400 text-sm py-12 text-center">No items match.</p>';
+      return;
+    }
+
+    list.innerHTML = filtered.map(l => `
+      <article id="${esc(l.id)}"
+               onclick="openDetail('${esc(l.id)}')"
+               class="border border-stone-200 rounded-md bg-white p-4 flex gap-4 cursor-pointer hover:border-stone-400 transition group">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-start justify-between gap-2 flex-wrap">
+            <h3 class="serif text-base font-medium leading-snug group-hover:underline">${esc(l.title)}</h3>
+            <div class="flex gap-1.5 shrink-0">
+              ${statusPill(l.reading_status)}
+              ${l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : ''}
+            </div>
+          </div>
+          <p class="text-xs text-stone-400 mt-0.5">
+            ${l.authors ? esc(l.authors.join(', ')) : ''}
+            ${l.year ? ` · ${l.year}` : ''}
+            ${l.publisher ? ` · ${esc(l.publisher)}` : ''}
+          </p>
+          ${l.description ? `<p class="text-sm text-stone-600 mt-2 line-clamp-2">${esc(l.description)}</p>` : ''}
+          ${l.notes ? `<p class="text-xs text-stone-400 italic mt-1 line-clamp-1">"${esc(l.notes)}"</p>` : ''}
+        </div>
+      </article>`).join('');
+
+    // Scroll to hash if present
+    const hash = location.hash.slice(1);
+    if (hash) {
+      const el = document.getElementById(hash);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'center' }), 100);
+    }
+  }
+
+  /* ── Detail panel ── */
+  const litMap = {};
+  window.openDetail = function (id) {
+    const l = litMap[id]; if (!l) return;
+    const body = document.getElementById('detail-body');
+    body.innerHTML = `
+      <h2 class="serif text-2xl leading-snug">${esc(l.title)}</h2>
+      <p class="text-sm text-stone-500 mt-1">
+        ${l.authors ? esc(l.authors.join(', ')) : ''}
+        ${l.year ? ` · ${l.year}` : ''}
+        ${l.publisher ? ` · ${esc(l.publisher)}` : ''}
+      </p>
+      <div class="flex gap-1.5 mt-2">${statusPill(l.reading_status)}
+        ${l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : ''}
+      </div>
+      ${l.description ? `<p class="text-sm text-stone-700 mt-4 leading-relaxed">${esc(l.description)}</p>` : ''}
+      ${l.notes ? `<blockquote class="mt-4 border-l-2 border-stone-300 pl-3 text-sm serif italic text-stone-600">${esc(l.notes)}</blockquote>` : ''}
+      ${l.isbn ? `<p class="text-xs text-stone-400 mt-4">ISBN: ${esc(l.isbn)}</p>` : ''}
+      ${l.pdf_path ? `<p class="mt-4"><a href="/${esc(l.pdf_path)}" target="_blank" class="text-sm underline text-stone-600 hover:text-stone-900">Open PDF ↗</a></p>` : ''}
+    `;
+    history.replaceState(null, '', '#' + id);
+    document.getElementById('detail-overlay').classList.remove('hidden');
+  };
+
+  window.closeDetail = function (e) {
+    if (e && e.target !== document.getElementById('detail-overlay')) return;
+    document.getElementById('detail-overlay').classList.add('hidden');
+    history.replaceState(null, '', location.pathname);
+  };
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.getElementById('detail-overlay').classList.add('hidden');
+      history.replaceState(null, '', location.pathname);
+    }
+  });
+
+  /* ── Filter wiring ── */
+  let timer;
+  document.getElementById('search').addEventListener('input', e => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { query = e.target.value; render(); }, 180);
+  });
+
+  document.querySelectorAll('.lf-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      typeFilter = btn.dataset.f;
+      document.querySelectorAll('.lf-btn').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+  });
+
+  document.querySelectorAll('.sf-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      statusFilter = btn.dataset.s;
+      document.querySelectorAll('.sf-btn').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+  });
+
+  /* ── Load ── */
+  fetch('/api/literature/')
+    .then(r => r.json())
+    .then(data => {
+      all = data.items.sort((a, b) => (a.year || 9999) - (b.year || 9999));
+      all.forEach(l => litMap[l.id] = l);
+      render();
+      document.getElementById('footer-count').textContent =
+        `${all.length} items in library`;
+    })
+    .catch(() => {
+      document.getElementById('list').innerHTML =
+        '<p class="text-red-500 text-sm py-12 text-center">Failed to load. Is the server running?</p>';
+    });
+})();
+</script>
+{% endblock %}

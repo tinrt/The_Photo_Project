@@ -71,23 +71,7 @@
       "mentioned_artist_ids": ["walker-evans"],
       "tags": ["theory", "moma", "exhibition-catalog", "canonical"],
       "notes": ""
-    },
-    {
-      "id": "dyer-2005-ongoing-moment",
-      "created_at": "2026-05-03T12:00:00Z",
-      "updated_at": "2026-05-03T12:00:00Z",
-      "title": "The Ongoing Moment",
-      "authors": ["Geoff Dyer"],
-      "year": 2005,
-      "type": "book",
-      "description": "Dyer traces recurring motifs (hats, hands, blind men, benches) across the work of canonical photographers, building a non-linear history of the medium.",
-      "reading_status": "read",
-      "publisher": "Pantheon",
-      "isbn": "9780375422157",
-      "subject_artist_ids": [],
-      "mentioned_artist_ids": ["walker-evans", "diane-arbus", "stephen-shore"],
-      "tags": ["essay", "criticism", "history"],
-      "notes": ""
     }
-  ]
+  ],
+  "updated_at": "2026-05-04T03:01:36Z"
 }

@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Galleries — The Photo Project{% endblock %}
+
+{% block content %}
+<div id="gal-app">
+  <div class="mb-5 flex items-center gap-3">
+    <input type="text" id="search" placeholder="Search galleries…"
+      autocomplete="off"
+      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
+    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+  </div>
+
+  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading galleries…</p>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+  let all = [], query = '';
+
+  const esc = s => s == null ? '' : String(s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+  function render() {
+    const q = query.toLowerCase();
+    const filtered = all.filter(g => {
+      if (!q) return true;
+      const hay = [g.name, (g.focus_areas||[]).join(' '),
+        g.location?.city, g.location?.neighborhood,
+        g.visit_notes].join(' ').toLowerCase();
+      return hay.includes(q);
+    });
+
+    document.getElementById('count').textContent = `${filtered.length} galleries`;
+    const grid = document.getElementById('grid');
+
+    if (!filtered.length) {
+      grid.innerHTML = '<p class="text-stone-400 text-sm col-span-full py-12 text-center">No galleries match.</p>';
+      return;
+    }
+
+    grid.innerHTML = filtered.map(g => `
+      <a href="/galleries/${esc(g.id)}/"
+         class="block border border-stone-200 rounded-md bg-white p-5 hover:border-stone-400 transition group">
+        <h3 class="serif text-lg leading-snug group-hover:underline">${esc(g.name)}</h3>
+        ${g.location ? `<p class="text-xs text-stone-400 mt-0.5">${esc(g.location.neighborhood)}, ${esc(g.location.city)}</p>` : ''}
+        ${(g.focus_areas||[]).length ? `
+          <div class="mt-2 flex flex-wrap gap-1">
+            ${g.focus_areas.map(f=>`<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">${esc(f)}</span>`).join('')}
+          </div>` : ''}
+        ${g.hours ? `<p class="text-xs text-stone-400 mt-2">${esc(g.hours)}</p>` : ''}
+        ${g.url ? `<p class="text-xs mt-2"><span class="text-stone-400 underline">${esc(g.url.replace(/^https?:\/\//, ''))}</span></p>` : ''}
+      </a>`).join('');
+  }
+
+  let timer;
+  document.getElementById('search').addEventListener('input', e => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { query = e.target.value; render(); }, 180);
+  });
+
+  fetch('/api/galleries/')
+    .then(r => r.json())
+    .then(data => {
+      all = data.items.sort((a,b) => a.name.localeCompare(b.name));
+      render();
+      document.getElementById('footer-count').textContent = `${all.length} galleries`;
+    })
+    .catch(() => {
+      document.getElementById('grid').innerHTML =
+        '<p class="text-red-500 text-sm col-span-full py-12 text-center">Failed to load galleries.</p>';
+    });
+})();
+</script>
+{% endblock %}

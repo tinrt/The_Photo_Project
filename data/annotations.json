@@ -15,19 +15,7 @@
       "related_gallery_ids": [],
       "tags": ["arbus", "ethics-of-looking"],
       "notes": ""
-    },
-    {
-      "id": "note-barthes-1980-punctum-001",
-      "created_at": "2026-05-03T12:00:00Z",
-      "updated_at": "2026-05-03T12:00:00Z",
-      "literature_id": "barthes-1980-camera-lucida",
-      "locator": "Part I, section 10",
-      "quote": "The second element [the punctum] will break (or punctuate) the studium. This time it is not I who seek it out (as I invest the field of the studium with my sovereign consciousness), it is this element which rises from the scene, shoots out of it like an arrow, and pierces me.",
-      "commentary": "The image-as-arrow figure keeps mattering. It still describes what's missing from most academic photography writing.",
-      "related_artist_ids": [],
-      "related_gallery_ids": [],
-      "tags": ["theory", "punctum"],
-      "notes": ""
     }
-  ]
+  ],
+  "updated_at": "2026-05-04T03:01:36Z"
 }

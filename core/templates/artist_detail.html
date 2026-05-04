@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+{% block title %}{{ artist.name }} — The Photo Project{% endblock %}
+
+{% block content %}
+<div class="max-w-3xl mx-auto">
+
+  <!-- Back + review -->
+  <div class="mb-5 flex items-center justify-between flex-wrap gap-2">
+    <a href="/artists/" class="text-sm text-stone-400 hover:text-stone-700 hover:underline">← All artists</a>
+    <button id="review-btn" onclick="toggleReview()" class="flex items-center gap-1.5 text-sm px-3 py-1.5 rounded border-2 transition">
+      <span id="review-icon">○</span>
+      <span id="review-label">Mark as reviewed</span>
+    </button>
+  </div>
+
+  <!-- Header -->
+  <h1 class="serif text-4xl leading-tight">{{ artist.name }}</h1>
+  <p class="text-sm text-stone-500 mt-1.5">
+    {% if artist.birth_year %}{{ artist.birth_year }}{% endif %}
+    {% if artist.death_year %}–{{ artist.death_year }}{% elif artist.birth_year %} (living){% endif %}
+    {% if artist.nationality %} · {{ artist.nationality }}{% endif %}
+    {% if artist.era %} · {{ artist.era }}{% endif %}
+  </p>
+
+  {% if artist.medium %}
+  <p class="text-sm text-stone-600 mt-1">{{ artist.medium|join:", " }}</p>
+  {% endif %}
+
+  {% if artist.tags %}
+  <div class="mt-2 flex flex-wrap gap-1">
+    {% for tag in artist.tags %}
+    <span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">{{ tag }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if artist.why_matter %}
+  <p class="serif text-base text-stone-800 mt-5 leading-relaxed">{{ artist.why_matter }}</p>
+  {% endif %}
+
+  {% if artist.notes %}
+  <p class="text-sm text-stone-500 italic mt-3 leading-relaxed">{{ artist.notes }}</p>
+  {% endif %}
+
+  <!-- Key works -->
+  {% if artist.key_works %}
+  <section class="mt-8">
+    <p class="section-title">Key works</p>
+    <ul class="space-y-2 text-sm">
+      {% for w in artist.key_works %}
+      <li class="flex items-baseline gap-2 flex-wrap">
+        <span class="font-medium">{{ w.title }}</span>
+        {% if w.year %}<span class="text-stone-400">{{ w.year }}</span>{% endif %}
+        {% if w.url %}<a href="{{ w.url }}" target="_blank" rel="noopener" class="text-stone-400 underline hover:text-stone-700">↗ link</a>{% endif %}
+        {% if w.notes %}<span class="text-stone-400 italic">— {{ w.notes }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- External links -->
+  {% if artist.external_links %}
+  <section class="mt-8">
+    <p class="section-title">External links</p>
+    <ul class="space-y-1 text-sm">
+      {% for link in artist.external_links %}
+      <li><a href="{{ link.url }}" target="_blank" rel="noopener" class="underline text-stone-700 hover:text-stone-900">{{ link.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- In the library -->
+  {% if related_lit %}
+  <section class="mt-8">
+    <p class="section-title">In the library</p>
+    <ul class="space-y-2 text-sm">
+      {% for l in related_lit %}
+      <li class="flex items-baseline gap-2 flex-wrap">
+        <a href="/library/#{{ l.id }}" class="hover:underline text-left">
+          {{ l.title }}
+          <span class="text-stone-400">— {% if l.authors %}{{ l.authors.0 }}{% endif %}{% if l.year %}, {{ l.year }}{% endif %}</span>
+        </a>
+        {% if artist.id in l.subject_artist_ids %}
+          <span class="text-xs text-stone-400 border border-stone-200 rounded px-1">about</span>
+        {% else %}
+          <span class="text-xs text-stone-400">mentions</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- Shown at -->
+  {% if related_gal %}
+  <section class="mt-8">
+    <p class="section-title">Shown at</p>
+    <ul class="space-y-1.5 text-sm">
+      {% for g in related_gal %}
+      <li>
+        <a href="/galleries/{{ g.id }}/" class="hover:underline">{{ g.name }}</a>
+        {% if g.location %}
+        <span class="text-stone-400 text-xs ml-2">{{ g.location.neighborhood }}, {{ g.location.city }}</span>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- Events -->
+  {% if related_evt %}
+  <section class="mt-8">
+    <p class="section-title">Events</p>
+    <ul class="space-y-1.5 text-sm">
+      {% for e in related_evt %}
+      <li>
+        <a href="/calendar/#{{ e.id }}" class="hover:underline">{{ e.title }}</a>
+        <span class="text-stone-400"> — {{ e.date_fmt }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <!-- Annotations / passages -->
+  {% if related_ann %}
+  <section class="mt-8">
+    <p class="section-title">Passages mentioning this artist</p>
+    <div class="space-y-4">
+      {% for a in related_ann %}
+      <blockquote class="border-l-2 border-stone-300 pl-4">
+        <p class="serif text-stone-800 text-sm leading-relaxed">"{{ a.quote }}"</p>
+        <p class="text-xs text-stone-400 mt-1">— {{ a.lit_title }}{% if a.locator %}, {{ a.locator }}{% endif %}</p>
+        {% if a.commentary %}
+        <p class="text-sm italic text-stone-500 mt-1">{{ a.commentary }}</p>
+        {% endif %}
+      </blockquote>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+  const KEY = 'photo_reviewed';
+  const id = '{{ artist.id }}';
+
+  function getSet() {
+    try { return new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); }
+    catch { return new Set(); }
+  }
+
+  function updateBtn() {
+    const isR = getSet().has(id);
+    const btn = document.getElementById('review-btn');
+    document.getElementById('review-icon').textContent = isR ? '✓' : '○';
+    document.getElementById('review-label').textContent = isR ? 'Reviewed' : 'Mark as reviewed';
+    btn.className = `flex items-center gap-1.5 text-sm px-3 py-1.5 rounded border-2 transition
+      ${isR ? 'bg-green-500 border-green-500 text-white' : 'border-stone-300 hover:border-stone-500 text-stone-600'}`;
+  }
+
+  window.toggleReview = function () {
+    const r = getSet();
+    r.has(id) ? r.delete(id) : r.add(id);
+    localStorage.setItem(KEY, JSON.stringify([...r]));
+    updateBtn();
+  };
+
+  updateBtn();
+})();
+</script>
+{% endblock %}

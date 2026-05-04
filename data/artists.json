@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.1",
   "module": "artists",
-  "updated_at": "2026-05-04T20:00:32Z",
+  "updated_at": "2026-05-04T22:21:45Z",
   "items": [
     {
       "id": "acacia-johnson",
@@ -6085,18 +6085,39 @@
     {
       "id": "aaron-blum",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Aaron Blum",
-      "birth_year": null,
+      "birth_year": 1983,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Pittsburgh-based photographer and eighth-generation Scots-Irish Appalachian whose film-based work explores identity, memory, and the landscapes of West Virginia and the region. MFA from Syracuse University (where he received the Humanities Center Fellowship). Work in the permanent collections of the Haggerty Museum of Art and the Museum of Fine Arts Houston. Featured by CNN, BBC, LensCulture, and Fraction Magazine.",
+      "key_works": [
+        {
+          "title": "Born and Raised",
+          "year": 2013,
+          "url": null,
+          "notes": "LensCulture; explores Appalachian identity through landscape and cultural markers"
+        },
+        {
+          "title": "The Prevailing Winds of Hills and Heritage",
+          "year": 2017,
+          "url": null,
+          "notes": "Lenscratch; continuation of his Appalachian documentary project"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.aaronblumphotography.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -7309,18 +7330,43 @@
     {
       "id": "adama-kouyat",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Adama Kouyaté",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1928,
+      "death_year": 2020,
+      "nationality": "Malian",
+      "era": "mid-century",
+      "medium": [
+        "portrait photography",
+        "studio photography"
+      ],
+      "why_matter": "Pioneer of West African studio photography who established a network of portrait studios across Mali, Burkina Faso, and Ivory Coast during the postcolonial era. His Rolleiflex studio portraits of everyday Malian life — made at Photo Hall Kati (1949) and his landmark Photo Hall d'Union in Ségou (1969) — document the optimism and social transformation following Mali's independence. A contemporary of Malick Sidibé and Seydou Keïta in the tradition of West African studio portraiture.",
+      "key_works": [
+        {
+          "title": "Photo Hall Kati portraits",
+          "year": 1965,
+          "url": null,
+          "notes": "Rolleiflex studio portraits documenting Malian society in the era of independence; opened 1949"
+        },
+        {
+          "title": "Photo Hall d'Union",
+          "year": 1969,
+          "url": null,
+          "notes": "Ségou, Mali; his most celebrated studio, inaugurated 1969"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adama_Kouyat%C3%A9"
+        },
+        {
+          "label": "Gallery Fifty One",
+          "url": "https://www.gallery51.com/artist/adama-kouyate/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -7435,18 +7481,45 @@
     {
       "id": "akintunde-akinleye",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Akintunde Akinleye",
-      "birth_year": null,
+      "birth_year": 1971,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Nigerian",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Lagos-based Nigerian photojournalist and the first Nigerian photographer to receive the World Press Photo prize (2007), for his image of a pipeline explosion in Lagos that killed hundreds. Former Reuters correspondent for West Africa (2006–2018). National Geographic All Roads Award (2007). Work published in Time, Vogue, and the New York Times. Four Prix Pictet nominations for his projects on the Niger Delta. Currently pursuing a PhD in anthropology at Carleton University, Ottawa, focusing on visual culture and representation.",
+      "key_works": [
+        {
+          "title": "Lagos Pipeline Explosion",
+          "year": 2006,
+          "url": null,
+          "notes": "World Press Photo prize winner 2007; photograph of the aftermath of a Lagos pipeline explosion that killed over 200 people"
+        },
+        {
+          "title": "Delta: A Vanishing Wetland",
+          "year": null,
+          "url": null,
+          "notes": "Prix Pictet nominated series documenting environmental destruction in the Niger Delta"
+        },
+        {
+          "title": "Makoko: Life on Stilt",
+          "year": null,
+          "url": null,
+          "notes": "Prix Pictet nominated series documenting the floating slum community of Makoko, Lagos"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akintunde_Akinleye"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -7489,18 +7562,33 @@
     {
       "id": "aisha-augiekuta",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Aisha Augie-Kuta",
-      "birth_year": null,
+      "birth_year": 1980,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Nigerian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "portrait photography"
+      ],
+      "why_matter": "Abuja-based Nigerian photographer, filmmaker, and cultural administrator. Co-founder of Photowagon, Nigeria's pioneering photography collective (2009). UNICEF High-Level Women Advocate for Education focusing on girls and young women. Current Director-General of the Centre for Black and African Arts and Culture (CBAAC). The Future Awards Creative Artist of the Year (2011). British Council 'Through-My-Eyes' award winner (2014). Her work spans documentary, fashion, and aerial photography.",
+      "key_works": [
+        {
+          "title": "Alternative Evil",
+          "year": 2014,
+          "url": null,
+          "notes": "Her debut solo photographic exhibition"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aisha_Augie-Kuta"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -7795,18 +7883,49 @@
     {
       "id": "adetona-omokanye",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Adetona Omokanye",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Nigerian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Lagos and Toronto-based Nigerian visual storyteller and first Nigerian to receive Getty Images/Verizon Media's Creative Bursary (2019). LensCulture Summer Open Award winner (2022) for 'Spiritually Fashionable' — digital collages exploring Egúngún costumery and contemporary couture. Documented the 2020 #EndSARS protests against police brutality in Nigeria for Bloomberg, Wall Street Journal, Time, and The Guardian. World Food Programme, Global Citizen, and Eater editorial contributor.",
+      "key_works": [
+        {
+          "title": "Beyond 4ft-10 Inches",
+          "year": 2019,
+          "url": null,
+          "notes": "Project deconstructing socio-cultural stereotypes of dwarfism in Nigerian media and advertising; Getty Images/Verizon Creative Bursary third-place winner"
+        },
+        {
+          "title": "Spiritually Fashionable",
+          "year": 2022,
+          "url": null,
+          "notes": "Digital collages exploring the intersection of Egúngún masquerade costumery and contemporary haute couture; LensCulture Summer Open Award winner"
+        },
+        {
+          "title": "#EndSARS",
+          "year": 2020,
+          "url": null,
+          "notes": "Documentation of the 2020 Nigerian protests against police brutality; published in Time, The Guardian, BuzzFeed News, and GQ"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adetona_Omokanye"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.adetonaomokanye.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -8767,18 +8886,43 @@
     {
       "id": "ala-kheir",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:21:45Z",
       "name": "Ala Kheir",
-      "birth_year": null,
+      "birth_year": 1985,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Sudanese",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Nyala-born Sudanese photographer, cinematographer, and co-founder of the Sudanese Photographers Group (Khartoum, 2009). Founder of The Other Vision (TOV), a photography platform providing education, training, and mentorship to young Sudanese photographers. Pioneered the archiving and restoration of historic Sudanese photographic heritage. World Press Photo jury member from Africa (2022). Work published in The Guardian and Brownbook. Featured in the book The Journey (2020), profiling 17 contemporary African photographers.",
+      "key_works": [
+        {
+          "title": "Khartoum Landscapes",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing documentary work on the social and urban landscapes of Khartoum and South Darfur"
+        },
+        {
+          "title": "Sudanese Photography Archive",
+          "year": null,
+          "url": null,
+          "notes": "Research and restoration project preserving the work of historic Sudanese photographers including Elsharif and Abbas Habiballah"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ala_Kheir"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.alakheir.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -9865,18 +10009,33 @@
     {
       "id": "alaa-almarjani",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:21:45Z",
       "name": "Alaa Al-Marjani",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Iraqi",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Najaf-born Iraqi photojournalist currently working for Reuters, covering Iraq and the wider Middle East. His photographs have appeared in the New York Times, Daily Mail, and El País. Helped bring the World Press Photo exhibition to Iraq for the first time (2019). His career began at age 10 when his father gave him a toy camera upon returning from Hajj — a foundational encounter he has frequently described as determining his life's work.",
+      "key_works": [
+        {
+          "title": "Iraq for Reuters",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing photojournalism coverage of Iraq and the Middle East for Reuters wire service"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alaa_Al-Marjani"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -12655,18 +12814,37 @@
     {
       "id": "aino-kannisto",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Aino Kannisto",
-      "birth_year": null,
+      "birth_year": 1973,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Finnish",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "conceptual photography"
+      ],
+      "why_matter": "Espoo-born Helsinki-based photographer known for staged, psychologically charged self-portraits in which she is simultaneously protagonist and photographer. MA in Photography from the University of Art and Design Helsinki (2001). Her work explores emotional states, inner life, and fictional narrative through meticulous staging of costume, props, and setting. Influenced by Nan Goldin, Diane Arbus, Sally Mann, and Francesca Woodman. Work held in the Finnish National Gallery.",
+      "key_works": [
+        {
+          "title": "Untitled series",
+          "year": 2005,
+          "url": null,
+          "notes": "Staged self-portraits depicting fragile psychological states; exhibited at The Finnish Museum of Photography and The Cable Factory, Helsinki"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Artsy",
+          "url": "https://www.artsy.net/artist/aino-kannisto"
+        },
+        {
+          "label": "Persons Projects",
+          "url": "https://www.personsprojects.com/artists/aino-kannisto"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -13861,18 +14039,50 @@
     {
       "id": "adolf-de-meyer",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Adolf de Meyer",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1868,
+      "death_year": 1946,
+      "nationality": "French",
+      "era": "early",
+      "medium": [
+        "fashion photography",
+        "pictorialist photography",
+        "portrait photography"
+      ],
+      "why_matter": "Fashion photography's first great pioneer and the inventor of the modern fashion photograph. Vogue's first full-time staff photographer (1914–1921), then Harper's Bazaar (1921–1932). Before de Meyer, fashion was represented through drawings; his soft-focus, elegant pictorialist photographs established the visual language of fashion imagery. Member of Alfred Stieglitz's Photo-Secession and the British Linked Ring. Renowned portraitist of Vaslav Nijinsky and the Ballets Russes. His later Pictorialist style was seen as outmoded by the 1930s; he died in Hollywood virtually unknown.",
+      "key_works": [
+        {
+          "title": "Vogue Fashion Studies",
+          "year": 1921,
+          "url": null,
+          "notes": "1914–1921; pioneering fashion photographs for Vogue that established the conventions of fashion photography"
+        },
+        {
+          "title": "Nijinsky / Ballets Russes portraits",
+          "year": 1912,
+          "url": null,
+          "notes": "Definitive photographic portraits of Vaslav Nijinsky and the Ballets Russes in Paris and London"
+        },
+        {
+          "title": "Harper's Bazaar work",
+          "year": 1932,
+          "url": null,
+          "notes": "1921–1932; continued fashion and celebrity portraiture for Harper's Bazaar in Paris"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adolph_de_Meyer"
+        },
+        {
+          "label": "ICP",
+          "url": "https://www.icp.org/browse/archive/constituents/adolf-de-meyer"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -15211,18 +15421,43 @@
     {
       "id": "adolfo-farsari",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Adolfo Farsari",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1841,
+      "death_year": 1898,
+      "nationality": "Italian",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "portrait photography"
+      ],
+      "why_matter": "Italian-born photographer based in Yokohama who became the preeminent Western photographer of Meiji-era Japan. His studio A. Farsari & Co. (the last major foreign-owned studio in Japan) set the benchmark for Japanese photography through its exacting technical standards and exquisite hand-colored prints of landscapes, portraits, and traditional life. His 'Yokohama Souvenir' photographs — sold to foreign visitors and residents — shaped how the Western world visualized Japan in the late 19th century. Work held at the Museum of Fine Arts Boston and Harvard's Early Photography of Japan collection.",
+      "key_works": [
+        {
+          "title": "Yokohama Souvenir Albums",
+          "year": 1890,
+          "url": null,
+          "notes": "Hand-colored albumen prints of Japanese landscapes, portraits, and customs sold through A. Farsari & Co., Yokohama"
+        },
+        {
+          "title": "Views of Japan",
+          "year": 1886,
+          "url": null,
+          "notes": "Comprehensive documentation of Meiji Japan including Fuji, temples, geisha, and samurai culture"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adolfo_Farsari"
+        },
+        {
+          "label": "Harvard Early Photography of Japan",
+          "url": "https://curiosity.lib.harvard.edu/early-photography-of-japan/feature/japanese-tourist-photography"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -19963,18 +20198,49 @@
     {
       "id": "adam-fuss",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Adam Fuss",
-      "birth_year": null,
+      "birth_year": 1961,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "British",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "experimental photography"
+      ],
+      "why_matter": "London-born, New York-based photographer who abandoned modern photographic technology to work almost exclusively with pinhole cameras, daguerreotypes, and photograms — cameraless images made by placing objects directly on light-sensitive paper. His color photograms of babies floating in shallow water, snakes, and christening gowns are among the most iconic photographic images of the 1990s. Work held at MoMA, the Met, the Whitney, and SFMOMA.",
+      "key_works": [
+        {
+          "title": "Babies",
+          "year": 1990,
+          "url": null,
+          "notes": "Color photograms of infants floating in shallow water on unexposed photo paper; his breakthrough series"
+        },
+        {
+          "title": "My Ghost",
+          "year": 2002,
+          "url": null,
+          "notes": "Cheim & Read; photograms of Victorian christening gowns"
+        },
+        {
+          "title": "Invocation",
+          "year": 1992,
+          "url": null,
+          "notes": "Pinhole photographs of smoke and light"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adam_Fuss"
+        },
+        {
+          "label": "Fraenkel Gallery",
+          "url": "https://fraenkelgallery.com/artists/adam-fuss"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -25111,18 +25377,49 @@
     {
       "id": "a-aubrey-bodine",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "A. Aubrey Bodine",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1906,
+      "death_year": 1970,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "pictorialist photography",
+        "photojournalism"
+      ],
+      "why_matter": "Baltimore Sun chief photographer for nearly 50 years (1923–1970) and one of the finest pictorialists of the 20th century. Known for his romantic, manipulated images of the Chesapeake Bay, its watermen, and Maryland's landscapes. Named Fellow of the National Press Photographers Association (1953). His darkroom craft — dodging, burning, scraping negatives — placed him in the tradition of Stieglitz and Steichen.",
+      "key_works": [
+        {
+          "title": "Chesapeake Bay and Tidewater",
+          "year": 1954,
+          "url": null,
+          "notes": "Bodine's signature series documenting the watermen and landscapes of the Chesapeake Bay region"
+        },
+        {
+          "title": "My Maryland",
+          "year": 1952,
+          "url": null,
+          "notes": "Pictorialist study of Maryland life and landscape"
+        },
+        {
+          "title": "Baltimore Pictorialist",
+          "year": 1970,
+          "url": null,
+          "notes": "Posthumous retrospective of his career at the Baltimore Sun"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/A._Aubrey_Bodine"
+        },
+        {
+          "label": "Official website",
+          "url": "https://aaubreybodine.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -26479,18 +26776,36 @@
     {
       "id": "aim-dupont",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Aimé Dupont",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1839,
+      "death_year": 1900,
+      "nationality": "Belgian",
+      "era": "early",
+      "medium": [
+        "portrait photography"
+      ],
+      "why_matter": "Belgian-born photographer and sculptor who became the official photographer for the Metropolitan Opera in New York, producing the definitive portrait archive of the opera world's greatest 19th-century performers. Son of a Belgian photographer, trained in Paris at Maison Walery, then established his studio at 574 Fifth Avenue, Midtown Manhattan (1886). Like his contemporary Napoleon Sarony, renowned for his ability to minimize subjects' shortcomings through the use of perspective and lighting. His Aimé Dupont Studio name continued as a portrait studio under his wife Etta until the 1950s.",
+      "key_works": [
+        {
+          "title": "Metropolitan Opera Portraits",
+          "year": 1895,
+          "url": null,
+          "notes": "Official photographic record of Metropolitan Opera performers including opera singers, conductors, and stage personalities, 1886–1900"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aim%C3%A9_Dupont"
+        },
+        {
+          "label": "Broadway Photographs",
+          "url": "https://broadway.library.sc.edu/node/736.html"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -26965,18 +27280,38 @@
     {
       "id": "adrienne-french",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Adrienne French",
-      "birth_year": null,
+      "birth_year": 1987,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography"
+      ],
+      "why_matter": "Akron-born fine art photographer specializing in urban landscape, trained at Ringling College of Art and Design (Sarasota). Granddaughter of artist Ray H. French. Her work — working in both black-and-white and color — reveals abstract beauty in overlooked urban environments. Exhibited at the Halcyon Art Gallery (Indiana) and Kenneth Paul Lesko Gallery (Cleveland).",
+      "key_works": [
+        {
+          "title": "Abstractions",
+          "year": 2011,
+          "url": null,
+          "notes": "Halcyon Art Gallery, Terre Haute; black-and-white and color urban abstractions"
+        },
+        {
+          "title": "Chronos Chrysalis",
+          "year": 2013,
+          "url": null,
+          "notes": "Kenneth Paul Lesko Gallery, Cleveland; abstract photographs revealing beauty in the urban environment"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adrienne_French"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -27685,18 +28020,33 @@
     {
       "id": "adelaide-hanscom",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Adelaide Hanscom",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1875,
+      "death_year": 1931,
+      "nationality": "American",
+      "era": "early",
+      "medium": [
+        "pictorialist photography",
+        "fine art photography"
+      ],
+      "why_matter": "Oregon-born San Francisco pictorialist photographer and Associate Member of Alfred Stieglitz's Photo-Secession. Pioneer of illustrated photography books — her 1905 photographic illustrations of Omar Khayyam's Rubaiyat were among the first to use photography as literary illustration, winning a silver medal at the Liverpool Exposition. Her San Francisco studio and all her negatives were destroyed in the 1906 earthquake, after which she relocated to Seattle. Her manipulated, painterly glass-plate prints represent the height of West Coast Photo-Secessionism.",
+      "key_works": [
+        {
+          "title": "The Rubaiyat of Omar Khayyam",
+          "year": 1905,
+          "url": null,
+          "notes": "Photographic illustrations of Khayyam's verse using allegorical tableaux in ancient costume; reprinted in multiple editions through 1922; silver medal at Liverpool Exposition"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adelaide_Hanscom_Leeson"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -30179,18 +30529,49 @@
     {
       "id": "abelardo-morell",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Abelardo Morell",
-      "birth_year": null,
+      "birth_year": 1948,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "conceptual photography"
+      ],
+      "why_matter": "Havana-born, Boston-based photographer and Yale MFA graduate (1981) celebrated for transforming entire rooms into camera obscuras — projecting the outside world onto interior walls and photographing the results. Long-time professor at Massachusetts College of Art. His tent camera invention, which projects landscapes onto the ground's surface, extended the technique outdoors. Work held at MoMA, the Getty, the Art Institute of Chicago.",
+      "key_works": [
+        {
+          "title": "Camera Obscura",
+          "year": 2004,
+          "url": null,
+          "notes": "Bulfinch Press; his signature series of room-sized camera obscura photographs begun in 1991"
+        },
+        {
+          "title": "The Universe Next Door",
+          "year": 2013,
+          "url": null,
+          "notes": "Getty Center exhibition retrospective spanning his full body of work"
+        },
+        {
+          "title": "Tent Camera",
+          "year": 2010,
+          "url": null,
+          "notes": "Portable camera obscura invention projecting landscape images onto the ground below"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abelardo_Morell"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.abelardomorell.net/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -31745,18 +32126,49 @@
     {
       "id": "addison-n-scurlock",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Addison N. Scurlock",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1883,
+      "death_year": 1964,
+      "nationality": "American",
+      "era": "early",
+      "medium": [
+        "portrait photography",
+        "documentary photography"
+      ],
+      "why_matter": "Washington DC's preeminent Black portrait photographer for over half a century. Founder of the Scurlock Photographic Studio on U Street (1911) — the heart of Black Washington — and official photographer of Howard University for decades. His portraits of African American leaders, celebrities, and ordinary citizens form an essential archive of Black life in Washington DC. Photographed Booker T. Washington, W.E.B. Du Bois, Marian Anderson's 1939 Lincoln Memorial concert, Mary McLeod Bethune, and generations of Howard University graduates.",
+      "key_works": [
+        {
+          "title": "Scurlock Studio Portraits",
+          "year": 1950,
+          "url": null,
+          "notes": "1911–1964; comprehensive photographic archive of Black Washington DC life held at the Smithsonian National Museum of American History"
+        },
+        {
+          "title": "Marian Anderson at the Lincoln Memorial",
+          "year": 1939,
+          "url": null,
+          "notes": "Documentation of Anderson's landmark concert before 75,000 people after being barred from Constitution Hall"
+        },
+        {
+          "title": "Picturing the Promise",
+          "year": 1993,
+          "url": null,
+          "notes": "Smithsonian Books; retrospective of the Scurlock Studio legacy"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Addison_N._Scurlock"
+        },
+        {
+          "label": "National Gallery of Art",
+          "url": "https://www.nga.gov/stories/articles/washington-dc-through-scurlock-lens"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -31925,18 +32337,49 @@
     {
       "id": "accra-shepp",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Accra Shepp",
-      "birth_year": null,
+      "birth_year": 1962,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "conceptual photography"
+      ],
+      "why_matter": "New York-based photo-based artist and son of jazz saxophonist Archie Shepp. BA from Princeton (Art History and Studio Art), MFA from School of Visual Arts. Work held at MoMA, the Art Institute of Chicago, and the Victoria and Albert Museum. Known for his unique process transforming preserved tobacco leaves and indigenous plants into photoreactive materials, and for his decade-long project documenting all 40 islands in New York City's five boroughs with a large-format camera.",
+      "key_works": [
+        {
+          "title": "The Islands of New York",
+          "year": 2018,
+          "url": null,
+          "notes": "Queens Museum; decade-long large-format survey of all 40 islands in NYC's five boroughs"
+        },
+        {
+          "title": "Occupy Wall Street",
+          "year": 2012,
+          "url": null,
+          "notes": "2011–2012; sustained photographic documentation of the Occupy Wall Street demonstrations in Zuccotti Park"
+        },
+        {
+          "title": "Dissent, Discontent, and Action: Pictures of US",
+          "year": null,
+          "url": null,
+          "notes": "Spencer Museum of Art; survey of his politically engaged photographic work"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Accra_Shepp"
+        },
+        {
+          "label": "Steven Kasher Gallery",
+          "url": "https://www.stevenkasher.com/artists/accra-shepp"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -34445,18 +34888,50 @@
     {
       "id": "adam-ferguson",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Adam Ferguson",
-      "birth_year": null,
+      "birth_year": 1978,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Australian",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography",
+        "portrait photography"
+      ],
+      "why_matter": "Sydney-born, New York-based documentary photographer who rose to prominence with his sustained coverage of the US war in Afghanistan (2009). World Photography Organization Photographer of the Year 2022 for his collaborative portrait series with migrants on the US-Mexico border. PDN Photographer of the Year 2018. World Press Photo award winner. Commissioned work has appeared on numerous Time covers and in the New York Times Magazine, The New Yorker, Vanity Fair, and National Geographic.",
+      "key_works": [
+        {
+          "title": "Migrantes",
+          "year": 2022,
+          "url": null,
+          "notes": "World Photography Organization Photographer of the Year 2022; collaborative portraits with migrants on the US-Mexico border"
+        },
+        {
+          "title": "Afghanistan",
+          "year": 2012,
+          "url": null,
+          "notes": "2009–2012; sustained survey of the US-led war in Afghanistan and its civilian impact"
+        },
+        {
+          "title": "Silent Wind, Roaring Sky",
+          "year": null,
+          "url": null,
+          "notes": "Long-term project documenting contemporary life in the Australian Outback — rural rituals, Aboriginal connection to Country, and climate change"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adam_Ferguson_(photographer)"
+        },
+        {
+          "label": "Official website",
+          "url": "https://adamfergusonstudio.com/home"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -35291,18 +35766,49 @@
     {
       "id": "adriana-lestido",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Adriana Lestido",
-      "birth_year": null,
+      "birth_year": 1955,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Argentine",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Buenos Aires-born photographer and Argentina's most internationally recognized woman photographer. Hasselblad Award (1991). Guggenheim Fellow (1995) — the first Argentine woman photographer to receive the award. Mother Jones Foundation Award winner. Photojournalist for Argentine newspapers 1980–1995, then turned to long-term personal projects documenting women in prison, mother-daughter relationships, and female intimacy. Work held at the Museo Nacional de Bellas Artes (Buenos Aires), MFA Houston, Bibliothèque nationale de France, and the Hasselblad Center.",
+      "key_works": [
+        {
+          "title": "Mujeres presas (Women Prisoners)",
+          "year": 2001,
+          "url": null,
+          "notes": "Long-term documentary project inside Argentine women's prisons; published 2001 and 2008"
+        },
+        {
+          "title": "Madres e hijas (Mothers and Daughters)",
+          "year": 2003,
+          "url": null,
+          "notes": "Intimate black-and-white portraits exploring the mother-daughter relationship"
+        },
+        {
+          "title": "Lo Que Se Ve",
+          "year": 2012,
+          "url": null,
+          "notes": "Retrospective survey exhibited at Centro Cultural Recoleta, Buenos Aires"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adriana_Lestido"
+        },
+        {
+          "label": "Official website",
+          "url": "http://www.adrianalestido.com.ar/en/bio.php"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -36996,18 +37502,51 @@
     {
       "id": "agns-varda",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Agnès Varda",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1928,
+      "death_year": 2019,
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "film"
+      ],
+      "why_matter": "Belgian-born French filmmaker, artist, and photographer whose 1954 debut film La Pointe Courte is considered the first film of the French Nouvelle Vague — predating Truffaut and Godard. The only woman filmmaker to emerge from the New Wave and a co-founder of the movement. Trained as a photographer at the École des Beaux-Arts before turning to cinema. Her photographic sensibility — what she called 'cinécriture' — defined her approach across more than 50 films. Honorary Palme d'Or at Cannes (2015), Academy Honorary Award (2017).",
+      "key_works": [
+        {
+          "title": "La Pointe Courte",
+          "year": 1954,
+          "url": null,
+          "notes": "Her debut film, widely considered the first film of the French New Wave"
+        },
+        {
+          "title": "Cléo from 5 to 7",
+          "year": 1962,
+          "url": null,
+          "notes": "Landmark New Wave feature; a real-time portrait of a woman awaiting medical results in Paris"
+        },
+        {
+          "title": "The Gleaners and I",
+          "year": 2000,
+          "url": null,
+          "notes": "Pioneering DV documentary on food waste and gleaning across France"
+        },
+        {
+          "title": "Faces Places",
+          "year": 2017,
+          "url": null,
+          "notes": "Collaboration with artist JR; Academy Award nominee for Best Documentary"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agn%C3%A8s_Varda"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -40146,18 +40685,55 @@
     {
       "id": "adam-bartos",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Adam Bartos",
-      "birth_year": null,
+      "birth_year": 1953,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "New York-based photographer, cinematographer, and filmmaker whose color photographs examine 20th-century utopian idealism — from the aging modernist architecture of the United Nations headquarters to the remnants of the Soviet space program. Cinematographer for Mira Nair's 2001 HBO documentary The Laughing Club of India. Work held at MoMA, the Whitney, SFMOMA, and the J. Paul Getty Museum.",
+      "key_works": [
+        {
+          "title": "International Territory",
+          "year": 1994,
+          "url": null,
+          "notes": "Verso; photographs of the aging UN headquarters in New York and the idealism it embodies"
+        },
+        {
+          "title": "Kosmos",
+          "year": 2001,
+          "url": null,
+          "notes": "Princeton Architectural Press; photographs inside the Russian space program at Star City"
+        },
+        {
+          "title": "Boulevard",
+          "year": 2005,
+          "url": null,
+          "notes": "Steidldangin; a dialogue between the boulevards of Paris and Los Angeles"
+        },
+        {
+          "title": "Darkroom",
+          "year": 2012,
+          "url": null,
+          "notes": "Steidldangin; photographic study of darkroom spaces"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "MoMA",
+          "url": "https://www.moma.org/artists/7688"
+        },
+        {
+          "label": "Official website",
+          "url": "https://adambartos.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -40218,18 +40794,33 @@
     {
       "id": "abhishek-basak",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Abhishek Basak",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Indian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "travel photography"
+      ],
+      "why_matter": "Kolkata-based travel and documentary photographer whose work has been published in National Geographic, The Guardian, and Outlook Traveller. Winner of the One Eyeland Photography Award 2024, the first Indian photographer to receive this honor. Has exhibited in over 130 countries and accumulated more than 3,000 awards in national and international competitions.",
+      "key_works": [
+        {
+          "title": "Gajan Festival at Kandi",
+          "year": null,
+          "url": null,
+          "notes": "Photo story documenting the traditional Gajan festival in West Bengal"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://abhishekbasak.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -41928,18 +42519,45 @@
     {
       "id": "adolphe-braun",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Adolphe Braun",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1812,
+      "death_year": 1877,
+      "nationality": "French",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "One of the most influential French photographers of the 19th century and founder of Braun et Cie — one of photography's first industrial-scale studios. Began his photographic career making floral studies as design aids for Alsatian textile manufacturers; his Fleurs photographiées (1855) became an international success. By the 1860s his studio was producing thousands of stereoscopic Alpine landscapes and reproducing Old Master paintings photographically — a practice that helped establish the discipline of art history. Work held at the J. Paul Getty Museum and the RISD Museum.",
+      "key_works": [
+        {
+          "title": "Fleurs photographiées",
+          "year": 1855,
+          "url": null,
+          "notes": "Album of over 300 photographs of flowers originally made as textile design aids; published in multiple editions"
+        },
+        {
+          "title": "Alpine Landscapes",
+          "year": 1870,
+          "url": null,
+          "notes": "Thousands of stereoscopic and large-format photographs of the Alps of France, Germany, Switzerland, and Italy produced by Braun et Cie"
+        },
+        {
+          "title": "Old Master Reproductions",
+          "year": 1875,
+          "url": null,
+          "notes": "Systematic photographic reproduction of European museum paintings, advancing the study of art history"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adolphe_Braun"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -46878,18 +47496,33 @@
     {
       "id": "adriana-ferrarese",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Adriana Ferrarese",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Italian documentary filmmaker and photographer based in Paris. Graduate of La Fémis (France's leading film school) and founder of the production company CERESA FILMS. Her photography — made with vintage lenses on an older digital camera — finds tension and strangeness in overlooked everyday spaces. Work has gained recognition through international competitions and exhibitions since 2020.",
+      "key_works": [
+        {
+          "title": "Back to La Défense",
+          "year": null,
+          "url": null,
+          "notes": "Series exploring the urban landscape and human presence in Paris's La Défense district"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "All About Photo",
+          "url": "https://www.all-about-photo.com/photographers/photographer/1940/adriana-ferrarese"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -49758,18 +50391,33 @@
     {
       "id": "alan-henriksen",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:21:45Z",
       "name": "Alan Henriksen",
-      "birth_year": null,
+      "birth_year": 1949,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "landscape photography"
+      ],
+      "why_matter": "Queens-born, Long Island-based fine art photographer who began photographing at age 9 and was mentored by Ansel Adams after a letter and photographs led to a correspondence and workshop attendance (1967–1970). Career software engineer at Agfa-Gevaert (1974–1983) who maintained a serious parallel practice in photography. Work published in LensWork, Black & White Photography (UK), and On Landscape. Represented by the Alan Klotz Gallery, New York (2012–2022).",
+      "key_works": [
+        {
+          "title": "Contrapuntal Vision",
+          "year": 2010,
+          "url": null,
+          "notes": "Series combining acute visual clarity with emotional impressionism"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.alanhenriksen.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -52962,18 +53610,43 @@
     {
       "id": "alain-laboile",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:21:45Z",
       "name": "Alain Laboile",
-      "birth_year": null,
+      "birth_year": 1968,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Bordeaux-born self-taught photographer whose lyrical, timeless black-and-white documentation of his six children growing up in rural southwest France has made him one of the most celebrated contemporary photographers of childhood. Came to photography in 2004 while making a portfolio for his sculpture work; a passion for macro photography evolved into an all-consuming study of his family's daily life. 32 prints entered the French Museum of Photography collection (2014). Global Peace Award (2019).",
+      "key_works": [
+        {
+          "title": "La Famille",
+          "year": 2013,
+          "url": null,
+          "notes": "His signature ongoing project documenting his six children's childhood in rural southwest France"
+        },
+        {
+          "title": "La Dispute",
+          "year": 2019,
+          "url": null,
+          "notes": "Les Arènes; photobook awarded the Global Peace Award 2019 and the HiP Youth Photo Book prize"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alain_Laboile"
+        },
+        {
+          "label": "Official website",
+          "url": "https://laboile.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -60108,18 +60781,43 @@
     {
       "id": "achille-quinet",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:06:56Z",
       "name": "Achille Quinet",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1831,
+      "death_year": 1900,
+      "nationality": "French",
+      "era": "early",
+      "medium": [
+        "landscape photography",
+        "documentary photography"
+      ],
+      "why_matter": "19th-century French photographer best known for landscape and figure studies made around Barbizon and the Forest of Fontainebleau — photographs intended as reference aids for painters working in the Barbizon tradition. Also documented Parisian monuments, architecture, and made a series of views of Italy. Member of the Société Française de Photographie (1876–1894). Work held at the Musée d'Orsay and the J. Paul Getty Museum.",
+      "key_works": [
+        {
+          "title": "Etudes d'Après Nature",
+          "year": 1877,
+          "url": null,
+          "notes": "Series of albumen prints of the Forest of Fontainebleau and Barbizon landscapes; deposited at the Bibliothèque Nationale in 1868, 1875, and 1877"
+        },
+        {
+          "title": "Paris Monuments",
+          "year": 1875,
+          "url": null,
+          "notes": "Documentation of Parisian monuments and architecture from his studio at 320 rue St Honoré"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Getty Museum",
+          "url": "https://www.getty.edu/art/collection/artists/2206/achille-quinet-french-1831-1900"
+        },
+        {
+          "label": "Musée d'Orsay",
+          "url": "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/achille-quinet-23251"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -62268,36 +62966,88 @@
     {
       "id": "aindreas-scholz",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:13:36Z",
       "name": "Aindreas Scholz",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "German",
+      "era": "contemporary",
+      "medium": [
+        "experimental photography",
+        "fine art photography"
+      ],
+      "why_matter": "London-based German-Irish photographer whose work uses cameraless and ecological photographic processes — collaborating with sunlight, seawater, rain, plant matter, and contaminated soils to physically imprint the photographic surface. Trained at Technological University Dublin and Goldsmiths College, London (under Turner Prize-winners Elizabeth Price and Mark Leckey). His climate-adapted works function as material traces of environmental damage. Supported by Arts Council England and the Paul Mellon Centre. Represented by In-Dependance gallery.",
+      "key_works": [
+        {
+          "title": "We Are Making a New World",
+          "year": null,
+          "url": null,
+          "notes": "Futures Photography; cameraless photographs documenting landscapes affected by war, pollution, and climate crisis"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://aindreasscholz.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "alain-schroeder",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:21:45Z",
       "name": "Alain Schroeder",
-      "birth_year": null,
+      "birth_year": 1955,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Belgian",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Belgian photojournalist and founder of Reporters photo agency, Brussels (1989) — one of Belgium's leading photo agencies. After 15 years as a sports photographer he turned to global documentary work, covering stories across Asia, Africa, and Europe. Two World Press Photo 1st Prizes (2020, Saving Orangutans). Travel Photographer of the Year (TPOTY) with 'Living for Death' and 'Kushti'. World Press Photo 1st Prize Sport Stories (Kid Jockeys). Work held at MoMA, the Metropolitan Museum of Art, the Tate Gallery, National Portrait Gallery (London and Washington DC), and the Bibliothèque nationale de France.",
+      "key_works": [
+        {
+          "title": "Saving Orangutans",
+          "year": 2020,
+          "url": null,
+          "notes": "World Press Photo 1st Prize winner (2020); documents orangutan rescue and rehabilitation in Borneo"
+        },
+        {
+          "title": "Kid Jockeys",
+          "year": null,
+          "url": null,
+          "notes": "World Press Photo 1st Prize Sport Stories; documents child jockeys in Indonesia"
+        },
+        {
+          "title": "Living for Death",
+          "year": null,
+          "url": null,
+          "notes": "TPOTY award-winning series on death rituals and funerary traditions"
+        },
+        {
+          "title": "Who Will Save the Rohingya",
+          "year": null,
+          "url": null,
+          "notes": "Nikon Japan award-winning documentation of the Rohingya refugee crisis"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "World Press Photo",
+          "url": "https://www.worldpressphoto.org/alain-schroeder"
+        },
+        {
+          "label": "Portfolio",
+          "url": "https://alainschroeder.myportfolio.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -64122,18 +64872,39 @@
     {
       "id": "aga-szydlik",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:11:43Z",
       "name": "Aga Szydlik",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Polish",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "travel photography"
+      ],
+      "why_matter": "Poland-born, US-based cultural and documentary photographer and molecular biologist whose work focuses on endangered and indigenous cultures, traditional rituals, and conservation. Has worked with NGOs across Southeast Asia, Africa, and beyond. Julia Margaret Cameron Award winner (2019, 2020), reFocus Awards (2023), Monovision Award (2022), IPA (2015). Published internationally in documentary and travel contexts.",
+      "key_works": [
+        {
+          "title": "Muay Thai",
+          "year": null,
+          "url": null,
+          "notes": "Fight photography documenting Thailand's traditional martial art; her entry point into professional photography"
+        },
+        {
+          "title": "Indigenous Cultures Documentation",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing series documenting endangered cultures, tribal rituals, and indigenous heritage sites across Asia and Africa"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://agalphotography.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -65040,18 +65811,45 @@
     {
       "id": "ada-trillo",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T22:09:13Z",
       "name": "Ada Trillo",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "New York-based queer first-generation Mexican-American photographer whose work merges documentary and fine art to explore migration, identity, and human rights. Raised crossing the Bridge of the Americas daily between Juárez and El Paso. Guggenheim Fellow (2024). Pew Center for Arts & Heritage Fellow (2022). Female in Focus Award winner (2020). Work held at the Library of Congress, Philadelphia Museum of Art, Museum of Fine Arts Houston, and Cleveland Museum of Art. Published in The Guardian, Vogue, Smithsonian Magazine, and Mother Jones.",
+      "key_works": [
+        {
+          "title": "How Did I Get Here?",
+          "year": 2017,
+          "url": null,
+          "notes": "2014–2017; documentary portraits of sex workers living in the brothels of Juárez, Mexico"
+        },
+        {
+          "title": "La Caravana Del Diablo",
+          "year": 2021,
+          "url": null,
+          "notes": "Komma; monograph documenting seven years traveling with Central American refugees and migrants to the US–Mexico border"
+        },
+        {
+          "title": "La Luz de La Libertad",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing project documenting LGBTQ refugees seeking asylum in the United States"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.adatrillo.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },

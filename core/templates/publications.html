@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Publications — The Photo Project{% endblock %}
+
+{% block content %}
+<div id="pub-app">
+  <div class="mb-5 flex items-center gap-3 flex-wrap">
+    <input type="text" id="search" placeholder="Search publications…"
+      autocomplete="off"
+      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
+    <div class="flex gap-1" id="status-filter">
+      <button data-s="all"       class="pf-btn active">All</button>
+      <button data-s="suggested" class="pf-btn">Suggested</button>
+      <button data-s="added"     class="pf-btn">Added</button>
+      <button data-s="dismissed" class="pf-btn">Dismissed</button>
+    </div>
+    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+  </div>
+
+  <div id="list" class="space-y-3">
+    <p class="text-stone-400 text-sm py-12 text-center">Loading publications…</p>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<style>
+  .pf-btn { font-size:0.75rem; padding:0.2rem 0.75rem; border-radius:0.25rem; border:1px solid #d6d3d1; color:#78716c; cursor:pointer; transition:all 0.1s; }
+  .pf-btn:hover { background:#f5f5f4; }
+  .pf-btn.active { background:#1c1917; color:#fff; border-color:#1c1917; }
+</style>
+
+<script>
+(function () {
+  const STATUS_COLORS = {
+    suggested: 'bg-stone-200 text-stone-600',
+    added:     'bg-emerald-200 text-emerald-900',
+    dismissed: 'bg-stone-100 text-stone-400',
+  };
+
+  let all = [], statusFilter = 'all', query = '';
+
+  const esc = s => s == null ? '' : String(s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+  function render() {
+    const q = query.toLowerCase();
+    const filtered = all.filter(p => {
+      if (q) {
+        const hay = [p.title, (p.authors||[]).join(' '), p.description,
+          p.why_suggested].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      if (statusFilter !== 'all' && p.status !== statusFilter) return false;
+      return true;
+    });
+
+    document.getElementById('count').textContent = `${filtered.length} of ${all.length}`;
+    const list = document.getElementById('list');
+
+    if (!filtered.length) {
+      list.innerHTML = '<p class="text-stone-400 text-sm py-12 text-center">No publications match.</p>';
+      return;
+    }
+
+    list.innerHTML = filtered.map(p => {
+      const cls = STATUS_COLORS[p.status] || 'bg-stone-100 text-stone-500';
+      return `
+        <article class="border border-stone-200 rounded-md bg-white p-4">
+          <div class="flex items-start justify-between gap-2 flex-wrap">
+            <h3 class="serif text-base font-medium">${esc(p.title)}</h3>
+            <span class="inline-block text-xs px-2 py-0.5 rounded-full font-medium ${cls} shrink-0">${esc(p.status)}</span>
+          </div>
+          ${p.authors ? `<p class="text-xs text-stone-400 mt-0.5">${esc(p.authors.join(', '))}${p.year ? ' · ' + p.year : ''}</p>` : ''}
+          ${p.description ? `<p class="text-sm text-stone-600 mt-2">${esc(p.description)}</p>` : ''}
+          ${p.why_suggested ? `<p class="text-sm italic text-stone-500 mt-1">${esc(p.why_suggested)}</p>` : ''}
+          ${p.source_url ? `<p class="mt-2"><a href="${esc(p.source_url)}" target="_blank" class="text-xs underline text-stone-500 hover:text-stone-800">Source ↗</a></p>` : ''}
+        </article>`;
+    }).join('');
+  }
+
+  let timer;
+  document.getElementById('search').addEventListener('input', e => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { query = e.target.value; render(); }, 180);
+  });
+
+  document.querySelectorAll('.pf-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      statusFilter = btn.dataset.s;
+      document.querySelectorAll('.pf-btn').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+  });
+
+  fetch('/api/publications/')
+    .then(r => r.json())
+    .then(data => {
+      all = data.items;
+      render();
+      document.getElementById('footer-count').textContent = `${all.length} suggestions`;
+    })
+    .catch(() => {
+      document.getElementById('list').innerHTML =
+        '<p class="text-red-500 text-sm py-12 text-center">Failed to load publications.</p>';
+    });
+})();
+</script>
+{% endblock %}

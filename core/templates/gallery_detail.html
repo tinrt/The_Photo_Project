@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}{{ gallery.name }} — The Photo Project{% endblock %}
+
+{% block content %}
+<div class="max-w-3xl mx-auto">
+
+  <div class="mb-5">
+    <a href="/galleries/" class="text-sm text-stone-400 hover:text-stone-700 hover:underline">← All galleries</a>
+  </div>
+
+  <h1 class="serif text-4xl leading-tight">{{ gallery.name }}</h1>
+
+  {% if gallery.location %}
+  <p class="text-sm text-stone-500 mt-1.5">
+    {{ gallery.location.address }}{% if gallery.location.address %}, {% endif %}
+    {{ gallery.location.neighborhood }}, {{ gallery.location.city }}
+  </p>
+  {% endif %}
+
+  {% if gallery.url %}
+  <p class="mt-2"><a href="{{ gallery.url }}" target="_blank" rel="noopener" class="text-sm underline text-stone-600 hover:text-stone-900">{{ gallery.url }} ↗</a></p>
+  {% endif %}
+
+  {% if gallery.hours %}
+  <p class="text-sm text-stone-500 mt-1">{{ gallery.hours }}</p>
+  {% endif %}
+
+  {% if gallery.focus_areas %}
+  <div class="mt-3 flex flex-wrap gap-1">
+    {% for f in gallery.focus_areas %}
+    <span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">{{ f }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if gallery.visit_notes %}
+  <p class="text-sm text-stone-500 italic mt-4">{{ gallery.visit_notes }}</p>
+  {% endif %}
+
+  {% if gallery_events %}
+  <section class="mt-8">
+    <p class="section-title">Events</p>
+    <ul class="space-y-2 text-sm">
+      {% for e in gallery_events %}
+      <li>
+        <a href="/calendar/#{{ e.id }}" class="hover:underline">{{ e.title }}</a>
+        <span class="text-stone-400"> — {{ e.date_fmt }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if shown_artists %}
+  <section class="mt-8">
+    <p class="section-title">Artists shown here</p>
+    <ul class="space-y-1 text-sm columns-2">
+      {% for a in shown_artists %}
+      <li><a href="/artists/{{ a.id }}/" class="hover:underline">{{ a.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if gallery.visit_log %}
+  <section class="mt-8">
+    <p class="section-title">Visit log</p>
+    <ul class="space-y-2 text-sm">
+      {% for v in gallery.visit_log %}
+      <li>
+        <span class="text-stone-400">{{ v.date }}</span>
+        {% if v.note %} — {{ v.note }}{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+</div>
+{% endblock %}
