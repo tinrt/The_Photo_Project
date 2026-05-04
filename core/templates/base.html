@@ -9,6 +9,41 @@
     .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Hoefler Text', Georgia, serif; }
     .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .section-title { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #a8a29e; margin-bottom: 0.5rem; }
+
+    /* PDF viewer */
+    #pdf-overlay {
+      display: none;
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(0,0,0,0.88);
+      flex-direction: column;
+    }
+    #pdf-overlay.open { display: flex; }
+    #pdf-toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding: 0.6rem 1rem;
+      background: #1c1917; border-bottom: 1px solid #44403c;
+      flex-shrink: 0;
+    }
+    #pdf-title {
+      font-family: 'Iowan Old Style', Georgia, serif;
+      color: #e7e5e4; font-size: 0.95rem;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      flex: 1; min-width: 0;
+    }
+    #pdf-toolbar a, #pdf-toolbar button {
+      font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;
+      color: #a8a29e; padding: 0.25rem 0.6rem; border-radius: 0.25rem;
+      border: 1px solid #57534e;
+      background: transparent; cursor: pointer; text-decoration: none;
+      transition: background 0.1s, color 0.1s;
+    }
+    #pdf-toolbar a:hover, #pdf-toolbar button:hover {
+      background: #44403c; color: #e7e5e4;
+    }
+    #pdf-frame {
+      flex: 1; width: 100%; border: none;
+      background: #525659;
+    }
   </style>
 </head>
 <body class="bg-stone-50 text-stone-900 antialiased min-h-screen flex flex-col">
@@ -38,10 +73,52 @@
 
   <footer class="border-t border-stone-200 mt-8">
     <div class="max-w-7xl mx-auto px-6 py-5 text-xs text-stone-400 flex items-center justify-between">
-      <span>The Photo Project · research archive</span>
+      <span>The Photo Project &middot; research archive</span>
       <span id="footer-count" class="tabular-nums"></span>
     </div>
   </footer>
+
+  <!-- PDF Viewer overlay (available on every page) -->
+  <div id="pdf-overlay" role="dialog" aria-modal="true" aria-label="PDF viewer">
+    <div id="pdf-toolbar">
+      <span id="pdf-title"></span>
+      <a id="pdf-newtab" href="#" target="_blank" rel="noopener">Open in new tab &#x2197;</a>
+      <button id="pdf-close" onclick="closePdf()">Close &nbsp;<kbd style="opacity:0.5;font-size:0.65rem">Esc</kbd></button>
+    </div>
+    <iframe id="pdf-frame" title="PDF viewer" src="about:blank"></iframe>
+  </div>
+
+  <!-- Global PDF viewer JS -->
+  <script>
+    function openPdf(url, title) {
+      if (url && !url.startsWith('/') && !url.startsWith('http')) {
+        url = '/' + url;
+      }
+      document.getElementById('pdf-title').textContent = title || 'Document';
+      document.getElementById('pdf-newtab').href = url;
+      document.getElementById('pdf-frame').src = url;
+      document.getElementById('pdf-overlay').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePdf() {
+      document.getElementById('pdf-overlay').classList.remove('open');
+      document.getElementById('pdf-frame').src = 'about:blank';
+      document.getElementById('pdf-newtab').href = '#';
+      document.getElementById('pdf-title').textContent = '';
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.getElementById('pdf-overlay').classList.contains('open')) {
+        closePdf();
+      }
+    });
+
+    document.getElementById('pdf-overlay').addEventListener('click', function (e) {
+      if (e.target === this) closePdf();
+    });
+  </script>
 
   {% block scripts %}{% endblock %}
 </body>

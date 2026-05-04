@@ -12,12 +12,16 @@ urlpatterns = [
     path('galleries/<str:gallery_id>/',   views.gallery_detail,    name='gallery_detail'),
     path('publications/',                 views.publications_view, name='publications'),
 
+    # ── PDF serving ────────────────────────────────────────
+    path('pdfs/<path:rest>',      views.serve_pdf, {'prefix': 'pdfs'},      name='serve_pdf'),
+    path('gathering/<path:rest>', views.serve_pdf, {'prefix': 'gathering'}, name='serve_gathering'),
+
     # ── JSON API ───────────────────────────────────────────
-    path('api/artists/',                          views.api_artists,        name='api_artists'),
-    path('api/artists/<str:artist_id>/',          views.api_artist_detail,  name='api_artist_detail'),
-    path('api/literature/',                       views.api_literature,     name='api_literature'),
-    path('api/events/',                           views.api_events,         name='api_events'),
-    path('api/galleries/',                        views.api_galleries,      name='api_galleries'),
-    path('api/publications/',                     views.api_publications,   name='api_publications'),
-    path('api/annotations/',                      views.api_annotations,    name='api_annotations'),
+    path('api/artists/',                  views.api_artists,       name='api_artists'),
+    path('api/artists/<str:artist_id>/',  views.api_artist_detail, name='api_artist_detail'),
+    path('api/literature/',               views.api_literature,    name='api_literature'),
+    path('api/events/',                   views.api_events,        name='api_events'),
+    path('api/galleries/',                views.api_galleries,     name='api_galleries'),
+    path('api/publications/',             views.api_publications,  name='api_publications'),
+    path('api/annotations/',              views.api_annotations,   name='api_annotations'),
 ]

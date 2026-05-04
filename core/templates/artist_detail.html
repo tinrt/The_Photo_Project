@@ -87,6 +87,12 @@
         {% else %}
           <span class="text-xs text-stone-400">mentions</span>
         {% endif %}
+        {% if l.pdf_path %}
+          <button onclick="openPdf('/{{ l.pdf_path }}', '{{ l.title|escapejs }}')"
+            class="text-xs px-1.5 py-0.5 border border-stone-300 text-stone-500 rounded hover:bg-stone-100 transition">
+            PDF
+          </button>
+        {% endif %}
       </li>
       {% endfor %}
     </ul>

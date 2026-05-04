@@ -1,6 +1,7 @@
 import json
+from pathlib import Path
 from django.shortcuts import render
-from django.http import JsonResponse, Http404
+from django.http import JsonResponse, Http404, FileResponse
 from django.conf import settings
 
 DATA_DIR = settings.DATA_DIR
@@ -171,5 +172,45 @@ def api_publications(request):
     return JsonResponse({'items': load_module('publication_suggestions')})
 
 
+
 def api_annotations(request):
     return JsonResponse({'items': load_module('annotations')})
+
+
+# ── PDF serving ───────────────────────────────────────────────
+
+# Subdirectories (relative to BASE_DIR) allowed to serve PDFs from.
+_PDF_ROOTS = {'pdfs', 'gathering'}
+
+
+def serve_pdf(request, rest='', prefix='pdfs'):
+    """
+    Safely serve a PDF from within the project folder.
+    URL patterns supply prefix ('pdfs' or 'gathering') and rest (filename/subpath).
+    Combined path must stay inside BASE_DIR and end with .pdf.
+    """
+    from pathlib import Path
+    pdf_path = f'{prefix}/{rest}'
+    base = settings.BASE_DIR.resolve()
+    target = (base / pdf_path).resolve()
+
+    # Block directory traversal
+    try:
+        target.relative_to(base)
+    except ValueError:
+        raise Http404('Invalid path.')
+
+    # Only serve from known roots with .pdf extension
+    top_dir = Path(pdf_path).parts[0] if Path(pdf_path).parts else ''
+    if top_dir not in _PDF_ROOTS or target.suffix.lower() != '.pdf':
+        raise Http404('Not a permitted PDF path.')
+
+    if not target.is_file():
+        raise Http404(f'PDF not found: {pdf_path}')
+
+    return FileResponse(
+        open(target, 'rb'),
+        content_type='application/pdf',
+        as_attachment=False,
+        filename=target.name,
+    )
