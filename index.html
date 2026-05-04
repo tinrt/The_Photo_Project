@@ -17,7 +17,7 @@
 <body class="bg-stone-50 text-stone-900 antialiased">
 <div id="root"></div>
 
-<script type="application/json" id="data-blob">
+<script type="application/json">
 {
   "literature": [
     {"id":"sontag-1977-on-photography","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"On Photography","authors":["Susan Sontag"],"year":1977,"type":"book","description":"Six essays on photography's cultural and ethical implications, originally published in the New York Review of Books.","reading_status":"read","publisher":"Farrar, Straus and Giroux","isbn":"9780374226268","pdf_path":"pdfs/sontag-1977-on-photography.pdf","subject_artist_ids":[],"mentioned_artist_ids":["diane-arbus","walker-evans"],"tags":["theory","essay-collection","canonical"],"notes":"The Arbus essay still sets the terms for how I think about portraiture."},
@@ -62,7 +62,6 @@ const { useState, useMemo, useEffect, useCallback, useRef } = React;
 // =================================================================
 // Constants & Helpers
 // =================================================================
-const DATA_KEY = 'photo_project_data_v3';
 const SCHEMA_VERSION = '1.0.1';
 const MODULES = ['literature','artists','galleries','events','publication_suggestions','annotations'];
 
@@ -89,90 +88,25 @@ const fmtDateShort = (iso) => iso ? new Date(iso).toLocaleDateString('en-US', { 
 const fmtTime = (iso) => iso ? new Date(iso).toLocaleTimeString('en-US', { hour:'numeric', minute:'2-digit' }) : '';
 const fmtDayKey = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 
-function slugify(s) {
-  return (s || '').toLowerCase().replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-').replace(/-+/g,'-');
-}
-function lastWord(s) { return (s || '').trim().split(/\s+/).pop() || ''; }
-function ensureUnique(id, items) {
-  if (!items.some(x => x.id === id)) return id;
-  let i = 2;
-  while (items.some(x => x.id === `${id}-${i}`)) i++;
-  return `${id}-${i}`;
-}
-function generateId(kind, entity, items) {
-  let base;
-  if (kind === 'artists' || kind === 'galleries') base = slugify(entity.name);
-  else if (kind === 'literature') {
-    const ln = slugify(lastWord((entity.authors || [])[0] || 'unknown'));
-    const yr = entity.year || 'nd';
-    const ti = slugify(entity.title || '').split('-').slice(0, 4).join('-');
-    base = `${ln}-${yr}-${ti}`.replace(/-+/g,'-');
-  } else if (kind === 'events') {
-    const date = (entity.date_start || '').slice(0, 10) || 'undated';
-    const venue = entity.gallery_id || slugify(entity.venue_name || 'venue');
-    const ti = slugify(entity.title || '').split('-').slice(0, 3).join('-');
-    base = `event-${date}-${venue}-${ti}`.replace(/-+/g,'-');
-  } else if (kind === 'annotations') {
-    const lit = entity.literature_id || 'lit';
-    const sh = slugify(entity.quote || '').split('-').slice(0, 3).join('-') || 'note';
-    base = `note-${lit}-${sh}`.replace(/-+/g,'-');
-  } else if (kind === 'publication_suggestions') {
-    const date = (entity.found_at || new Date().toISOString()).slice(0, 10);
-    const sh = slugify(entity.title || '').split('-').slice(0, 3).join('-');
-    base = `pub-${date}-${sh}`.replace(/-+/g,'-');
-  }
-  return ensureUnique(base.replace(/-+$/,'') || 'entry', items);
-}
+
 
 // =================================================================
-// Data persistence
+// Data loading
 // =================================================================
-function getInlineData() {
-  return JSON.parse(document.getElementById('data-blob').textContent);
-}
-function loadInitialData() {
-  try {
-    const stored = localStorage.getItem(DATA_KEY);
-    if (stored) {
-      const parsed = JSON.parse(stored);
-      // Ensure all modules present
-      MODULES.forEach(m => { if (!parsed[m]) parsed[m] = []; });
-      return { data: parsed, source: 'local' };
-    }
-  } catch (e) { console.warn('localStorage read failed', e); }
-  return { data: getInlineData(), source: 'snapshot' };
-}
-function saveData(data) {
-  try { localStorage.setItem(DATA_KEY, JSON.stringify(data)); return true; }
-  catch (e) { console.warn('localStorage write failed', e); return false; }
-}
-function clearLocalData() { localStorage.removeItem(DATA_KEY); }
-
-function downloadFile(filename, content) {
-  const blob = new Blob([content], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url; a.download = filename; a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
-function exportBundle(data) {
-  const ts = new Date().toISOString().slice(0, 16).replace(':','-');
-  downloadFile(`photo-project-bundle-${ts}.json`, JSON.stringify(data, null, 2));
-}
-function exportPerModule(data) {
-  const now = new Date().toISOString();
-  MODULES.forEach(m => {
-    const env = { schema_version: SCHEMA_VERSION, module: m, updated_at: now, items: data[m] || [] };
-    downloadFile(`${m}.json`, JSON.stringify(env, null, 2));
-  });
+async function fetchAllData() {
+  const results = await Promise.all(MODULES.map(async (m) => {
+    const res = await fetch(`data/${m}.json`);
+    const json = await res.json();
+    return [m, json.items || []];
+  }));
+  return Object.fromEntries(results);
 }
 
 // =================================================================
 // UI atoms
 // =================================================================
-const Tag = ({ children, onClick, dim }) => (
-  <span onClick={onClick}
-    className={`inline-block px-2 py-0.5 text-xs rounded-full ${dim?'bg-stone-100 text-stone-500':'bg-stone-200 text-stone-700'} ${onClick?'cursor-pointer hover:bg-stone-300':''}`}>
+const Tag = ({ children, dim }) => (
+  <span className={`inline-block px-2 py-0.5 text-xs rounded-full ${dim ? 'bg-stone-100 text-stone-500' : 'bg-stone-200 text-stone-700'}`}>
     {children}
   </span>
 );
@@ -182,69 +116,12 @@ const StatusPill = ({ status }) => (
 const KindPill = ({ kind }) => (
   <span className={`text-xs px-2 py-0.5 rounded border ${KIND_COLORS[kind] || KIND_COLORS.other}`}>{kind}</span>
 );
-const Section = ({ title, children, action }) => (
+const Section = ({ title, children }) => (
   <section className="mt-6">
-    <div className="flex items-center justify-between mb-2">
-      <h3 className="text-xs uppercase tracking-wide text-stone-500">{title}</h3>
-      {action}
-    </div>
+    <h3 className="text-xs uppercase tracking-wide text-stone-500 mb-2">{title}</h3>
     {children}
   </section>
 );
-const IconButton = ({ onClick, children, title, danger }) => (
-  <button onClick={onClick} title={title}
-    className={`text-xs px-2 py-1 border rounded ${danger?'border-rose-300 text-rose-600 hover:bg-rose-50':'border-stone-300 text-stone-700 hover:bg-stone-100'}`}>
-    {children}
-  </button>
-);
-const PrimaryButton = ({ onClick, children, type = 'button' }) => (
-  <button type={type} onClick={onClick} className="px-4 py-2 text-sm bg-stone-900 text-white rounded hover:bg-stone-700">{children}</button>
-);
-const SecondaryButton = ({ onClick, children, type = 'button' }) => (
-  <button type={type} onClick={onClick} className="px-4 py-2 text-sm border border-stone-300 rounded hover:bg-stone-100">{children}</button>
-);
-
-// =================================================================
-// Modal / Toast / Confirm
-// =================================================================
-function Modal({ children, onClose, title, wide }) {
-  useEffect(() => {
-    const h = (e) => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', h);
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    return () => { window.removeEventListener('keydown', h); document.body.style.overflow = prev; };
-  }, [onClose]);
-  return (
-    <div className="fixed inset-0 z-40 bg-black/50 flex items-start justify-center p-4 overflow-y-auto"
-      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
-      <div className={`bg-white rounded-lg shadow-xl w-full ${wide?'max-w-4xl':'max-w-2xl'} my-8 p-6`}>
-        <div className="flex items-center justify-between mb-4 pb-2 border-b border-stone-200">
-          <h2 className="serif text-xl">{title}</h2>
-          <button onClick={onClose} className="text-stone-500 hover:text-stone-900 text-2xl leading-none">×</button>
-        </div>
-        {children}
-      </div>
-    </div>
-  );
-}
-function ConfirmDialog({ message, onConfirm, onCancel }) {
-  return (
-    <Modal onClose={onCancel} title="Confirm">
-      <p className="text-stone-700">{message}</p>
-      <div className="flex justify-end gap-2 mt-6">
-        <SecondaryButton onClick={onCancel}>Cancel</SecondaryButton>
-        <button onClick={onConfirm} className="px-4 py-2 text-sm bg-rose-600 text-white rounded hover:bg-rose-700">Confirm</button>
-      </div>
-    </Modal>
-  );
-}
-function Toast({ message, onDismiss }) {
-  useEffect(() => { const t = setTimeout(onDismiss, 2500); return () => clearTimeout(t); }, [onDismiss]);
-  return (
-    <div className="fixed bottom-4 right-4 z-50 bg-stone-900 text-white px-4 py-2 rounded shadow-lg text-sm">{message}</div>
-  );
-}
 
 // =================================================================
 // PDF Viewer
@@ -271,11 +148,6 @@ function PdfViewer({ url, title, onClose }) {
     </div>
   );
 }
-
-// =================================================================
-// Form atoms
-// =================================================================
-const inputCls = "w-full px-2 py-1 text-sm border border-stone-300 rounded bg-white focus:outline-none focus:border-stone-500";
 
 function TextInput({ value, onChange, placeholder }) {
   return <input type="text" value={value || ''} onChange={e => onChange(e.target.value)} placeholder={placeholder} className={inputCls} />;
@@ -411,9 +283,9 @@ function renderField(field, value, onChange, ctx) {
 }
 
 // =================================================================
-// Field configurations
+// Header
 // =================================================================
-const FIELDS_BY_KIND = {
+const _unusedFields = {
   literature: [
     { key:'title', label:'Title', type:'text', required:true },
     { key:'authors', label:'Authors', type:'csv', required:true, hint:'Full names, comma-separated' },
@@ -511,90 +383,6 @@ const FIELDS_BY_KIND = {
   ],
 };
 
-const KIND_LABEL = {
-  literature:'literature entry', artists:'artist', galleries:'gallery',
-  events:'event', annotations:'annotation', publication_suggestions:'publication suggestion'
-};
-
-// =================================================================
-// Entity form modal
-// =================================================================
-function prepareEntityForForm(kind, entity) {
-  if (!entity) return {};
-  if (kind === 'galleries' && entity.location) {
-    const { location, ...rest } = entity;
-    return { ...rest, ...location };
-  }
-  return { ...entity };
-}
-function unprepareEntity(kind, draft) {
-  if (kind === 'galleries') {
-    const { address, neighborhood, city, country, ...rest } = draft;
-    return {
-      ...rest,
-      location: {
-        address: address || '',
-        neighborhood: neighborhood || '',
-        city: city || '',
-        country: country || '',
-      }
-    };
-  }
-  return draft;
-}
-
-function EntityForm({ kind, entity, fields, onSave, onCancel, onDelete, data }) {
-  const [draft, setDraft] = useState(() => prepareEntityForForm(kind, entity));
-  const [errors, setErrors] = useState({});
-  const isNew = !entity?.id;
-
-  const updateField = (key, value) => {
-    setDraft(d => ({ ...d, [key]: value }));
-    if (errors[key]) setErrors(e => { const n = { ...e }; delete n[key]; return n; });
-  };
-
-  const handleSave = () => {
-    const newErrors = {};
-    fields.forEach(f => {
-      if (f.required) {
-        const v = draft[f.key];
-        if (v === null || v === undefined || v === '' || (Array.isArray(v) && v.length === 0)) {
-          newErrors[f.key] = 'required';
-        }
-      }
-    });
-    if (Object.keys(newErrors).length > 0) { setErrors(newErrors); return; }
-    onSave(unprepareEntity(kind, draft));
-  };
-
-  return (
-    <Modal onClose={onCancel} title={isNew ? `New ${KIND_LABEL[kind]}` : `Edit ${KIND_LABEL[kind]}`} wide>
-      <div className="space-y-4">
-        {!isNew && <p className="text-xs text-stone-500 font-mono">{entity.id}</p>}
-        {fields.map(f => (
-          <div key={f.key}>
-            <label className="block text-sm font-medium text-stone-700 mb-1">
-              {f.label}{f.required && <span className="text-rose-500"> *</span>}
-            </label>
-            {f.hint && f.type !== 'text' && f.type !== 'textarea' && f.type !== 'number' && f.type !== 'csv' && (
-              <p className="text-xs text-stone-500 mb-1">{f.hint}</p>
-            )}
-            {renderField(f, draft[f.key], v => updateField(f.key, v), { data })}
-            {errors[f.key] && <p className="text-xs text-rose-600 mt-0.5">{errors[f.key]}</p>}
-          </div>
-        ))}
-      </div>
-      <div className="flex justify-between items-center mt-6 pt-4 border-t border-stone-200">
-        <div>{onDelete && <button onClick={onDelete} className="text-sm text-rose-600 hover:underline">Delete</button>}</div>
-        <div className="flex gap-2">
-          <SecondaryButton onClick={onCancel}>Cancel</SecondaryButton>
-          <PrimaryButton onClick={handleSave}>Save</PrimaryButton>
-        </div>
-      </div>
-    </Modal>
-  );
-}
-
 // =================================================================
 // Header
 // =================================================================
@@ -606,8 +394,7 @@ const TABS = [
   { id:'publications', label:'Publications' },
 ];
 
-function Header({ tab, navigate, query, setQuery, source, onExport, onExportPerModule, onImport, onReset }) {
-  const [menuOpen, setMenuOpen] = useState(false);
+function Header({ tab, navigate, query, setQuery }) {
   return (
     <header className="border-b border-stone-200 bg-stone-50 sticky top-0 z-30">
       <div className="max-w-7xl mx-auto px-6 pt-5 pb-3 flex items-baseline justify-between flex-wrap gap-3">
@@ -615,30 +402,9 @@ function Header({ tab, navigate, query, setQuery, source, onExport, onExportPerM
           <h1 className="serif text-2xl tracking-tight">The Photo Project</h1>
           <span className="text-xs text-stone-500">research archive</span>
         </div>
-        <div className="flex items-center gap-2">
-          <input type="text" value={query} onChange={e => setQuery(e.target.value)}
-            placeholder="Search…"
-            className="px-3 py-1.5 text-sm border border-stone-300 rounded bg-white focus:outline-none focus:border-stone-500 w-48 md:w-72" />
-          <span className={`text-xs px-2 py-0.5 rounded ${source === 'local' ? 'bg-amber-100 text-amber-900' : 'bg-stone-100 text-stone-500'}`}
-            title={source === 'local' ? 'Editing in browser localStorage. Use Export to save back to disk.' : 'Showing snapshot data baked into this HTML.'}>
-            {source === 'local' ? 'editing' : 'snapshot'}
-          </span>
-          <div className="relative">
-            <button onClick={() => setMenuOpen(o => !o)} className="px-2 py-1.5 text-sm border border-stone-300 rounded hover:bg-stone-100">Data ▾</button>
-            {menuOpen && (
-              <>
-                <div className="fixed inset-0 z-10" onClick={() => setMenuOpen(false)} />
-                <div className="absolute right-0 mt-1 z-20 bg-white border border-stone-200 rounded shadow-lg w-56 py-1 text-sm">
-                  <button onClick={() => { onExportPerModule(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Export module files (6 .json)</button>
-                  <button onClick={() => { onExport(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Export single bundle</button>
-                  <button onClick={() => { onImport(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Import JSON file…</button>
-                  <div className="border-t border-stone-200 my-1" />
-                  <button onClick={() => { onReset(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100 text-rose-600">Reset to snapshot</button>
-                </div>
-              </>
-            )}
-          </div>
-        </div>
+        <input type="text" value={query} onChange={e => setQuery(e.target.value)}
+          placeholder="Search…"
+          className="px-3 py-1.5 text-sm border border-stone-300 rounded bg-white focus:outline-none focus:border-stone-500 w-48 md:w-72" />
       </div>
       <nav className="max-w-7xl mx-auto px-6 flex gap-1">
         {TABS.map(t => (
@@ -655,7 +421,7 @@ function Header({ tab, navigate, query, setQuery, source, onExport, onExportPerM
 // =================================================================
 // Library View
 // =================================================================
-function LibraryView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdit, onAddAnnotation, onEditAnnotation }) {
+function LibraryView({ data, query, navigate, focusedId, onOpenPdf }) {
   const [filterType, setFilterType] = useState('all');
   const [filterStatus, setFilterStatus] = useState('all');
 
@@ -672,7 +438,6 @@ function LibraryView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdi
   return (
     <div className="grid grid-cols-12 gap-6">
       <aside className="col-span-12 md:col-span-3 space-y-4">
-        <PrimaryButton onClick={onAdd}>+ Add literature</PrimaryButton>
         <FilterGroup label="Type" value={filterType} setValue={setFilterType} options={['all','book','paper','journal','essay']} />
         <FilterGroup label="Reading status" value={filterStatus} setValue={setFilterStatus} options={['all','unread','reading','read','reference','abandoned']} />
         <div className="text-xs text-stone-500 pt-2 border-t border-stone-200">
@@ -684,8 +449,7 @@ function LibraryView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdi
         {filtered.length === 0 && <p className="text-sm text-stone-500">No literature matches.</p>}
         {filtered.map(lit => (
           <LiteratureRow key={lit.id} lit={lit} data={data} navigate={navigate}
-            highlight={lit.id === focusedId} onOpenPdf={onOpenPdf} onEdit={onEdit}
-            onAddAnnotation={onAddAnnotation} onEditAnnotation={onEditAnnotation} />
+            highlight={lit.id === focusedId} onOpenPdf={onOpenPdf} />
         ))}
       </main>
     </div>
@@ -706,7 +470,7 @@ function FilterGroup({ label, value, setValue, options }) {
     </div>
   );
 }
-function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf, onEdit, onAddAnnotation, onEditAnnotation }) {
+function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf }) {
   const ref = useRef(null);
   useEffect(() => { if (highlight) ref.current?.scrollIntoView({ behavior:'smooth', block:'center' }); }, [highlight]);
 
@@ -725,7 +489,6 @@ function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf, onEdit, onAd
         </div>
         <div className="flex items-center gap-2 flex-shrink-0">
           <StatusPill status={lit.reading_status} />
-          <IconButton onClick={() => onEdit(lit)} title="Edit">edit</IconButton>
         </div>
       </div>
       {lit.description && <p className="text-sm text-stone-700 mt-2">{lit.description}</p>}
@@ -743,19 +506,15 @@ function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf, onEdit, onAd
         </div>
       )}
       <div className="mt-3 border-t border-stone-200 pt-3">
-        <div className="flex items-center justify-between mb-2">
+        <div className="mb-2">
           <p className="text-xs uppercase tracking-wide text-stone-500">{annos.length} annotation{annos.length === 1 ? '' : 's'}</p>
-          <button onClick={() => onAddAnnotation(lit.id)} className="text-xs text-stone-600 hover:underline">+ add annotation</button>
         </div>
         {annos.length > 0 && (
           <div className="space-y-3">
             {annos.map(a => (
               <blockquote key={a.id} className="text-sm group">
                 <p className="text-stone-800 serif">"{a.quote}"</p>
-                <p className="text-xs text-stone-500 mt-1 flex items-center gap-2">
-                  — {a.locator}
-                  <button onClick={() => onEditAnnotation(a)} className="opacity-0 group-hover:opacity-100 text-xs hover:underline">edit</button>
-                </p>
+                <p className="text-xs text-stone-500 mt-1">— {a.locator}</p>
                 {a.commentary && <p className="text-sm italic text-stone-600 mt-1">{a.commentary}</p>}
               </blockquote>
             ))}
@@ -772,10 +531,10 @@ function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf, onEdit, onAd
 // =================================================================
 // Artists View
 // =================================================================
-function ArtistsView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdit }) {
+function ArtistsView({ data, query, navigate, focusedId, onOpenPdf }) {
   if (focusedId) {
     const artist = byId(data.artists, focusedId);
-    if (artist) return <ArtistDetail artist={artist} data={data} navigate={navigate} onOpenPdf={onOpenPdf} onEdit={onEdit} />;
+    if (artist) return <ArtistDetail artist={artist} data={data} navigate={navigate} onOpenPdf={onOpenPdf} />;
   }
   const filtered = useMemo(() => data.artists.filter(a => {
     const haystack = [a.name, a.nationality, a.era, (a.medium || []).join(' '), a.why_matter,
@@ -785,9 +544,8 @@ function ArtistsView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdi
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-4">
+      <div className="mb-4">
         <p className="text-sm text-stone-600">{filtered.length} of {data.artists.length} artists</p>
-        <PrimaryButton onClick={onAdd}>+ Add artist</PrimaryButton>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {filtered.map(a => (
@@ -812,7 +570,7 @@ function ArtistsView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdi
   );
 }
 
-function ArtistDetail({ artist, data, navigate, onOpenPdf, onEdit }) {
+function ArtistDetail({ artist, data, navigate, onOpenPdf }) {
   const literature = data.literature.filter(l =>
     (l.subject_artist_ids || []).includes(artist.id) ||
     (l.mentioned_artist_ids || []).includes(artist.id)
@@ -823,9 +581,8 @@ function ArtistDetail({ artist, data, navigate, onOpenPdf, onEdit }) {
 
   return (
     <div className="max-w-3xl mx-auto">
-      <div className="flex items-center justify-between mb-4">
+      <div className="mb-4">
         <button onClick={() => navigate('artists', null)} className="text-sm text-stone-500 hover:underline">← All artists</button>
-        <IconButton onClick={() => onEdit(artist)}>edit</IconButton>
       </div>
       <h2 className="serif text-3xl">{artist.name}</h2>
       <p className="text-sm text-stone-500 mt-1">
@@ -928,10 +685,10 @@ function ArtistDetail({ artist, data, navigate, onOpenPdf, onEdit }) {
 // =================================================================
 // Calendar View
 // =================================================================
-function CalendarView({ data, query, navigate, focusedId, onAdd, onEdit }) {
+function CalendarView({ data, query, navigate, focusedId }) {
   if (focusedId) {
     const event = byId(data.events, focusedId);
-    if (event) return <EventDetail event={event} data={data} navigate={navigate} onEdit={onEdit} />;
+    if (event) return <EventDetail event={event} data={data} navigate={navigate} />;
   }
   const [view, setView] = useState('month');
   const [cursor, setCursor] = useState(new Date());
@@ -955,7 +712,6 @@ function CalendarView({ data, query, navigate, focusedId, onAdd, onEdit }) {
             <button onClick={() => setView('month')} className={`px-3 py-1 ${view === 'month' ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>Month</button>
             <button onClick={() => setView('list')} className={`px-3 py-1 ${view === 'list' ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>List</button>
           </div>
-          <PrimaryButton onClick={onAdd}>+ Add event</PrimaryButton>
         </div>
       </div>
       {view === 'month'
@@ -1053,15 +809,14 @@ function EventList({ events, data, navigate }) {
     </div>
   );
 }
-function EventDetail({ event, data, navigate, onEdit }) {
+function EventDetail({ event, data, navigate }) {
   const gallery = byId(data.galleries, event.gallery_id);
   const artists = (event.artist_ids || []).map(id => byId(data.artists, id)).filter(Boolean);
   const literature = (event.literature_ids || []).map(id => byId(data.literature, id)).filter(Boolean);
   return (
     <div className="max-w-2xl mx-auto">
-      <div className="flex items-center justify-between mb-4">
+      <div className="mb-4">
         <button onClick={() => navigate('calendar', null)} className="text-sm text-stone-500 hover:underline">← Calendar</button>
-        <IconButton onClick={() => onEdit(event)}>edit</IconButton>
       </div>
       <h2 className="serif text-3xl">{event.title}</h2>
       <div className="flex items-center gap-2 mt-2"><KindPill kind={event.kind} /><StatusPill status={event.status} /></div>
@@ -1101,10 +856,10 @@ function EventDetail({ event, data, navigate, onEdit }) {
 // =================================================================
 // Galleries View
 // =================================================================
-function GalleriesView({ data, query, navigate, focusedId, onAdd, onEdit }) {
+function GalleriesView({ data, query, navigate, focusedId }) {
   if (focusedId) {
     const g = byId(data.galleries, focusedId);
-    if (g) return <GalleryDetail gallery={g} data={data} navigate={navigate} onEdit={onEdit} />;
+    if (g) return <GalleryDetail gallery={g} data={data} navigate={navigate} />;
   }
   const filtered = useMemo(() => data.galleries.filter(g => {
     const haystack = [g.name, g.location?.neighborhood, g.location?.address, (g.focus_areas || []).join(' '), (g.tags || []).join(' ')].join(' ').toLowerCase();
@@ -1113,9 +868,8 @@ function GalleriesView({ data, query, navigate, focusedId, onAdd, onEdit }) {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-4">
+      <div className="mb-4">
         <p className="text-sm text-stone-600">{filtered.length} of {data.galleries.length} galleries</p>
-        <PrimaryButton onClick={onAdd}>+ Add gallery</PrimaryButton>
       </div>
       <div className="space-y-3">
         {filtered.map(g => {
@@ -1147,7 +901,7 @@ function GalleriesView({ data, query, navigate, focusedId, onAdd, onEdit }) {
     </div>
   );
 }
-function GalleryDetail({ gallery, data, navigate, onEdit }) {
+function GalleryDetail({ gallery, data, navigate }) {
   const currentShow = gallery.current_show_event_id ? byId(data.events, gallery.current_show_event_id) : null;
   const allEvents = data.events.filter(e => e.gallery_id === gallery.id);
   const allShownArtists = useMemo(() => {
@@ -1158,9 +912,8 @@ function GalleryDetail({ gallery, data, navigate, onEdit }) {
 
   return (
     <div className="max-w-3xl mx-auto">
-      <div className="flex items-center justify-between mb-4">
+      <div className="mb-4">
         <button onClick={() => navigate('galleries', null)} className="text-sm text-stone-500 hover:underline">← All galleries</button>
-        <IconButton onClick={() => onEdit(gallery)}>edit</IconButton>
       </div>
       <h2 className="serif text-3xl">{gallery.name}</h2>
       <p className="text-stone-700 mt-2">
@@ -1225,7 +978,7 @@ function GalleryDetail({ gallery, data, navigate, onEdit }) {
 // =================================================================
 // Publications View
 // =================================================================
-function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
+function PublicationsView({ data, query }) {
   const [statusFilter, setStatusFilter] = useState('suggested');
   const filtered = useMemo(() => data.publication_suggestions.filter(p => {
     if (statusFilter !== 'all' && p.status !== statusFilter) return false;
@@ -1235,13 +988,12 @@ function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-4 flex-wrap gap-3">
+      <div className="flex items-center mb-4 flex-wrap gap-3">
         <div className="flex border border-stone-300 rounded overflow-hidden text-sm">
           {['suggested','added','dismissed','all'].map(s => (
             <button key={s} onClick={() => setStatusFilter(s)} className={`px-3 py-1 ${statusFilter === s ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>{s}</button>
           ))}
         </div>
-        <PrimaryButton onClick={onAdd}>+ Add suggestion</PrimaryButton>
       </div>
       <div className="space-y-3">
         {filtered.map(p => (
@@ -1253,7 +1005,6 @@ function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
               </div>
               <div className="flex items-center gap-2">
                 <StatusPill status={p.status} />
-                <IconButton onClick={() => onEdit(p)}>edit</IconButton>
               </div>
             </div>
             {p.description && <p className="text-sm text-stone-700 mt-2">{p.description}</p>}
@@ -1263,13 +1014,8 @@ function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
               </p>
             )}
             {p.source_url && <p className="text-sm mt-2"><a href={p.source_url} target="_blank" rel="noopener" className="underline text-stone-700 break-all">{p.source_url}</a></p>}
-            <div className="flex items-center justify-between mt-3 pt-3 border-t border-stone-200">
+            <div className="mt-3 pt-3 border-t border-stone-200">
               <p className="text-xs text-stone-500">found {fmtDate(p.found_at)}</p>
-              {p.status === 'suggested' && (
-                <button onClick={() => onPromote(p)} className="text-xs px-2 py-1 border border-emerald-400 text-emerald-700 rounded hover:bg-emerald-50">
-                  Promote to library →
-                </button>
-              )}
             </div>
           </article>
         ))}
@@ -1285,24 +1031,15 @@ function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
 function App() {
   const [tab, setTab] = useState('library');
   const [query, setQuery] = useState('');
-  const [focused, setFocused] = useState({ library:null, artists:null, calendar:null, galleries:null, publications:null });
+  const [focused, setFocused] = useState({ library:null, artists:null, calendar:null, galleries:null });
   const [data, setData] = useState(null);
-  const [source, setSource] = useState('snapshot');
   const [pdfViewer, setPdfViewer] = useState(null);
-  const [editing, setEditing] = useState(null);
-  const [confirmAction, setConfirmAction] = useState(null);
-  const [toast, setToast] = useState(null);
-  const fileInputRef = useRef(null);
 
   useEffect(() => {
-    const init = loadInitialData();
-    setData(init.data);
-    setSource(init.source);
+    fetchAllData().then(setData).catch(() => {
+      setData(Object.fromEntries(MODULES.map(m => [m, []])));
+    });
   }, []);
-
-  useEffect(() => {
-    if (data && source === 'local') saveData(data);
-  }, [data, source]);
 
   const navigate = useCallback((newTab, focusId) => {
     setTab(newTab);
@@ -1310,199 +1047,37 @@ function App() {
     window.scrollTo(0, 0);
   }, []);
 
-  const showToast = (m) => setToast({ message: m });
-
-  const handleSaveEntity = (kind, draft, extraUpdate) => {
-    setData(prev => {
-      const items = prev[kind] || [];
-      const isNew = !draft.id;
-      const now = new Date().toISOString();
-      let entity;
-      if (isNew) {
-        const id = generateId(kind, draft, items);
-        entity = { ...draft, id, created_at: now, updated_at: now };
-      } else {
-        entity = { ...draft, updated_at: now };
-      }
-      let next = { ...prev, [kind]: isNew ? [...items, entity] : items.map(i => i.id === entity.id ? entity : i) };
-      if (extraUpdate) next = extraUpdate(next, entity);
-      return next;
-    });
-    setSource('local');
-    setEditing(null);
-    showToast(draft.id ? 'Updated' : 'Added');
-  };
-
-  const handleDeleteEntity = (kind, id) => {
-    setData(prev => {
-      let next = { ...prev, [kind]: prev[kind].filter(i => i.id !== id) };
-      // Clean cross-references
-      if (kind === 'artists') {
-        next.literature = next.literature.map(l => ({ ...l,
-          subject_artist_ids: (l.subject_artist_ids || []).filter(x => x !== id),
-          mentioned_artist_ids: (l.mentioned_artist_ids || []).filter(x => x !== id),
-        }));
-        next.galleries = next.galleries.map(g => ({ ...g,
-          represented_artist_ids: (g.represented_artist_ids || []).filter(x => x !== id),
-        }));
-        next.events = next.events.map(e => ({ ...e, artist_ids: (e.artist_ids || []).filter(x => x !== id) }));
-        next.annotations = next.annotations.map(a => ({ ...a, related_artist_ids: (a.related_artist_ids || []).filter(x => x !== id) }));
-      } else if (kind === 'galleries') {
-        next.artists = next.artists.map(a => ({ ...a, gallery_ids: (a.gallery_ids || []).filter(x => x !== id) }));
-        next.events = next.events.map(e => ({ ...e, gallery_id: e.gallery_id === id ? null : e.gallery_id }));
-        next.annotations = next.annotations.map(a => ({ ...a, related_gallery_ids: (a.related_gallery_ids || []).filter(x => x !== id) }));
-      } else if (kind === 'literature') {
-        next.artists = next.artists.map(a => ({ ...a, literature_ids: (a.literature_ids || []).filter(x => x !== id) }));
-        next.annotations = next.annotations.filter(a => a.literature_id !== id);
-        next.events = next.events.map(e => ({ ...e, literature_ids: (e.literature_ids || []).filter(x => x !== id) }));
-      } else if (kind === 'events') {
-        next.galleries = next.galleries.map(g => ({ ...g, current_show_event_id: g.current_show_event_id === id ? null : g.current_show_event_id }));
-      }
-      return next;
-    });
-    setSource('local');
-    setEditing(null);
-    setConfirmAction(null);
-    showToast('Deleted');
-  };
-
-  const handleExportBundle = () => { exportBundle(data); showToast('Bundle downloaded'); };
-  const handleExportPerModule = () => { exportPerModule(data); showToast('6 module files downloaded'); };
-  const handleImportClick = () => fileInputRef.current?.click();
-  const handleImportFile = (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = (ev) => {
-      try {
-        const parsed = JSON.parse(ev.target.result);
-        if (parsed.literature && parsed.artists && parsed.galleries) {
-          // Full bundle
-          const next = { ...parsed };
-          MODULES.forEach(m => { if (!next[m]) next[m] = []; });
-          setData(next);
-          setSource('local');
-          showToast('Bundle imported');
-        } else if (parsed.module && Array.isArray(parsed.items)) {
-          // Single module file
-          setData(prev => ({ ...prev, [parsed.module]: parsed.items }));
-          setSource('local');
-          showToast(`${parsed.module} imported`);
-        } else {
-          alert('Unrecognized JSON shape. Expected a bundle or a module file with { module, items }.');
-        }
-      } catch (err) { alert('Failed to parse JSON: ' + err.message); }
-    };
-    reader.readAsText(file);
-    e.target.value = '';
-  };
-  const handleReset = () => {
-    setConfirmAction({
-      message:'Discard all local edits and revert to the snapshot baked into this HTML?',
-      onConfirm: () => {
-        clearLocalData();
-        setData(getInlineData());
-        setSource('snapshot');
-        setConfirmAction(null);
-        showToast('Reset to snapshot');
-      }
-    });
-  };
-
   if (!data) return <div className="p-12 text-center text-stone-500">Loading…</div>;
-
-  const requestDelete = () => {
-    setConfirmAction({
-      message: `Delete this ${KIND_LABEL[editing.kind]}? Cross-references will be cleaned up.`,
-      onConfirm: () => handleDeleteEntity(editing.kind, editing.entity.id),
-    });
-  };
-
-  const handleSaveFromForm = (draft) => {
-    if (draft._promote_from) {
-      const promoteId = draft._promote_from;
-      delete draft._promote_from;
-      handleSaveEntity('literature', draft, (next, entity) => ({
-        ...next,
-        publication_suggestions: next.publication_suggestions.map(p =>
-          p.id === promoteId ? { ...p, status:'added', promoted_to_literature_id: entity.id } : p
-        )
-      }));
-      navigate('library', null);
-    } else {
-      handleSaveEntity(editing.kind, draft);
-    }
-  };
 
   return (
     <div className="min-h-screen">
-      <Header tab={tab} navigate={navigate} query={query} setQuery={setQuery} source={source}
-        onExport={handleExportBundle} onExportPerModule={handleExportPerModule}
-        onImport={handleImportClick} onReset={handleReset} />
-      <input ref={fileInputRef} type="file" accept=".json" className="hidden" onChange={handleImportFile} />
+      <Header tab={tab} navigate={navigate} query={query} setQuery={setQuery} />
 
       <main className="max-w-7xl mx-auto px-6 py-6">
         {tab === 'library' && (
           <LibraryView data={data} query={query} navigate={navigate} focusedId={focused.library}
-            onOpenPdf={setPdfViewer}
-            onAdd={() => setEditing({ kind:'literature', entity:null })}
-            onEdit={(lit) => setEditing({ kind:'literature', entity:lit })}
-            onAddAnnotation={(litId) => setEditing({ kind:'annotations', entity:{ literature_id: litId } })}
-            onEditAnnotation={(a) => setEditing({ kind:'annotations', entity:a })} />
+            onOpenPdf={setPdfViewer} />
         )}
         {tab === 'artists' && (
           <ArtistsView data={data} query={query} navigate={navigate} focusedId={focused.artists}
-            onOpenPdf={setPdfViewer}
-            onAdd={() => setEditing({ kind:'artists', entity:null })}
-            onEdit={(a) => setEditing({ kind:'artists', entity:a })} />
+            onOpenPdf={setPdfViewer} />
         )}
         {tab === 'calendar' && (
-          <CalendarView data={data} query={query} navigate={navigate} focusedId={focused.calendar}
-            onAdd={() => setEditing({ kind:'events', entity:null })}
-            onEdit={(e) => setEditing({ kind:'events', entity:e })} />
+          <CalendarView data={data} query={query} navigate={navigate} focusedId={focused.calendar} />
         )}
         {tab === 'galleries' && (
-          <GalleriesView data={data} query={query} navigate={navigate} focusedId={focused.galleries}
-            onAdd={() => setEditing({ kind:'galleries', entity:null })}
-            onEdit={(g) => setEditing({ kind:'galleries', entity:g })} />
+          <GalleriesView data={data} query={query} navigate={navigate} focusedId={focused.galleries} />
         )}
         {tab === 'publications' && (
-          <PublicationsView data={data} query={query}
-            onAdd={() => setEditing({ kind:'publication_suggestions', entity:null })}
-            onEdit={(p) => setEditing({ kind:'publication_suggestions', entity:p })}
-            onPromote={(p) => {
-              setEditing({ kind:'literature', entity:{
-                title: p.title,
-                authors: p.author ? [p.author] : [],
-                year: p.year,
-                type: p.type || 'book',
-                description: p.description || '',
-                reading_status: 'unread',
-                tags: p.tags || [],
-                _promote_from: p.id,
-              }});
-            }} />
+          <PublicationsView data={data} query={query} />
         )}
       </main>
 
       <footer className="max-w-7xl mx-auto px-6 py-8 text-xs text-stone-400 border-t border-stone-200 mt-8">
-        The Photo Project · v0.3 · {source === 'local' ? 'edits in browser localStorage — use Data ▾ → Export to save back to disk' : 'snapshot mode — any edit will switch to local mode'}
+        The Photo Project · read-only archive
       </footer>
 
       {pdfViewer && <PdfViewer url={pdfViewer.url} title={pdfViewer.title} onClose={() => setPdfViewer(null)} />}
-      {editing && (
-        <EntityForm kind={editing.kind} entity={editing.entity}
-          fields={FIELDS_BY_KIND[editing.kind]} data={data}
-          onSave={handleSaveFromForm}
-          onCancel={() => setEditing(null)}
-          onDelete={editing.entity?.id ? requestDelete : null} />
-      )}
-      {confirmAction && (
-        <ConfirmDialog message={confirmAction.message}
-          onConfirm={confirmAction.onConfirm}
-          onCancel={() => setConfirmAction(null)} />
-      )}
-      {toast && <Toast message={toast.message} onDismiss={() => setToast(null)} />}
     </div>
   );
 }
