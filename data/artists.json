@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.1",
   "module": "artists",
-  "updated_at": "2026-05-04T03:33:12Z",
+  "updated_at": "2026-05-04T20:00:32Z",
   "items": [
     {
       "id": "acacia-johnson",
@@ -1455,18 +1455,49 @@
     {
       "id": "walker-evans",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Walker Evans",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1903,
+      "death_year": 1975,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Pioneer of American documentary photography whose FSA images of the Great Depression defined the genre. His 'Lyric Documentary' style — precise, unsentimental, and deeply humane — influenced nearly every subsequent generation of photographers and filmmakers. Long-time professor at Yale School of Art.",
+      "key_works": [
+        {
+          "title": "Let Us Now Praise Famous Men",
+          "year": 1941,
+          "url": null,
+          "notes": "Photos of Alabama sharecropper families paired with text by James Agee; landmark of Depression-era documentary"
+        },
+        {
+          "title": "American Photographs",
+          "year": 1938,
+          "url": null,
+          "notes": "MoMA solo exhibition catalogue; first photography show at MoMA devoted to a single artist"
+        },
+        {
+          "title": "Many Are Called",
+          "year": 1966,
+          "url": null,
+          "notes": "Candid portraits shot secretly on the New York City subway, 1938–1941"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walker_Evans"
+        },
+        {
+          "label": "Met Museum essay",
+          "url": "https://www.metmuseum.org/essays/walker-evans-1903-1975"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -1945,18 +1976,51 @@
     {
       "id": "cindy-sherman",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Cindy Sherman",
-      "birth_year": null,
+      "birth_year": 1954,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "conceptual photography"
+      ],
+      "why_matter": "One of the most important artists of the late 20th century, known for elaborate self-portraits in which she plays fictional characters. Her work interrogates gender, identity, and media representation. MacArthur Fellow (1995), Hasselblad Award (1999). Work held in virtually every major museum worldwide.",
+      "key_works": [
+        {
+          "title": "Untitled Film Stills",
+          "year": 1980,
+          "url": null,
+          "notes": "69 black-and-white self-portraits mimicking B-movie film stills; her breakthrough series (1977–1980)"
+        },
+        {
+          "title": "Centerfolds",
+          "year": 1981,
+          "url": null,
+          "notes": "Large-format color self-portraits in horizontal format; commissioned by Artforum"
+        },
+        {
+          "title": "History Portraits",
+          "year": 1990,
+          "url": null,
+          "notes": "Restages European Old Master paintings using prosthetics and costumes (1989–1990)"
+        },
+        {
+          "title": "Clowns",
+          "year": 2004,
+          "url": null,
+          "notes": "Digitally manipulated images of Sherman as grotesque clown figures"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cindy_Sherman"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2271,54 +2335,128 @@
     {
       "id": "jordan-baumgarten",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Jordan Baumgarten",
-      "birth_year": null,
+      "birth_year": 1983,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Philadelphia-based photographer known for unflinching, intimate documentary work on violence, loss, and community. His book 'Good Sick' (2018) is a five-year portrait of the opioid crisis in one Philadelphia neighborhood. MFA from RISD.",
+      "key_works": [
+        {
+          "title": "Briar Patch",
+          "year": 2013,
+          "url": null,
+          "notes": "Parts and Labor; first monograph"
+        },
+        {
+          "title": "Good Sick",
+          "year": 2018,
+          "url": null,
+          "notes": "GOST Books; five-year documentary portrait of the opioid crisis in Philadelphia"
+        },
+        {
+          "title": "The Group for Mutual Improvement",
+          "year": null,
+          "url": null,
+          "notes": "GOST Books; decade-long documentation of his neighbors gathering in a vacant lot"
+        },
+        {
+          "title": "Family Tree Removal",
+          "year": 2023,
+          "url": null,
+          "notes": "Smog Press"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.jordanbaumgarten.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "josh-loeser",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Josh Loeser",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "conceptual photography"
+      ],
+      "why_matter": "Phoenix-based visual artist whose work spans photography, installation, and conceptual practice. Explores themes of collective trauma, memory, and social media. Exhibited at the Phoenix Art Museum and nationally. BFA from Arizona State University (2014).",
+      "key_works": [
+        {
+          "title": "Kanekalon Forest",
+          "year": 2022,
+          "url": null,
+          "notes": "Phoenix Art Museum, 2022–23"
+        },
+        {
+          "title": "Voicemail Portraits",
+          "year": 2022,
+          "url": null,
+          "notes": "Lisa Sette Gallery, Phoenix"
+        },
+        {
+          "title": "#Never Forget: Collective Trauma in the Age of Social Media",
+          "year": 2023,
+          "url": null,
+          "notes": "Eye Lounge, Phoenix"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.joshloeser.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "katie-koti",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Katie Koti",
-      "birth_year": null,
+      "birth_year": 1979,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography"
+      ],
+      "why_matter": "Providence-based photographer and Yale MFA graduate whose work explores identity, desire, embodiment, and gender through landscape imagery. Her series 'Chosen Blood' examines familial bonds and intimacy. Work shown at the Brooklyn Museum.",
+      "key_works": [
+        {
+          "title": "Chosen Blood",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing series exploring familial and chosen bonds, bodily intimacy, and identity"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "http://katiekoti.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2378,18 +2516,39 @@
     {
       "id": "ke-peng",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Ke Peng",
-      "birth_year": null,
+      "birth_year": 1992,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Chinese",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Chinese photographer living between Los Angeles and Shanghai whose work examines rapid urbanization in China and the estrangement of the immigrant experience. BFA from RISD (2015). Her series 'Primal Planet' revisits Hunan, the province she left as a child.",
+      "key_works": [
+        {
+          "title": "Primal Planet",
+          "year": null,
+          "url": null,
+          "notes": "Photographs of Hunan province; explores loneliness and estrangement in fast-developing Chinese cities"
+        },
+        {
+          "title": "Back to Hunan",
+          "year": null,
+          "url": null,
+          "notes": "Series exploring her relationship to the place of her birth"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://pengke.studio/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2435,18 +2594,33 @@
     {
       "id": "lindsay-daddato",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Lindsay D’Addato",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Salt Lake City-based photographer and journalist whose work explores the beauty and hardship of life in the American West. Editorial clients include Time Magazine and People Magazine. Known for humanizing portraits of perseverance and transformation.",
+      "key_works": [
+        {
+          "title": "Mystery, Magic, Mother",
+          "year": null,
+          "url": null,
+          "notes": "Series exploring themes of utopia and the landscape of the American West"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.lindsaydaddato.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2593,18 +2767,45 @@
     {
       "id": "nathan-pearce",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Nathan Pearce",
-      "birth_year": null,
+      "birth_year": 1986,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Southern Illinois-based photographer and self-publisher whose monochrome project 'Midwest Dirt' documents the people and landscapes of rural America. Publications held at MoMA, The Met, Museum of Contemporary Photography, and the Center for Creative Photography. Published in over 200 books, zines, and catalogs.",
+      "key_works": [
+        {
+          "title": "Midwest Dirt",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing serial collection of monochrome images documenting rural Southern Illinois"
+        },
+        {
+          "title": "High and Lonesome",
+          "year": null,
+          "url": null,
+          "notes": "Self-published photobook"
+        },
+        {
+          "title": "South of Chicago",
+          "year": null,
+          "url": null,
+          "notes": "Collaborative book with Tim Carpenter"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.nathanpearcephoto.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2710,18 +2911,51 @@
     {
       "id": "noelle-mccleaf",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Noelle McCleaf",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Venice, Florida-based photographer and faculty at Ringling College of Art and Design. Known for intimate, autobiographical projects documenting her family, her mother, and the landscape of South Florida. Her work explores memory, female relationships, and the passage of time.",
+      "key_works": [
+        {
+          "title": "Convergence",
+          "year": 2008,
+          "url": null,
+          "notes": "2006–2008; autobiographical narratives of the transition from childhood to adulthood"
+        },
+        {
+          "title": "A Bee in Her Bonnet",
+          "year": 2014,
+          "url": null,
+          "notes": "2010–2014; McCleaf and her mother recreating her childhood memories together"
+        },
+        {
+          "title": "Orange Crush",
+          "year": null,
+          "url": null,
+          "notes": "Love letter to Florida, shot in honey-colored light"
+        },
+        {
+          "title": "Evie Lou and Laura Jane",
+          "year": 2016,
+          "url": null,
+          "notes": "2012–2016; documents a decades-long friendship between two women against the Florida landscape"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.noellemccleaf.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -2889,36 +3123,65 @@
     {
       "id": "scott-alario",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Scott Alario",
-      "birth_year": null,
+      "birth_year": 1983,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "portrait photography"
+      ],
+      "why_matter": "Providence-based photographer and RISD MFA graduate known for staged, fantastical family portraits that blend performance, multiple exposure, and large-format black-and-white photography. Creates visual fairy tales in collaboration with his wife and children. Represented by Kristen Lorello, NYC.",
+      "key_works": [
+        {
+          "title": "Family fairy tale series",
+          "year": null,
+          "url": null,
+          "notes": "Ongoing large-format staged portraits of his family using multiple exposure and experimental darkroom techniques"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "http://www.scottalario.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "sebastian-collett",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Sebastian Collett",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography"
+      ],
+      "why_matter": "Ohio-born photographer who grew up between Ohio and France and came to photography after an early career as a classical pianist, studying with Stephen Shore and Larry Fink at Bard College. His work explores liminal states, memory, and the passage of time. Work exhibited at the Philadelphia Museum of Art, Phoenix Museum of Art, and Aperture Gallery.",
+      "key_works": [
+        {
+          "title": "Liminal States series",
+          "year": null,
+          "url": null,
+          "notes": "Photographs exploring transition, memory, and the placement of the self in time"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "http://www.sebastiancollett.net/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -3438,24 +3701,6 @@
       "notes": ""
     },
     {
-      "id": "henri-cartier-bresson",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Henri Cartier Bresson",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
       "id": "henry-wessel",
       "created_at": "2026-05-04T03:01:36Z",
       "updated_at": "2026-05-04T03:33:12Z",
@@ -3544,38 +3789,41 @@
       "notes": ""
     },
     {
-      "id": "joel-meyerwitz",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Joel Meyerwitz",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
       "id": "joseph-michael-lopez",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:35:46Z",
       "name": "Joseph Michael Lopez",
-      "birth_year": null,
+      "birth_year": 1973,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "street photography"
+      ],
+      "why_matter": "New York-born photographer of Puerto Rican and Cuban heritage who began as an analog cinematographer before earning his MFA at Columbia University. His work has appeared on the covers of The New Yorker, New York magazine, and The New York Times Sunday Review. Work shown at MoMA Houston and the Museum of the City of New York.",
+      "key_works": [
+        {
+          "title": "Dear New Yorker",
+          "year": null,
+          "url": null,
+          "notes": "Series exhibited at South Street Seaport Museum, New York"
+        },
+        {
+          "title": "New York at Its Core: Future City Lab",
+          "year": 2016,
+          "url": null,
+          "notes": "Commissioned installation at the Museum of the City of New York"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://josephmlopez.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -3753,24 +4001,6 @@
           "url": "https://en.wikipedia.org/wiki/Paul_McDonough_(photographer)"
         }
       ],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "richard-kalver",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Richard Kalver",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
       "tags": [],
       "notes": ""
     },
@@ -4059,540 +4289,1328 @@
     {
       "id": "aaron-siskind",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Aaron Siskind",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1903,
+      "death_year": 1991,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "abstract photography",
+        "documentary photography"
+      ],
+      "why_matter": "Pivotal American photographer who bridged the Photo League's social documentary tradition and Abstract Expressionism. His close-up studies of peeling walls, worn surfaces, and graffiti parallel the paintings of Franz Kline and de Kooning. Long-time professor at IIT's Institute of Design and RISD.",
+      "key_works": [
+        {
+          "title": "The Harlem Document",
+          "year": 1940,
+          "url": null,
+          "notes": "1937–1940; collaborative Photo League documentary of Harlem neighborhood life"
+        },
+        {
+          "title": "Chicago",
+          "year": 1964,
+          "url": null,
+          "notes": "Aperture monograph; abstract studies of Chicago's urban surfaces"
+        },
+        {
+          "title": "Bucks County",
+          "year": null,
+          "url": null,
+          "notes": "Series of architectural photographs of old Pennsylvania farmhouses"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aaron_Siskind"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "alec-soth",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Alec Soth",
-      "birth_year": null,
+      "birth_year": 1969,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Minneapolis-based photographer and Magnum full member (2008) known for large-format road-trip narratives of American life. His debut 'Sleeping by the Mississippi' is one of the most celebrated photobooks of the 2000s. Recipient of the Santa Fe Prize (2003) and McKnight and Jerome Foundation fellowships.",
+      "key_works": [
+        {
+          "title": "Sleeping by the Mississippi",
+          "year": 2004,
+          "url": null,
+          "notes": "Steidl; large-format color photographs along the Mississippi River, 1999–2002"
+        },
+        {
+          "title": "Niagara",
+          "year": 2006,
+          "url": null,
+          "notes": "Steidl; documents Niagara Falls as a site of honeymoons and suicides"
+        },
+        {
+          "title": "Broken Manual",
+          "year": 2010,
+          "url": null,
+          "notes": "Steidl; 2006–2010; an underground guide for those seeking to escape civilization"
+        },
+        {
+          "title": "Songbook",
+          "year": 2015,
+          "url": null,
+          "notes": "MACK; black-and-white portraits of community gatherings across America"
+        },
+        {
+          "title": "I Know How Furiously Your Heart Is Beating",
+          "year": 2019,
+          "url": null,
+          "notes": "MACK; intimate studio portraits"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alec_Soth"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.alecsoth.com/photography/"
+        },
+        {
+          "label": "Magnum Photos",
+          "url": "https://www.magnumphotos.com/photographer/alec-soth/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "alexandra-boulat",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Alexandra Boulat",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1962,
+      "death_year": 2007,
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Paris-born photojournalist and co-founder of the VII Photo Agency (2001). Daughter of LIFE photographer Pierre Boulat. Covered the wars in Yugoslavia (1991–1999), Iraq, and the Israeli-Palestinian conflict. Work appeared in Time, Newsweek, Paris Match, and National Geographic.",
+      "key_works": [
+        {
+          "title": "Yugoslavia War Coverage",
+          "year": 1999,
+          "url": null,
+          "notes": "1991–1999; extensive documentation of the wars in Croatia, Bosnia, and Kosovo"
+        },
+        {
+          "title": "Iraq coverage",
+          "year": 2003,
+          "url": null,
+          "notes": "Coverage of the 2003 Iraq War and its aftermath"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alexandra_Boulat"
+        },
+        {
+          "label": "VII Foundation",
+          "url": "https://theviifoundation.org/profile/estate-alexandra-boulat/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "ami-vitale",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Ami Vitale",
-      "birth_year": null,
+      "birth_year": 1971,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "National Geographic contract photographer and filmmaker who has worked in over 100 countries, documenting the intersection of human conflict and environmental crisis. Founder of Vital Impacts. Known for her conservation work, particularly with pandas and northern white rhinos.",
+      "key_works": [
+        {
+          "title": "Panda Love",
+          "year": 2018,
+          "url": null,
+          "notes": "Monograph documenting giant pandas in captivity and their release into the wild"
+        },
+        {
+          "title": "Last Animals",
+          "year": null,
+          "url": null,
+          "notes": "Documents the northern white rhino conservation effort in Kenya"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ami_Vitale"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.amivitale.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "august-sander",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "August Sander",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1876,
+      "death_year": 1964,
+      "nationality": "German",
+      "era": "early",
+      "medium": [
+        "portrait photography",
+        "documentary photography"
+      ],
+      "why_matter": "The most important German portrait photographer of the early 20th century. His monumental project 'People of the 20th Century' systematically portrayed all classes and types of Weimar Republic Germany. His 1929 book 'Face of Our Time' was seized and destroyed by the Nazis in 1936.",
+      "key_works": [
+        {
+          "title": "Face of Our Time (Antlitz der Zeit)",
+          "year": 1929,
+          "url": null,
+          "notes": "60 portraits from his 'People of the 20th Century' project; plates destroyed by Nazis in 1936"
+        },
+        {
+          "title": "People of the 20th Century",
+          "year": 1911,
+          "url": null,
+          "notes": "Lifelong project begun 1911; systematic photographic portrait of German society across all classes and occupations"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/August_Sander"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "bill-owens",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Bill Owens",
-      "birth_year": null,
+      "birth_year": 1938,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography"
+      ],
+      "why_matter": "California-based photographer whose 1972 book 'Suburbia' is one of the most influential documentary photobooks ever made — a deadpan, affectionate portrait of American suburban life in Livermore, California. Guggenheim Fellow (1976). Work held at MoMA, the Getty, the Met, and the Smithsonian.",
+      "key_works": [
+        {
+          "title": "Suburbia",
+          "year": 1972,
+          "url": null,
+          "notes": "Straight documentary portraits of suburban families in Livermore, California; a landmark of American social documentary"
+        },
+        {
+          "title": "Our Kind of People",
+          "year": 1975,
+          "url": null,
+          "notes": "Continuation of the suburban documentary project"
+        },
+        {
+          "title": "Working",
+          "year": 1977,
+          "url": null,
+          "notes": "Documentary portraits of Americans at work"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bill_Owens_(photographer)"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.billowens.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "brassai",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Brassai",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1899,
+      "death_year": 1984,
+      "nationality": "French",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Hungarian-born photographer who became the definitive chronicler of Paris by night. His 1933 book 'Paris de Nuit' captured the city's underworld — prostitutes, criminals, cafés — with unprecedented intimacy. Also photographed Picasso, Dalí, Matisse, and the Parisian art world. Born Gyula Halász; took his name from his hometown Brassó.",
+      "key_works": [
+        {
+          "title": "Paris de Nuit (Paris After Dark)",
+          "year": 1933,
+          "url": null,
+          "notes": "First and most iconic photobook; 64 photographs of Paris at night, its cafés, brothels, and street life"
+        },
+        {
+          "title": "The Secret Paris of the 30s",
+          "year": 1976,
+          "url": null,
+          "notes": "Documents the hidden nocturnal world of 1930s Paris"
+        },
+        {
+          "title": "Picasso & Company",
+          "year": 1966,
+          "url": null,
+          "notes": "Documents his 40-year friendship and photographic study of Pablo Picasso"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brassa%C3%AF"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "bruce-davidson",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Bruce Davidson",
-      "birth_year": null,
+      "birth_year": 1933,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "street photography"
+      ],
+      "why_matter": "Magnum photographer since 1958 known for deep, empathetic long-term documentary projects. His 'East 100th Street' (1970) was the first photography show at MoMA focused on a living community. First recipient of the National Endowment for the Arts photography grant (1967). Guggenheim Fellow.",
+      "key_works": [
+        {
+          "title": "Brooklyn Gang",
+          "year": 1959,
+          "url": null,
+          "notes": "Intimate documentation of a Brooklyn teenage gang over one summer"
+        },
+        {
+          "title": "East 100th Street",
+          "year": 1970,
+          "url": null,
+          "notes": "Harvard University Press; two-year documentation of a block in East Harlem; MoMA exhibition 1970"
+        },
+        {
+          "title": "Subway",
+          "year": 1986,
+          "url": null,
+          "notes": "Aperture; three years photographing New York City subway riders with a 4x5 camera and flash"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bruce_Davidson_(photographer)"
+        },
+        {
+          "label": "Magnum Photos",
+          "url": "https://www.magnumphotos.com/photographer/bruce-davidson/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "carl-de-keyzer",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Carl de Keyzer",
-      "birth_year": null,
+      "birth_year": 1958,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Belgian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Belgian photographer and Magnum full member (1994) known for large-scale documentary projects on power, ideology, and institutions. Co-founded the XYZ Photography Gallery in Ghent. His series on the Soviet Union and Siberian prison camps are landmark works of post-Cold War documentary photography.",
+      "key_works": [
+        {
+          "title": "Homo Sovieticus",
+          "year": 1989,
+          "url": null,
+          "notes": "Documents the collapse of the Soviet Union"
+        },
+        {
+          "title": "ZONA",
+          "year": 2003,
+          "url": null,
+          "notes": "Visits to 50 prison camps in Siberia"
+        },
+        {
+          "title": "Trinity",
+          "year": 2007,
+          "url": null,
+          "notes": "Conceptual triptych on the trinity of power: nuclear, religious, and political"
+        },
+        {
+          "title": "DPR Korea",
+          "year": 2017,
+          "url": null,
+          "notes": "Rare documentary access inside North Korea"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carl_De_Keyzer"
+        },
+        {
+          "label": "Magnum Photos",
+          "url": "https://www.magnumphotos.com/photographer/carl-de-keyzer/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "cornell-capa",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:55:03Z",
       "name": "Cornell Capa",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1918,
+      "death_year": 2008,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Hungarian-American photojournalist, younger brother of Robert Capa, and founder of the International Center of Photography (ICP) in New York (1974). Life magazine staff photographer (1946) and Magnum member (1954). Coined the term 'concerned photographer' to describe documentary work with a humanist mission.",
+      "key_works": [
+        {
+          "title": "The Concerned Photographer",
+          "year": 1967,
+          "url": null,
+          "notes": "Series of exhibitions and books defining humanist documentary photography; led directly to the founding of ICP"
+        },
+        {
+          "title": "JFK",
+          "year": null,
+          "url": null,
+          "notes": "Extensive coverage of John F. Kennedy for Life magazine"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cornell_Capa"
+        },
+        {
+          "label": "ICP",
+          "url": "https://www.icp.org/browse/archive/constituents/cornell-capa"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "dorothea-lange",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Dorothea Lange",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1895,
+      "death_year": 1965,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "FSA photographer whose image 'Migrant Mother' (1936) became the defining photograph of the Great Depression. Also documented the forced internment of Japanese Americans during WWII. Guggenheim Fellow. Her empathetic approach to social documentary photography set the standard for humanist documentary work.",
+      "key_works": [
+        {
+          "title": "Migrant Mother",
+          "year": 1936,
+          "url": null,
+          "notes": "Florence Owens Thompson in Nipomo, California; the most reproduced photograph in history"
+        },
+        {
+          "title": "White Angel Breadline",
+          "year": 1933,
+          "url": null,
+          "notes": "Her first major documentary photograph; a man amid Depression-era unemployed in San Francisco"
+        },
+        {
+          "title": "An American Exodus",
+          "year": 1939,
+          "url": null,
+          "notes": "Book with Paul Taylor documenting the migration of Dust Bowl farmers"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dorothea_Lange"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "edward-s-curtis",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Edward S. Curtis",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1868,
+      "death_year": 1952,
+      "nationality": "American",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "portrait photography"
+      ],
+      "why_matter": "American photographer who spent 30 years documenting over 80 Native American tribes in 20 volumes with 1,500 photographs. His work — funded by J.P. Morgan — is one of the most comprehensive records of Native American life ever produced, though also criticized for staging and romanticizing his subjects.",
+      "key_works": [
+        {
+          "title": "The North American Indian",
+          "year": 1930,
+          "url": null,
+          "notes": "20-volume, 1,500-photograph project documenting 80 Native American tribes (1907–1930); funded by J.P. Morgan"
+        },
+        {
+          "title": "In a Piegan Lodge",
+          "year": 1910,
+          "url": null,
+          "notes": "One of his most iconic images from the series"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edward_S._Curtis"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "edweard-muybridge",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Edweard Muybridge",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1830,
+      "death_year": 1904,
+      "nationality": "British",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "scientific photography"
+      ],
+      "why_matter": "English-American photographer who revolutionized the understanding of motion by proving a galloping horse goes fully airborne. His stop-motion sequences are the direct precursors of cinema. Invented the zoopraxiscope (1881), the first device to project moving images from photographs.",
+      "key_works": [
+        {
+          "title": "The Horse in Motion",
+          "year": 1878,
+          "url": null,
+          "notes": "Sequence proving all four of a galloping horse's hooves leave the ground simultaneously; commissioned by Leland Stanford"
+        },
+        {
+          "title": "Animal Locomotion",
+          "year": 1887,
+          "url": null,
+          "notes": "University of Pennsylvania; 781-plate portfolio of humans and animals in motion, 1884–1887"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eadweard_Muybridge"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "elliott-erwitt",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Elliott Erwitt",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1928,
+      "death_year": 2023,
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "street photography",
+        "photojournalism"
+      ],
+      "why_matter": "Paris-born, New York-based Magnum photographer (joined 1953) celebrated for his wit, warmth, and deadpan humor. Known for finding absurdist, tender moments in everyday life — and for a lifelong love of photographing dogs. Former president of Magnum. Work appeared in Life, Look, Holiday, and Collier's.",
+      "key_works": [
+        {
+          "title": "Dog Dogs",
+          "year": 1998,
+          "url": null,
+          "notes": "Collection of his celebrated dog photography spanning decades"
+        },
+        {
+          "title": "Snaps",
+          "year": 2001,
+          "url": null,
+          "notes": "Phaidon retrospective of his street and personal work"
+        },
+        {
+          "title": "Personal Best",
+          "year": 2017,
+          "url": null,
+          "notes": "teNeues; his own selection of his finest images"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elliott_Erwitt"
+        },
+        {
+          "label": "Magnum Photos",
+          "url": "https://www.magnumphotos.com/photographer/elliott-erwitt/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "gordon-parks",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Gordon Parks",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1912,
+      "death_year": 2006,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "photojournalism",
+        "documentary photography",
+        "film"
+      ],
+      "why_matter": "Multi-disciplinary American artist who was the first Black staff photographer at Life magazine (1948) and the first Black director of a major Hollywood studio film ('The Learning Tree,' 1969). His images of segregation and the Civil Rights movement helped change American public opinion. Also a composer, novelist, and poet.",
+      "key_works": [
+        {
+          "title": "American Gothic",
+          "year": 1942,
+          "url": null,
+          "notes": "Portrait of Ella Watson, a Black government charwoman, in front of the American flag; a landmark of anti-racist documentary"
+        },
+        {
+          "title": "A Choice of Weapons",
+          "year": 1966,
+          "url": null,
+          "notes": "Autobiography documenting his rise from poverty in Kansas to Life magazine"
+        },
+        {
+          "title": "Flavio",
+          "year": 1961,
+          "url": null,
+          "notes": "Life essay on a Brazilian boy living in Rio's favelas; sparked a massive public relief campaign"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gordon_Parks"
+        },
+        {
+          "label": "Gordon Parks Foundation",
+          "url": "https://www.gordonparksfoundation.org/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "irina-rozovsky",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Irina Rozovsky",
-      "birth_year": null,
+      "birth_year": 1981,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Moscow-born, Georgia-based photographer whose lyrical work explores diaspora, cultural memory, and the relationship between landscape and interior states. Work held at MoMA and the Metropolitan Museum. Runs the photography space The Humid with photographer Mark Steinmetz.",
+      "key_works": [
+        {
+          "title": "One to Nothing",
+          "year": 2011,
+          "url": null,
+          "notes": "Kehrer Verlag; first monograph"
+        },
+        {
+          "title": "Island in My Mind",
+          "year": 2015,
+          "url": null,
+          "notes": "Verlag Kettler; photographs of Cuba; winner of the Dummy Award at Kassel Photobook Festival 2014"
+        },
+        {
+          "title": "In Plain Air",
+          "year": 2021,
+          "url": null,
+          "notes": "MACK; third monograph"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Irina_Rozovsky"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.irinar.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "jack-delano",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Jack Delano",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1914,
+      "death_year": 1997,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Ukrainian-born American FSA photographer who settled permanently in Puerto Rico after a 1941 assignment, becoming the island's most important documentary photographer. Also a composer, cartoonist, filmmaker, and founder of Puerto Rico's first public television station (WIPR, 1957).",
+      "key_works": [
+        {
+          "title": "FSA Puerto Rico Documentation",
+          "year": 1941,
+          "url": null,
+          "notes": "Farm Security Administration photographs documenting Puerto Rican life during and after WWII"
+        },
+        {
+          "title": "Photographic Memories",
+          "year": 1990,
+          "url": null,
+          "notes": "Smithsonian Institution Press; memoir with photographs"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_Delano"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "jacob-riis",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Jacob Riis",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1849,
+      "death_year": 1914,
+      "nationality": "American",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Danish-American journalist and social reformer whose 1890 book 'How the Other Half Lives' shocked American society with flash photographs of New York City slum conditions. His work directly influenced Theodore Roosevelt and led to the first major tenement housing legislation. A founding figure of social documentary photography.",
+      "key_works": [
+        {
+          "title": "How the Other Half Lives",
+          "year": 1890,
+          "url": null,
+          "notes": "Landmark social documentary combining text and photographs of New York tenement life; prompted major housing reform"
+        },
+        {
+          "title": "The Battle with the Slum",
+          "year": 1902,
+          "url": null,
+          "notes": "Follow-up book documenting progress on tenement reform in New York City"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jacob_Riis"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "james-nachtwey",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "James Nachtwey",
-      "birth_year": null,
+      "birth_year": 1948,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "America's most decorated war photographer, known for his unflinching coverage of conflicts in El Salvador, South Africa, the former Yugoslavia, Rwanda, and Iraq. Five-time Robert Capa Gold Medal winner. Time contract photographer since 1984. Subject of the Academy Award-nominated documentary 'War Photographer' (2001).",
+      "key_works": [
+        {
+          "title": "Inferno",
+          "year": 1999,
+          "url": null,
+          "notes": "Phaidon; career retrospective of his war and humanitarian crisis coverage"
+        },
+        {
+          "title": "Memoria",
+          "year": 2022,
+          "url": null,
+          "notes": "Retrospective monograph spanning his 40-year career"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_Nachtwey"
+        },
+        {
+          "label": "Official website",
+          "url": "http://www.jamesnachtwey.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "joachim-ladefoged",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T19:58:00Z",
       "name": "Joachim Ladefoged",
-      "birth_year": null,
+      "birth_year": 1970,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Danish",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Award-winning Danish photographer and member of the VII Photo Agency (since 2004) who began photographing from a wheelchair at age 16 after being diagnosed with arthritis. Known for inventive documentary work across sports, conflict, and human interest stories. His first book 'Albanians' (2000) documents post-communist Albania.",
+      "key_works": [
+        {
+          "title": "Albanians",
+          "year": 2000,
+          "url": null,
+          "notes": "Documents turbulent life in Albania between 1997–1999 during its collapse and recovery"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.joachimladefoged.com/"
+        },
+        {
+          "label": "VII Foundation",
+          "url": "https://theviifoundation.org/profile/joachim-ladefoged/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "john-stanmeyer",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "John Stanmeyer",
-      "birth_year": null,
+      "birth_year": 1964,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Co-founder of VII Photo Agency (2001) and National Geographic contract photographer. Winner of the World Press Photo of the Year, Robert Capa Gold Medal, and National Magazine Award for Photojournalism. Produced 18 Time magazine covers and over 12 National Geographic stories.",
+      "key_works": [
+        {
+          "title": "Signal",
+          "year": 2014,
+          "url": null,
+          "notes": "World Press Photo of the Year 2014; African migrants on a beach in Djibouti raising phones to catch a signal from Somalia"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Stanmeyer"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.stanmeyer.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "john-vachon",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "John Vachon",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1914,
+      "death_year": 1975,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "FSA photographer who came to the camera accidentally as a file clerk, then became one of the project's most sensitive documentarians. Later a staff photographer for Look magazine (1948–1971). Father of independent film producer Christine Vachon.",
+      "key_works": [
+        {
+          "title": "FSA Photographs",
+          "year": 1942,
+          "url": null,
+          "notes": "Extensive documentation of rural America, the Midwest, and the South for the Farm Security Administration, 1937–1942"
+        },
+        {
+          "title": "Poland",
+          "year": 1946,
+          "url": null,
+          "notes": "UNRRA assignment documenting postwar reconstruction in Poland"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Vachon"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "joseph-koudelka",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Joseph Koudelka",
-      "birth_year": null,
+      "birth_year": 1938,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "fine art photography"
+      ],
+      "why_matter": "Czech-born French photographer who anonymously documented the 1968 Soviet invasion of Prague (Robert Capa Gold Medal, 1969), then defected and joined Magnum (1971). His decade-long study of Roma communities across Europe, 'Gypsies,' is one of the great documentary bodies of work of the 20th century. Hasselblad Award 1992.",
+      "key_works": [
+        {
+          "title": "Invasion Prague",
+          "year": 1968,
+          "url": null,
+          "notes": "Photographs of the Soviet invasion of Czechoslovakia; published anonymously as 'P.P.' (Prague Photographer); Robert Capa Gold Medal 1969"
+        },
+        {
+          "title": "Gypsies",
+          "year": 1975,
+          "url": null,
+          "notes": "Aperture; decade-long documentation of Roma communities across Europe"
+        },
+        {
+          "title": "Exiles",
+          "year": 1988,
+          "url": null,
+          "notes": "Documents his years of stateless wandering across Europe after defecting from Czechoslovakia"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Josef_Koudelka"
+        },
+        {
+          "label": "Magnum Photos",
+          "url": "https://www.magnumphotos.com/photographer/josef-koudelka/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "larry-clark",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Larry Clark",
-      "birth_year": null,
+      "birth_year": 1943,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "film"
+      ],
+      "why_matter": "Tulsa-born photographer and filmmaker whose debut book 'Tulsa' (1971) — an unflinching insider document of drug use and violence among his teenage friends — permanently changed what documentary photography could show. His film 'Kids' (1995) extended that confrontational approach to cinema.",
+      "key_works": [
+        {
+          "title": "Tulsa",
+          "year": 1971,
+          "url": null,
+          "notes": "Rapoport Press; raw documentation of drug use, sex, and violence among his teenage peers in Tulsa, Oklahoma"
+        },
+        {
+          "title": "Teenage Lust",
+          "year": 1983,
+          "url": null,
+          "notes": "Continuation of his autobiographical exploration of adolescence and sexuality"
+        },
+        {
+          "title": "Kids",
+          "year": 1995,
+          "url": null,
+          "notes": "Film directed by Clark; controversial portrait of New York City teenage culture"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Larry_Clark"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "lewis-hine",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Lewis Hine",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1874,
+      "death_year": 1940,
+      "nationality": "American",
+      "era": "early",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Sociologist turned photographer whose covert images of child laborers in mills, mines, and factories from 1908–1918 directly led to the passage of the first US child labor laws. Also documented Ellis Island immigrants and Empire State Building construction workers. A founding figure of social documentary photography.",
+      "key_works": [
+        {
+          "title": "Child Labor Documentation",
+          "year": 1918,
+          "url": null,
+          "notes": "1908–1918; over 5,000 photographs for the National Child Labor Committee exposing child labor across the United States"
+        },
+        {
+          "title": "Ellis Island",
+          "year": 1909,
+          "url": null,
+          "notes": "Portraits of immigrants arriving at Ellis Island, 1904–1909"
+        },
+        {
+          "title": "Men at Work",
+          "year": 1932,
+          "url": null,
+          "notes": "Documents the construction of the Empire State Building"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lewis_Hine"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "louis-daguerre",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Louis Daguerre",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1787,
+      "death_year": 1851,
+      "nationality": "French",
+      "era": "early",
+      "medium": [
+        "daguerreotype photography"
+      ],
+      "why_matter": "French artist and inventor who announced the daguerreotype process to the world in 1839 — the first publicly announced and practically viable photographic process. His invention, made freely available by the French government, triggered a global revolution in image-making and is the direct ancestor of all photography.",
+      "key_works": [
+        {
+          "title": "Boulevard du Temple",
+          "year": 1838,
+          "url": null,
+          "notes": "Among the earliest photographs to include a human figure; a man having his shoes shined appears on an otherwise motion-blurred Paris street"
+        },
+        {
+          "title": "Still Life with Plaster Casts",
+          "year": 1837,
+          "url": null,
+          "notes": "One of the earliest surviving daguerreotypes"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Louis_Daguerre"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "manuel-alvarez-bravo",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Manuel Alvarez Bravo",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1902,
+      "death_year": 2002,
+      "nationality": "Mexican",
+      "era": "mid-century",
+      "medium": [
+        "fine art photography",
+        "surrealist photography"
+      ],
+      "why_matter": "The most important Mexican photographer of the 20th century, active for over seven decades. His poetic, Surrealist-inflected images of everyday Mexican life were championed by André Breton, Henri Cartier-Bresson, and Frida Kahlo. Lived to 100 years old, producing work from the 1920s through the 1990s.",
+      "key_works": [
+        {
+          "title": "The Good Reputation Sleeping",
+          "year": 1939,
+          "url": null,
+          "notes": "Iconic Surrealist image of a bandaged nude amid cactus; used by André Breton for a Surrealism exhibition cover"
+        },
+        {
+          "title": "Optical Parable",
+          "year": 1931,
+          "url": null,
+          "notes": "Photograph of an optician's shop window; one of his most celebrated images"
+        },
+        {
+          "title": "Striking Worker, Assassinated",
+          "year": 1934,
+          "url": null,
+          "notes": "Political documentary image commissioned by Diego Rivera"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manuel_%C3%81lvarez_Bravo"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "margaret-bourkewhite",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:32Z",
       "name": "Margaret Bourke-White",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1904,
+      "death_year": 1971,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "photojournalism",
+        "documentary photography"
+      ],
+      "why_matter": "Life magazine's first female photojournalist and one of the most daring photographers of the 20th century. Her image appeared on Life's very first cover (1936). First foreign photographer permitted to photograph the Soviet Union (1930). First female war photographer accredited to the US Army in WWII. Documented the liberation of Buchenwald.",
+      "key_works": [
+        {
+          "title": "Fort Peck Dam",
+          "year": 1936,
+          "url": null,
+          "notes": "Appeared on the cover of Life magazine's inaugural issue, November 23, 1936"
+        },
+        {
+          "title": "You Have Seen Their Faces",
+          "year": 1937,
+          "url": null,
+          "notes": "With Erskine Caldwell; 75 photographs documenting poverty among Southern sharecroppers"
+        },
+        {
+          "title": "Buchenwald",
+          "year": 1945,
+          "url": null,
+          "notes": "Documents the liberation of Buchenwald concentration camp with Patton's Third Army"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Bourke-White"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "marion-post-wolcott",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Marion Post Wolcott",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "birth_year": 1910,
+      "death_year": 1990,
+      "nationality": "American",
+      "era": "mid-century",
+      "medium": [
+        "documentary photography"
+      ],
+      "why_matter": "FSA photographer who produced over 9,000 images documenting the Depression-era South from 1938–1942 — the first woman given a full-time FSA appointment. Her images of poverty, segregation, and Jim Crow laws in the rural South are essential documents of the period.",
+      "key_works": [
+        {
+          "title": "FSA Southern Documentation",
+          "year": 1942,
+          "url": null,
+          "notes": "1938–1942; over 9,000 photographs of poverty, tenant farmers, and racial segregation across the American South for the Farm Security Administration"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marion_Post_Wolcott"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "mark-steinmetz",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-05-04T20:00:17Z",
       "name": "Mark Steinmetz",
-      "birth_year": null,
+      "birth_year": 1961,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Athens, Georgia-based photographer and Guggenheim Fellow known for quiet, luminous black-and-white photographs of ordinary people in everyday Southern landscapes. Yale MFA (1986). Work held at MoMA, the Whitney, and the High Museum. Husband of photographer Irina Rozovsky.",
+      "key_works": [
+        {
+          "title": "South",
+          "year": 2007,
+          "url": null,
+          "notes": "Steidl; black-and-white photographs of the American South"
+        },
+        {
+          "title": "Greater Atlanta",
+          "year": 2007,
+          "url": null,
+          "notes": "Steidl; portraits and landscapes from the Atlanta metropolitan area"
+        },
+        {
+          "title": "The Players",
+          "year": 2012,
+          "url": null,
+          "notes": "Steidl; photographs of amateur baseball players in the South"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark_Steinmetz"
+        },
+        {
+          "label": "Official website",
+          "url": "https://www.marksteinmetz.net/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -8849,24 +9867,6 @@
       "created_at": "2026-05-04T03:01:36Z",
       "updated_at": "2026-05-04T03:01:36Z",
       "name": "Alaa Al-Marjani",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "micha-baram",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Micha Bar-Am",
       "birth_year": null,
       "death_year": null,
       "nationality": "",
@@ -35567,24 +36567,6 @@
       "notes": ""
     },
     {
-      "id": "james-vanderzee",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "James VanDerZee",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
       "id": "carlton-e-watkins",
       "created_at": "2026-05-04T03:01:36Z",
       "updated_at": "2026-05-04T03:01:36Z",
@@ -35926,24 +36908,6 @@
       "created_at": "2026-05-04T03:01:36Z",
       "updated_at": "2026-05-04T03:01:36Z",
       "name": "Gisèle Freund",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jacqueshenri-lartigue",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jacques-Henri Lartigue",
       "birth_year": null,
       "death_year": null,
       "nationality": "",
@@ -64902,2666 +65866,53 @@
       "notes": ""
     },
     {
-      "id": "umberto-verdoliva",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Umberto Verdoliva",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "pierre-verger",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Pierre Verger",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "astrid-verhoef",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Astrid Verhoef",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "mo-verlaan",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Mo Verlaan",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "eddy-verloes",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Eddy Verloes",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "dorte-verner",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Dorte Verner",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "bissera-videnova",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Bissera Videnova",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "gabriele-viertel",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Gabriele Viertel",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "ludovic-vivard",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Ludovic Viévard",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tommi-viitala",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Tommi Viitala",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "thomas-vijayan",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Thomas Vijayan",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "pol-viladoms",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Pol Viladoms",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "carmen-villar",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Carmen Villar",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "hannah-villiger",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Hannah Villiger",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "anneclaire-vimal-du-monteil",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Anne-Claire Vimal du Monteil",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "robert-virga",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Robert Virga",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tj-vissing",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "TJ Vissing",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "lorenzo-vitali",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Lorenzo Vitali",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "joe-vitone",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Joe Vitone",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "olivia-vivanco",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Olivia Vivanco",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "christian-vizl",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Christian Vizl",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "elke-vogelsang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Elke Vogelsang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "kamil-vojnar",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Kamil Vojnar",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "sander-vos",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Sander Vos",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "patrick-wack",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Patrick Wack",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "oded-wagenstein",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Oded Wagenstein",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "gary-wagner",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Gary Wagner",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "gerhard-wagner",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Gerhard Wagner",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "junichi-wajda",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Junichi Wajda",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "zakaria-wakrim",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Zakaria Wakrim",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "max-waldman",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Max Waldman",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "dougie-wallace",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Dougie Wallace",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "garry-waller",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Garry Waller",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "brad-walls",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Brad Walls",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jacqueline-walters",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jacqueline Walters",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "vivian-wan",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Vivian Wan",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "yixu-wang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Yixu Wang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "junxian-wang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Junxian Wang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "julie-wang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Julie Wang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "frank-ward",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Frank Ward",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "helen-warner",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Helen Warner",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "julian-wasser",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Julian Wasser",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "yuji-watanabe",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Yuji Watanabe",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "hiroshi-watanabe",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Hiroshi Watanabe",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "margaret-watkins",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Margaret Watkins",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "kim-watson",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Kim Watson",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "emily-m-watson",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Emily M Watson",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "todd-webb",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Todd Webb",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "susan-weiss",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Susan Weiss",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "sabine-weiss",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Sabine Weiss",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "lauren-welles",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Lauren Welles",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jack-welpott",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jack Welpott",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jakub-wencek",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jakub Wencek",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "christian-werner",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Christian Werner",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "alfred-wertheimer",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Alfred Wertheimer",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "arne-wesenberg",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Arne Wesenberg",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "dean-west",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Dean West",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "katherine-westerhout",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Katherine Westerhout",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "cara-weston",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Cara Weston",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "edward-henry-weston",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Edward Henry Weston",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "stig-marlon-weston",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Stig Marlon Weston",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "grace-weston",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Grace Weston",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "derrick-whaley",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Derrick Whaley",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "nicholas-white",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Nicholas White",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "cally-whitham",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Cally Whitham",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "stephen-wicks",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Stephen Wicks",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "priyo-widdi",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Priyo Widdi",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "alan-wieder",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Alan Wieder",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "elliott-wilcox",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Elliott Wilcox",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "lara-wilde",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Lara Wilde",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "thomas-wilder",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Thomas Wilder",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "stephen-wilkes",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Stephen Wilkes",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "francis-a-willey",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Francis A. Willey",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "graeme-williams",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Graeme Williams",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tatiana-wills",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Tatiana Wills",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "matt-wilson",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Matt Wilson",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "carmen-winant",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Carmen Winant",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "karlynne-wintels",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Karlynne Wintels",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "dan-winters",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Dan Winters",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "wendel-wirth",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Wendel Wirth",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "krzysztof-wladyka",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Krzysztof Wladyka",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "wiktoria-wojciechowska",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Wiktoria Wojciechowska",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jon-wollenhaupt",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jon Wollenhaupt",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "victor-wong",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Victor Wong",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "yoong-wah-alex-wong",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Yoong Wah Alex Wong",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "susan-worsham",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Susan Worsham",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "bastiaan-woudt",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Bastiaan Woudt",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "thomas-wrede",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Thomas Wrede",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "alison-wright",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Alison Wright",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "willie-anne-wright",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Willie Anne Wright",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "wang-wusheng",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Wang Wusheng",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "rico-x",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Rico X.",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "zhang-xiao",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Zhang Xiao",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "vanias-xydas",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Vanias Xydas",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "marcus-yam",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Marcus Yam",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "takeshi-yamamoto",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Takeshi Yamamoto",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "masao-yamamoto",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Masao Yamamoto",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "iwao-yamawaki",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Iwao Yamawaki",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "chris-yan",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Chris Yan",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "samantha-yancey",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Samantha Yancey",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jianwei-yang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jianwei Yang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "lu-yanpeng",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Lu Yanpeng",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "david-yarrow",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "David Yarrow",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "nakaji-yasui",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Nakaji Yasui",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "humberto-ybarra",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Humberto Ybarra",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "peter-ydeen",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Peter Ydeen",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "a-yin",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "A Yin",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "yang-yongliang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Yang Yongliang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "torrance-york",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Torrance York",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "kimiko-yoshida",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Kimiko Yoshida",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "svetlin-yosifov",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Svetlin Yosifov",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "carl-young",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Carl Young",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "beamie-young",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Beamie Young",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "michael-young",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Michael Young",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "antti-yrjnen",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Antti Yrjönen",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tianhu-yuan",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Tianhu Yuan",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "dianne-yudelson",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Dianne Yudelson",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "etinosa-yvonne",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Etinosa Yvonne",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tariq-zaidi",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Tariq Zaidi",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "erberto-zani",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Erberto Zani",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "alessandro-zanoni",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Alessandro Zanoni",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "sajedeh-zarei",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Sajedeh Zarei",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "alvaro-ybarra-zavala",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Alvaro Ybarra Zavala",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "piotr-zbierski",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Piotr Zbierski",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "marcos-zegers",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Marcos Zegers",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "georgi-zelma",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Georgi Zelma",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "chenglong-zhang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Chenglong Zhang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "wenxin-zhang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Wenxin Zhang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "jingyi-zhang",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Jingyi Zhang",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "yelena-zhavoronkova",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Yelena Zhavoronkova",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "liu-zheng",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Liu Zheng",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "li-zhensheng",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Li Zhensheng",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "oksana-zhila",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Oksana Zhila",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "mi-zhou",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Mi Zhou",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "cheng-zhu",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Cheng Zhu",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "anka-zhuravleva",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Anka Zhuravleva",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "george-zimbel",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "George Zimbel",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "tom-zimberoff",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Tom Zimberoff",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "fokion-zissiadis",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Fokion Zissiadis",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "laura-jean-zito",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Laura Jean Zito",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "francesco-zizola",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Francesco Zizola",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "ali-zolghadri",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Ali Zolghadri",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "erika-zolli",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Erika Zolli",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "chiara-zonca",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Chiara Zonca",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "michele-zousmer",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Michele Zousmer",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "reisinger-zsuzsanna",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Reisinger Zsuzsanna",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "sergey-zubov",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Sergey Zubov",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
-      "tags": [],
-      "notes": ""
-    },
-    {
-      "id": "giancarlo-zuccarone",
-      "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
-      "name": "Giancarlo Zuccarone",
-      "birth_year": null,
-      "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
-      "literature_ids": [],
-      "gallery_ids": [],
-      "external_links": [],
+      "id": "chris-jordan",
+      "created_at": "2026-05-04T19:38:48Z",
+      "updated_at": "2026-05-04T19:38:48Z",
+      "name": "Chris Jordan",
+      "birth_year": null,
+      "death_year": null,
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "documentary photography"
+      ],
+      "why_matter": "Seattle-based photographer and former corporate lawyer whose large-scale composite images make abstract statistics about mass consumption viscerally visible. His \"Running the Numbers\" series (2006–) constructs iconic images from thousands of photographed objects — 240,000 plastic bags, 2.4 million pieces of ocean plastic — to confront the scale of environmental destruction. His film \"Albatross\" documents plastic pollution on Midway Atoll.",
+      "key_works": [
+        {
+          "title": "Intolerable Beauty",
+          "year": 2005,
+          "url": null,
+          "notes": "2003–2005; photographs of industrial waste and consumer refuse in American shipping ports"
+        },
+        {
+          "title": "Running the Numbers: An American Self-Portrait",
+          "year": 2006,
+          "url": "https://www.chrisjordan.com/gallery/rtn/",
+          "notes": "Ongoing series; large composite images visualizing US consumption statistics"
+        },
+        {
+          "title": "Running the Numbers II: Portraits of Global Mass Culture",
+          "year": 2009,
+          "url": null,
+          "notes": "Extends the series to global environmental data"
+        },
+        {
+          "title": "Midway: Message from the Gyre",
+          "year": null,
+          "url": null,
+          "notes": "Photographs of albatross chicks on Midway Atoll whose stomachs are filled with plastic debris from the Pacific Ocean"
+        }
+      ],
+      "literature_ids": [],
+      "gallery_ids": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.chrisjordan.com/"
+        }
+      ],
       "tags": [],
       "notes": ""
     }
