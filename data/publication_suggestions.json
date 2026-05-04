@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "module": "publication_suggestions",
+  "updated_at": "2026-05-03T12:00:00Z",
+  "items": [
+    {
+      "id": "pub-2026-04-22-aperture-spring",
+      "created_at": "2026-05-03T12:00:00Z",
+      "updated_at": "2026-05-03T12:00:00Z",
+      "title": "Aperture Magazine, Issue 254: 'The City'",
+      "author": "Various (ed. Michael Famighetti)",
+      "year": 2026,
+      "type": "journal",
+      "description": "Spring 2026 issue exploring photography of and in cities.",
+      "source_url": "https://aperture.org/magazine/the-city/",
+      "found_at": "2026-04-22T10:00:00Z",
+      "relevance_note": "Connects directly to your urban portraiture interests and the Moriyama corner of the library.",
+      "status": "suggested",
+      "promoted_to_literature_id": null,
+      "tags": ["journal", "aperture", "urbanism"],
+      "notes": ""
+    },
+    {
+      "id": "pub-2026-04-30-mack-tillmans",
+      "created_at": "2026-05-03T12:00:00Z",
+      "updated_at": "2026-05-03T12:00:00Z",
+      "title": "Wolfgang Tillmans: Lights Out",
+      "author": "Wolfgang Tillmans, with essays by Doug Eklund",
+      "year": 2026,
+      "type": "book",
+      "description": "New monograph from MACK collecting Tillmans's club photography from 2015-2024.",
+      "source_url": "https://mackbooks.us",
+      "found_at": "2026-04-30T15:30:00Z",
+      "relevance_note": "Tillmans's club work is a thread you've been wanting to study. Pairs with the Pace opening on May 21.",
+      "status": "suggested",
+      "promoted_to_literature_id": null,
+      "tags": ["monograph", "tillmans", "mack"],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://the-photo-project.local/schema/v1.json",
+  "title": "The Photo Project Data Schema",
+  "version": "1.0.1",
+  "description": "Schema for the six-module photography research platform. See schema.md for the human-readable spec.",
+  "$defs": {
+    "iso_datetime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "iso_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "id_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "tag_array": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "id_slug_array": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/id_slug" },
+      "default": []
+    },
+    "literature_type": {
+      "enum": ["book", "paper", "journal", "essay"]
+    },
+    "shared_fields": {
+      "type": "object",
+      "properties": {
+        "id":         { "$ref": "#/$defs/id_slug" },
+        "created_at": { "$ref": "#/$defs/iso_datetime" },
+        "updated_at": { "$ref": "#/$defs/iso_datetime" },
+        "tags":       { "$ref": "#/$defs/tag_array" },
+        "notes":      { "type": "string", "default": "" }
+      },
+      "required": ["id", "created_at", "updated_at"]
+    },
+    "literature": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "title":               { "type": "string" },
+            "authors":             { "type": "array", "items": { "type": "string" } },
+            "year":                { "type": ["integer", "null"] },
+            "type":                { "$ref": "#/$defs/literature_type" },
+            "description":         { "type": "string", "default": "" },
+            "reading_status":      { "enum": ["unread", "reading", "read", "reference", "abandoned"] },
+            "publisher":           { "type": "string" },
+            "isbn":                { "type": "string" },
+            "url":                 { "type": "string", "format": "uri" },
+            "pages":               { "type": "integer", "minimum": 0 },
+            "pdf_path":            { "type": "string" },
+            "full_text_path":      { "type": "string" },
+            "subject_artist_ids":  { "$ref": "#/$defs/id_slug_array" },
+            "mentioned_artist_ids":{ "$ref": "#/$defs/id_slug_array" }
+          },
+          "required": ["title", "authors", "type", "reading_status"]
+        }
+      ]
+    },
+    "artists": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "name":         { "type": "string" },
+            "birth_year":   { "type": ["integer", "null"] },
+            "death_year":   { "type": ["integer", "null"] },
+            "nationality":  { "type": "string" },
+            "era":          { "type": "string" },
+            "medium":       { "type": "array", "items": { "type": "string" } },
+            "why_matter":   { "type": "string" },
+            "key_works": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": { "type": "string" },
+                  "year":  { "type": ["integer", "null"] },
+                  "url":   { "type": "string", "format": "uri" },
+                  "notes": { "type": "string" }
+                },
+                "required": ["title"]
+              },
+              "default": []
+            },
+            "literature_ids":  { "$ref": "#/$defs/id_slug_array" },
+            "gallery_ids":     { "$ref": "#/$defs/id_slug_array" },
+            "external_links": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": { "type": "string" },
+                  "url":   { "type": "string", "format": "uri" }
+                },
+                "required": ["label", "url"]
+              },
+              "default": []
+            }
+          },
+          "required": ["name"]
+        }
+      ]
+    },
+    "galleries": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "location": {
+              "type": "object",
+              "properties": {
+                "address":      { "type": "string" },
+                "neighborhood": { "type": "string" },
+                "city":         { "type": "string" },
+                "country":      { "type": "string" }
+              },
+              "required": ["city", "country"]
+            },
+            "focus_areas":            { "type": "array", "items": { "type": "string" }, "default": [] },
+            "url":                    { "type": "string", "format": "uri" },
+            "hours":                  { "type": "string" },
+            "current_show_event_id":  { "oneOf": [{ "$ref": "#/$defs/id_slug" }, { "type": "null" }] },
+            "represented_artist_ids": { "$ref": "#/$defs/id_slug_array" },
+            "visit_log": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "date":   { "$ref": "#/$defs/iso_date" },
+                  "notes":  { "type": "string" }
+                },
+                "required": ["date"]
+              },
+              "default": []
+            }
+          },
+          "required": ["name", "location"]
+        }
+      ]
+    },
+    "events": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "title":            { "type": "string" },
+            "kind":             { "enum": ["opening", "talk", "workshop", "fair", "screening", "exhibition", "other"] },
+            "date_start":       { "$ref": "#/$defs/iso_datetime" },
+            "date_end":         { "$ref": "#/$defs/iso_datetime" },
+            "gallery_id":       { "oneOf": [{ "$ref": "#/$defs/id_slug" }, { "type": "null" }] },
+            "venue_name":       { "type": "string" },
+            "artist_ids":       { "$ref": "#/$defs/id_slug_array" },
+            "literature_ids":   { "$ref": "#/$defs/id_slug_array" },
+            "description":      { "type": "string", "default": "" },
+            "source_url":       { "type": "string", "format": "uri" },
+            "status":           { "enum": ["suggested", "confirmed", "attended", "skipped", "past"] },
+            "gcal_event_id":    { "type": "string" },
+            "discovered_via":   { "enum": ["web_search", "manual", "newsletter", "gallery_site"] }
+          },
+          "required": ["title", "kind", "date_start", "status"]
+        }
+      ]
+    },
+    "publication_suggestions": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "title":                     { "type": "string" },
+            "author":                    { "type": "string" },
+            "year":                      { "type": ["integer", "null"] },
+            "type":                      { "$ref": "#/$defs/literature_type" },
+            "description":               { "type": "string", "default": "" },
+            "source_url":                { "type": "string", "format": "uri" },
+            "found_at":                  { "$ref": "#/$defs/iso_datetime" },
+            "relevance_note":            { "type": "string" },
+            "status":                    { "enum": ["suggested", "added", "dismissed"] },
+            "promoted_to_literature_id": { "oneOf": [{ "$ref": "#/$defs/id_slug" }, { "type": "null" }] }
+          },
+          "required": ["title", "source_url", "found_at", "status"]
+        }
+      ]
+    },
+    "annotations": {
+      "allOf": [
+        { "$ref": "#/$defs/shared_fields" },
+        {
+          "type": "object",
+          "properties": {
+            "literature_id":       { "$ref": "#/$defs/id_slug" },
+            "locator":             { "type": "string" },
+            "quote":               { "type": "string" },
+            "commentary":          { "type": "string", "default": "" },
+            "related_artist_ids":  { "$ref": "#/$defs/id_slug_array" },
+            "related_gallery_ids": { "$ref": "#/$defs/id_slug_array" }
+          },
+          "required": ["literature_id", "locator", "quote"]
+        }
+      ]
+    },
+    "envelope": {
+      "type": "object",
+      "properties": {
+        "schema_version": { "type": "string" },
+        "module": { "enum": ["literature", "artists", "galleries", "events", "publication_suggestions", "annotations"] },
+        "updated_at": { "$ref": "#/$defs/iso_datetime" },
+        "items": { "type": "array" }
+      },
+      "required": ["schema_version", "module", "updated_at", "items"]
+    }
+  }
+}

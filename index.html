@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Photo Project</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+  html { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; }
+  .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Hoefler Text', Georgia, serif; }
+  .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased">
+<div id="root"></div>
+
+<script type="application/json" id="data-blob">
+{
+  "literature": [
+    {"id":"sontag-1977-on-photography","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"On Photography","authors":["Susan Sontag"],"year":1977,"type":"book","description":"Six essays on photography's cultural and ethical implications, originally published in the New York Review of Books.","reading_status":"read","publisher":"Farrar, Straus and Giroux","isbn":"9780374226268","pdf_path":"pdfs/sontag-1977-on-photography.pdf","subject_artist_ids":[],"mentioned_artist_ids":["diane-arbus","walker-evans"],"tags":["theory","essay-collection","canonical"],"notes":"The Arbus essay still sets the terms for how I think about portraiture."},
+    {"id":"barthes-1980-camera-lucida","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Camera Lucida: Reflections on Photography","authors":["Roland Barthes"],"year":1980,"type":"book","description":"Barthes' meditation on photography, memory, and his mother's death, introducing 'studium' and 'punctum' as core concepts.","reading_status":"read","publisher":"Hill and Wang","isbn":"9780374521349","subject_artist_ids":[],"mentioned_artist_ids":[],"tags":["theory","phenomenology","canonical"],"notes":""},
+    {"id":"arbus-2003-revelations","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Diane Arbus: Revelations","authors":["Diane Arbus","Doon Arbus","Elisabeth Sussman"],"year":2003,"type":"book","description":"Definitive monograph and biographical study published with SFMOMA, including a chronology drawn from Arbus's letters and notebooks.","reading_status":"reference","publisher":"Random House / SFMOMA","isbn":"9780375506208","subject_artist_ids":["diane-arbus"],"mentioned_artist_ids":[],"tags":["monograph","biography","canonical"],"notes":"Use as a reference. The chronology is the most useful part for research."},
+    {"id":"szarkowski-1966-photographers-eye","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"The Photographer's Eye","authors":["John Szarkowski"],"year":1966,"type":"book","description":"Szarkowski's foundational MoMA essay/exhibition catalog identifying five characteristics of photographic seeing: the thing itself, the detail, the frame, time, and vantage point.","reading_status":"read","publisher":"Museum of Modern Art","isbn":"9780870705274","subject_artist_ids":[],"mentioned_artist_ids":["walker-evans"],"tags":["theory","moma","exhibition-catalog","canonical"],"notes":""},
+    {"id":"dyer-2005-ongoing-moment","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"The Ongoing Moment","authors":["Geoff Dyer"],"year":2005,"type":"book","description":"Dyer traces recurring motifs (hats, hands, blind men, benches) across the work of canonical photographers, building a non-linear history of the medium.","reading_status":"read","publisher":"Pantheon","isbn":"9780375422157","subject_artist_ids":[],"mentioned_artist_ids":["walker-evans","diane-arbus","stephen-shore"],"tags":["essay","criticism","history"],"notes":""}
+  ],
+  "artists": [
+    {"id":"diane-arbus","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Diane Arbus","birth_year":1923,"death_year":1971,"nationality":"American","era":"postwar","medium":["documentary photography","portraiture"],"why_matter":"Reframed portraiture around the ethics of looking at outsiders. Her square-format flash work redefined what a magazine assignment could be and produced some of the most psychologically loaded images in American photography.","key_works":[{"title":"Identical Twins, Roselle, New Jersey","year":1967},{"title":"Child with Toy Hand Grenade in Central Park","year":1962},{"title":"A Jewish Giant at Home with His Parents, the Bronx, N.Y.","year":1970}],"literature_ids":["arbus-2003-revelations"],"gallery_ids":["icp-museum"],"external_links":[{"label":"MoMA collection","url":"https://www.moma.org/artists/235"},{"label":"Artsy profile","url":"https://www.artsy.net/artist/diane-arbus"}],"tags":["documentary","portraiture","canonical","american"],"notes":""},
+    {"id":"walker-evans","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Walker Evans","birth_year":1903,"death_year":1975,"nationality":"American","era":"modernist","medium":["documentary photography","social documentary"],"why_matter":"Crystallized a clear-eyed, vernacular American documentary style. His FSA work and the Subway Portraits reframed the relationship between camera and citizen for everyone who came after.","key_works":[{"title":"Allie Mae Burroughs, Wife of a Cotton Sharecropper, Hale County, Alabama","year":1936},{"title":"American Photographs (book)","year":1938},{"title":"Many Are Called (Subway Portraits)","year":1966}],"literature_ids":["szarkowski-1966-photographers-eye","dyer-2005-ongoing-moment"],"gallery_ids":["howard-greenberg-gallery"],"external_links":[{"label":"MoMA collection","url":"https://www.moma.org/artists/1777"}],"tags":["documentary","fsa","canonical","american"],"notes":""},
+    {"id":"daido-moriyama","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Daido Moriyama","birth_year":1938,"death_year":null,"nationality":"Japanese","era":"contemporary","medium":["street photography","photobook"],"why_matter":"His are-bure-boke (rough, blurred, out-of-focus) aesthetic rewrote what a photograph could look like. Provoke-era Tokyo lives in his work.","key_works":[{"title":"Stray Dog, Misawa","year":1971},{"title":"Hunter (Karyudo, book)","year":1972},{"title":"Shinjuku","year":2002}],"literature_ids":[],"gallery_ids":[],"external_links":[{"label":"Tate page","url":"https://www.tate.org.uk/art/artists/daido-moriyama-13803"}],"tags":["street","japanese","photobook","post-war-japan"],"notes":""},
+    {"id":"cindy-sherman","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Cindy Sherman","birth_year":1954,"death_year":null,"nationality":"American","era":"contemporary","medium":["staged photography","self-portraiture","conceptual"],"why_matter":"Used herself as costumed subject to interrogate cinematic and historical archetypes of femininity. The Untitled Film Stills made the staged tableau a serious form.","key_works":[{"title":"Untitled Film Stills","year":1980},{"title":"Centerfolds (Untitled #92, etc.)","year":1981},{"title":"History Portraits","year":1990}],"literature_ids":[],"gallery_ids":["pace-gallery"],"external_links":[{"label":"MoMA collection","url":"https://www.moma.org/artists/5392"}],"tags":["conceptual","self-portraiture","staged","feminist","american"],"notes":""},
+    {"id":"wolfgang-tillmans","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Wolfgang Tillmans","birth_year":1968,"death_year":null,"nationality":"German","era":"contemporary","medium":["photography","abstraction","installation"],"why_matter":"Collapsed the hierarchy between portrait, still life, abstraction, and snapshot. His installation logic taught a generation to think of the photograph as an object on a wall.","key_works":[{"title":"Lutz & Alex sitting in the trees","year":1992},{"title":"paper drop (window)","year":2006},{"title":"Freischwimmer series","year":2003}],"literature_ids":[],"gallery_ids":["pace-gallery"],"external_links":[{"label":"Tate retrospective","url":"https://www.tate.org.uk/whats-on/tate-modern/wolfgang-tillmans-2017"}],"tags":["contemporary","german","abstraction","installation"],"notes":""},
+    {"id":"stephen-shore","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Stephen Shore","birth_year":1947,"death_year":null,"nationality":"American","era":"contemporary","medium":["color photography","documentary"],"why_matter":"Made color photography legitimate as serious art. Uncommon Places set a template for clear, deliberate, large-format color depiction of the American landscape.","key_works":[{"title":"Uncommon Places (book)","year":1982},{"title":"American Surfaces","year":1972},{"title":"U.S. 97, South of Klamath Falls, Oregon","year":1973}],"literature_ids":["dyer-2005-ongoing-moment"],"gallery_ids":[],"external_links":[{"label":"303 Gallery","url":"https://www.303gallery.com/artists/stephen-shore"}],"tags":["color","documentary","american","large-format"],"notes":""}
+  ],
+  "galleries": [
+    {"id":"icp-museum","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"International Center of Photography","location":{"address":"84 Ludlow Street","neighborhood":"Lower East Side","city":"New York","country":"USA"},"focus_areas":["photography","documentary","photojournalism","education"],"url":"https://www.icp.org","hours":"Wed-Mon 11am-7pm; closed Tuesdays","current_show_event_id":"event-2026-05-15-icp-arbus-constellation","represented_artist_ids":[],"visit_log":[],"tags":["museum","nyc","lower-east-side"],"notes":""},
+    {"id":"aperture-foundation","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Aperture Foundation","location":{"address":"548 West 28th Street, 4th Floor","neighborhood":"Chelsea","city":"New York","country":"USA"},"focus_areas":["photography","publishing","photobooks","education"],"url":"https://aperture.org","hours":"Mon-Fri 10am-6pm","current_show_event_id":null,"represented_artist_ids":[],"visit_log":[],"tags":["nonprofit","publisher","nyc","chelsea"],"notes":"Bookstore on the same floor is worth the trip alone."},
+    {"id":"pace-gallery","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Pace Gallery","location":{"address":"540 West 25th Street","neighborhood":"Chelsea","city":"New York","country":"USA"},"focus_areas":["contemporary art","photography"],"url":"https://www.pacegallery.com","hours":"Tue-Sat 10am-6pm","current_show_event_id":"event-2026-05-21-pace-tillmans-opening","represented_artist_ids":["cindy-sherman","wolfgang-tillmans"],"visit_log":[],"tags":["commercial","nyc","chelsea","blue-chip"],"notes":""},
+    {"id":"howard-greenberg-gallery","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","name":"Howard Greenberg Gallery","location":{"address":"41 East 57th Street, Suite 1406","neighborhood":"Midtown","city":"New York","country":"USA"},"focus_areas":["vintage photography","20th-century photography","documentary"],"url":"https://www.howardgreenberg.com","hours":"Tue-Sat 10am-5:30pm","current_show_event_id":null,"represented_artist_ids":["walker-evans"],"visit_log":[],"tags":["commercial","nyc","midtown","vintage"],"notes":""}
+  ],
+  "events": [
+    {"id":"event-2026-05-15-icp-arbus-constellation","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Diane Arbus: Constellation","kind":"exhibition","date_start":"2026-05-15T11:00:00-04:00","date_end":"2026-09-07T19:00:00-04:00","gallery_id":"icp-museum","artist_ids":["diane-arbus"],"literature_ids":["arbus-2003-revelations"],"description":"Major exhibition of Arbus's archive, organized around the constellation of relationships between her subjects.","source_url":"https://www.icp.org","status":"confirmed","discovered_via":"manual","tags":["exhibition","monographic"],"notes":""},
+    {"id":"event-2026-05-21-pace-tillmans-opening","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Wolfgang Tillmans: New Work","kind":"opening","date_start":"2026-05-21T18:00:00-04:00","date_end":"2026-05-21T20:00:00-04:00","gallery_id":"pace-gallery","artist_ids":["wolfgang-tillmans"],"literature_ids":[],"description":"Opening reception for Wolfgang Tillmans's new gallery exhibition at Pace.","source_url":"https://www.pacegallery.com","status":"suggested","discovered_via":"gallery_site","tags":["opening"],"notes":""},
+    {"id":"event-2026-06-04-aperture-photobook-talk","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"On the Photobook: A Conversation","kind":"talk","date_start":"2026-06-04T19:00:00-04:00","date_end":"2026-06-04T20:30:00-04:00","gallery_id":"aperture-foundation","artist_ids":[],"literature_ids":[],"description":"Aperture-hosted conversation on the contemporary photobook and its publishing economics.","source_url":"https://aperture.org","status":"suggested","discovered_via":"manual","tags":["talk","photobook"],"notes":""}
+  ],
+  "annotations": [
+    {"id":"note-sontag-1977-arbus-essay-001","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","literature_id":"sontag-1977-on-photography","locator":"essay: 'America, Seen Through Photographs, Darkly'","quote":"Arbus's photographs convey the anti-humanist message which people of good will in the 1970s are eager to be troubled by.","commentary":"The 1970s framing has aged in interesting ways. What reads as 'good will' anxiety now is differently distributed.","related_artist_ids":["diane-arbus"],"related_gallery_ids":[],"tags":["arbus","ethics-of-looking"],"notes":""},
+    {"id":"note-barthes-1980-punctum-001","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","literature_id":"barthes-1980-camera-lucida","locator":"Part I, section 10","quote":"The second element [the punctum] will break (or punctuate) the studium. This time it is not I who seek it out (as I invest the field of the studium with my sovereign consciousness), it is this element which rises from the scene, shoots out of it like an arrow, and pierces me.","commentary":"The image-as-arrow figure keeps mattering. It still describes what's missing from most academic photography writing.","related_artist_ids":[],"related_gallery_ids":[],"tags":["theory","punctum"],"notes":""}
+  ],
+  "publication_suggestions": [
+    {"id":"pub-2026-04-22-aperture-spring","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Aperture Magazine, Issue 254: 'The City'","author":"Various (ed. Michael Famighetti)","year":2026,"type":"journal","description":"Spring 2026 issue exploring photography of and in cities.","source_url":"https://aperture.org/magazine/the-city/","found_at":"2026-04-22T10:00:00Z","relevance_note":"Connects directly to your urban portraiture interests and the Moriyama corner of the library.","status":"suggested","promoted_to_literature_id":null,"tags":["journal","aperture","urbanism"],"notes":""},
+    {"id":"pub-2026-04-30-mack-tillmans","created_at":"2026-05-03T12:00:00Z","updated_at":"2026-05-03T12:00:00Z","title":"Wolfgang Tillmans: Lights Out","author":"Wolfgang Tillmans, with essays by Doug Eklund","year":2026,"type":"book","description":"New monograph from MACK collecting Tillmans's club photography from 2015-2024.","source_url":"https://mackbooks.us","found_at":"2026-04-30T15:30:00Z","relevance_note":"Tillmans's club work is a thread you've been wanting to study. Pairs with the Pace opening on May 21.","status":"suggested","promoted_to_literature_id":null,"tags":["monograph","tillmans","mack"],"notes":""}
+  ]
+}
+</script>
+
+<script type="text/babel" data-presets="react">
+const { useState, useMemo, useEffect, useCallback, useRef } = React;
+
+// =================================================================
+// Constants & Helpers
+// =================================================================
+const DATA_KEY = 'photo_project_data_v3';
+const SCHEMA_VERSION = '1.0.1';
+const MODULES = ['literature','artists','galleries','events','publication_suggestions','annotations'];
+
+const STATUS_COLORS = {
+  unread:'bg-stone-200 text-stone-700', reading:'bg-amber-200 text-amber-900',
+  read:'bg-emerald-200 text-emerald-900', reference:'bg-sky-200 text-sky-900', abandoned:'bg-rose-200 text-rose-900',
+  suggested:'bg-stone-200 text-stone-700', confirmed:'bg-emerald-200 text-emerald-900',
+  attended:'bg-sky-200 text-sky-900', skipped:'bg-rose-200 text-rose-900', past:'bg-stone-300 text-stone-700',
+  added:'bg-emerald-200 text-emerald-900', dismissed:'bg-stone-200 text-stone-500',
+};
+const KIND_COLORS = {
+  exhibition:'bg-stone-100 text-stone-800 border-stone-300',
+  opening:'bg-amber-100 text-amber-900 border-amber-300',
+  talk:'bg-sky-100 text-sky-900 border-sky-300',
+  workshop:'bg-emerald-100 text-emerald-900 border-emerald-300',
+  fair:'bg-violet-100 text-violet-900 border-violet-300',
+  screening:'bg-rose-100 text-rose-900 border-rose-300',
+  other:'bg-stone-100 text-stone-800 border-stone-300',
+};
+
+const byId = (arr, id) => arr ? arr.find(x => x.id === id) : null;
+const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric', year:'numeric' }) : '';
+const fmtDateShort = (iso) => iso ? new Date(iso).toLocaleDateString('en-US', { month:'short', day:'numeric' }) : '';
+const fmtTime = (iso) => iso ? new Date(iso).toLocaleTimeString('en-US', { hour:'numeric', minute:'2-digit' }) : '';
+const fmtDayKey = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+
+function slugify(s) {
+  return (s || '').toLowerCase().replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-').replace(/-+/g,'-');
+}
+function lastWord(s) { return (s || '').trim().split(/\s+/).pop() || ''; }
+function ensureUnique(id, items) {
+  if (!items.some(x => x.id === id)) return id;
+  let i = 2;
+  while (items.some(x => x.id === `${id}-${i}`)) i++;
+  return `${id}-${i}`;
+}
+function generateId(kind, entity, items) {
+  let base;
+  if (kind === 'artists' || kind === 'galleries') base = slugify(entity.name);
+  else if (kind === 'literature') {
+    const ln = slugify(lastWord((entity.authors || [])[0] || 'unknown'));
+    const yr = entity.year || 'nd';
+    const ti = slugify(entity.title || '').split('-').slice(0, 4).join('-');
+    base = `${ln}-${yr}-${ti}`.replace(/-+/g,'-');
+  } else if (kind === 'events') {
+    const date = (entity.date_start || '').slice(0, 10) || 'undated';
+    const venue = entity.gallery_id || slugify(entity.venue_name || 'venue');
+    const ti = slugify(entity.title || '').split('-').slice(0, 3).join('-');
+    base = `event-${date}-${venue}-${ti}`.replace(/-+/g,'-');
+  } else if (kind === 'annotations') {
+    const lit = entity.literature_id || 'lit';
+    const sh = slugify(entity.quote || '').split('-').slice(0, 3).join('-') || 'note';
+    base = `note-${lit}-${sh}`.replace(/-+/g,'-');
+  } else if (kind === 'publication_suggestions') {
+    const date = (entity.found_at || new Date().toISOString()).slice(0, 10);
+    const sh = slugify(entity.title || '').split('-').slice(0, 3).join('-');
+    base = `pub-${date}-${sh}`.replace(/-+/g,'-');
+  }
+  return ensureUnique(base.replace(/-+$/,'') || 'entry', items);
+}
+
+// =================================================================
+// Data persistence
+// =================================================================
+function getInlineData() {
+  return JSON.parse(document.getElementById('data-blob').textContent);
+}
+function loadInitialData() {
+  try {
+    const stored = localStorage.getItem(DATA_KEY);
+    if (stored) {
+      const parsed = JSON.parse(stored);
+      // Ensure all modules present
+      MODULES.forEach(m => { if (!parsed[m]) parsed[m] = []; });
+      return { data: parsed, source: 'local' };
+    }
+  } catch (e) { console.warn('localStorage read failed', e); }
+  return { data: getInlineData(), source: 'snapshot' };
+}
+function saveData(data) {
+  try { localStorage.setItem(DATA_KEY, JSON.stringify(data)); return true; }
+  catch (e) { console.warn('localStorage write failed', e); return false; }
+}
+function clearLocalData() { localStorage.removeItem(DATA_KEY); }
+
+function downloadFile(filename, content) {
+  const blob = new Blob([content], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function exportBundle(data) {
+  const ts = new Date().toISOString().slice(0, 16).replace(':','-');
+  downloadFile(`photo-project-bundle-${ts}.json`, JSON.stringify(data, null, 2));
+}
+function exportPerModule(data) {
+  const now = new Date().toISOString();
+  MODULES.forEach(m => {
+    const env = { schema_version: SCHEMA_VERSION, module: m, updated_at: now, items: data[m] || [] };
+    downloadFile(`${m}.json`, JSON.stringify(env, null, 2));
+  });
+}
+
+// =================================================================
+// UI atoms
+// =================================================================
+const Tag = ({ children, onClick, dim }) => (
+  <span onClick={onClick}
+    className={`inline-block px-2 py-0.5 text-xs rounded-full ${dim?'bg-stone-100 text-stone-500':'bg-stone-200 text-stone-700'} ${onClick?'cursor-pointer hover:bg-stone-300':''}`}>
+    {children}
+  </span>
+);
+const StatusPill = ({ status }) => (
+  <span className={`text-xs px-2 py-0.5 rounded ${STATUS_COLORS[status] || 'bg-stone-200'}`}>{status}</span>
+);
+const KindPill = ({ kind }) => (
+  <span className={`text-xs px-2 py-0.5 rounded border ${KIND_COLORS[kind] || KIND_COLORS.other}`}>{kind}</span>
+);
+const Section = ({ title, children, action }) => (
+  <section className="mt-6">
+    <div className="flex items-center justify-between mb-2">
+      <h3 className="text-xs uppercase tracking-wide text-stone-500">{title}</h3>
+      {action}
+    </div>
+    {children}
+  </section>
+);
+const IconButton = ({ onClick, children, title, danger }) => (
+  <button onClick={onClick} title={title}
+    className={`text-xs px-2 py-1 border rounded ${danger?'border-rose-300 text-rose-600 hover:bg-rose-50':'border-stone-300 text-stone-700 hover:bg-stone-100'}`}>
+    {children}
+  </button>
+);
+const PrimaryButton = ({ onClick, children, type = 'button' }) => (
+  <button type={type} onClick={onClick} className="px-4 py-2 text-sm bg-stone-900 text-white rounded hover:bg-stone-700">{children}</button>
+);
+const SecondaryButton = ({ onClick, children, type = 'button' }) => (
+  <button type={type} onClick={onClick} className="px-4 py-2 text-sm border border-stone-300 rounded hover:bg-stone-100">{children}</button>
+);
+
+// =================================================================
+// Modal / Toast / Confirm
+// =================================================================
+function Modal({ children, onClose, title, wide }) {
+  useEffect(() => {
+    const h = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', h);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { window.removeEventListener('keydown', h); document.body.style.overflow = prev; };
+  }, [onClose]);
+  return (
+    <div className="fixed inset-0 z-40 bg-black/50 flex items-start justify-center p-4 overflow-y-auto"
+      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className={`bg-white rounded-lg shadow-xl w-full ${wide?'max-w-4xl':'max-w-2xl'} my-8 p-6`}>
+        <div className="flex items-center justify-between mb-4 pb-2 border-b border-stone-200">
+          <h2 className="serif text-xl">{title}</h2>
+          <button onClick={onClose} className="text-stone-500 hover:text-stone-900 text-2xl leading-none">×</button>
+        </div>
+        {children}
+      </div>
+    </div>
+  );
+}
+function ConfirmDialog({ message, onConfirm, onCancel }) {
+  return (
+    <Modal onClose={onCancel} title="Confirm">
+      <p className="text-stone-700">{message}</p>
+      <div className="flex justify-end gap-2 mt-6">
+        <SecondaryButton onClick={onCancel}>Cancel</SecondaryButton>
+        <button onClick={onConfirm} className="px-4 py-2 text-sm bg-rose-600 text-white rounded hover:bg-rose-700">Confirm</button>
+      </div>
+    </Modal>
+  );
+}
+function Toast({ message, onDismiss }) {
+  useEffect(() => { const t = setTimeout(onDismiss, 2500); return () => clearTimeout(t); }, [onDismiss]);
+  return (
+    <div className="fixed bottom-4 right-4 z-50 bg-stone-900 text-white px-4 py-2 rounded shadow-lg text-sm">{message}</div>
+  );
+}
+
+// =================================================================
+// PDF Viewer
+// =================================================================
+function PdfViewer({ url, title, onClose }) {
+  useEffect(() => {
+    const h = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', h);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { window.removeEventListener('keydown', h); document.body.style.overflow = prev; };
+  }, [onClose]);
+  return (
+    <div className="fixed inset-0 z-50 bg-black/80 flex flex-col p-3"
+      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="bg-white rounded-t flex items-center justify-between p-3 border-b border-stone-200 gap-3">
+        <h3 className="serif text-lg truncate">{title}</h3>
+        <div className="flex items-center gap-2 flex-shrink-0">
+          <a href={url} target="_blank" rel="noopener" className="text-sm text-stone-600 hover:underline">Open in new tab</a>
+          <button onClick={onClose} className="px-3 py-1 text-sm bg-stone-100 hover:bg-stone-200 rounded">Close (esc)</button>
+        </div>
+      </div>
+      <iframe src={url} className="flex-1 bg-white border-0 rounded-b" title={title} />
+    </div>
+  );
+}
+
+// =================================================================
+// Form atoms
+// =================================================================
+const inputCls = "w-full px-2 py-1 text-sm border border-stone-300 rounded bg-white focus:outline-none focus:border-stone-500";
+
+function TextInput({ value, onChange, placeholder }) {
+  return <input type="text" value={value || ''} onChange={e => onChange(e.target.value)} placeholder={placeholder} className={inputCls} />;
+}
+function TextareaInput({ value, onChange, rows = 3, placeholder }) {
+  return <textarea rows={rows} value={value || ''} onChange={e => onChange(e.target.value)} placeholder={placeholder} className={inputCls} />;
+}
+function NumberInput({ value, onChange, placeholder }) {
+  return <input type="number" value={value ?? ''} onChange={e => onChange(e.target.value === '' ? null : Number(e.target.value))} placeholder={placeholder} className={inputCls} />;
+}
+function DateInput({ value, onChange }) {
+  return <input type="date" value={value || ''} onChange={e => onChange(e.target.value || null)} className={inputCls} />;
+}
+function DateTimeInput({ value, onChange }) {
+  // Convert ISO to local datetime-local format
+  let local = '';
+  if (value) {
+    try {
+      const d = new Date(value);
+      if (!isNaN(d.getTime())) {
+        local = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}T${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+      }
+    } catch (e) {}
+  }
+  return <input type="datetime-local" value={local} onChange={e => {
+    const v = e.target.value;
+    if (!v) { onChange(null); return; }
+    onChange(new Date(v).toISOString());
+  }} className={inputCls} />;
+}
+function SelectInput({ value, onChange, options, placeholder = '— select —' }) {
+  return (
+    <select value={value || ''} onChange={e => onChange(e.target.value || null)} className={inputCls}>
+      <option value="">{placeholder}</option>
+      {options.map(o => {
+        const v = typeof o === 'string' ? o : o.value;
+        const l = typeof o === 'string' ? o : o.label;
+        return <option key={v} value={v}>{l}</option>;
+      })}
+    </select>
+  );
+}
+function CSVInput({ value, onChange, placeholder }) {
+  const str = Array.isArray(value) ? value.join(', ') : '';
+  return <input type="text" value={str} onChange={e => onChange(e.target.value.split(',').map(x => x.trim()).filter(Boolean))} placeholder={placeholder} className={inputCls} />;
+}
+function MultiSelectInput({ value, onChange, items, getLabel }) {
+  const selected = value || [];
+  const [filter, setFilter] = useState('');
+  const filtered = items.filter(i => !filter || getLabel(i).toLowerCase().includes(filter.toLowerCase()));
+  const toggle = (id) => onChange(selected.includes(id) ? selected.filter(x => x !== id) : [...selected, id]);
+  if (items.length === 0) return <p className="text-xs text-stone-500 italic">No options yet — add some first.</p>;
+  return (
+    <div className="border border-stone-300 rounded bg-white">
+      <input type="text" placeholder="Filter..." value={filter} onChange={e => setFilter(e.target.value)} className="w-full px-2 py-1 text-sm border-0 border-b border-stone-200 focus:outline-none rounded-t" />
+      <div className="max-h-40 overflow-y-auto p-1">
+        {filtered.length === 0 && <p className="text-xs text-stone-500 italic px-2 py-1">No matches</p>}
+        {filtered.map(i => (
+          <label key={i.id} className="flex items-center gap-2 px-2 py-1 hover:bg-stone-100 rounded cursor-pointer text-sm">
+            <input type="checkbox" checked={selected.includes(i.id)} onChange={() => toggle(i.id)} />
+            <span>{getLabel(i)}</span>
+          </label>
+        ))}
+      </div>
+      {selected.length > 0 && (
+        <p className="text-xs text-stone-500 px-2 py-1 border-t border-stone-200">{selected.length} selected</p>
+      )}
+    </div>
+  );
+}
+function SelectEntityInput({ value, onChange, items, getLabel, placeholder = '— none —' }) {
+  return (
+    <select value={value || ''} onChange={e => onChange(e.target.value || null)} className={inputCls}>
+      <option value="">{placeholder}</option>
+      {items.map(i => <option key={i.id} value={i.id}>{getLabel(i)}</option>)}
+    </select>
+  );
+}
+function DynamicListInput({ value, onChange, subfields, data }) {
+  const items = value || [];
+  const updateItem = (idx, key, val) => onChange(items.map((it, i) => i === idx ? { ...it, [key]: val } : it));
+  const addRow = () => onChange([...items, {}]);
+  const removeRow = (idx) => onChange(items.filter((_, i) => i !== idx));
+  return (
+    <div className="space-y-2">
+      {items.map((item, idx) => (
+        <div key={idx} className="flex items-start gap-2 p-2 border border-stone-200 rounded bg-stone-50">
+          <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-2">
+            {subfields.map(sf => (
+              <div key={sf.key}>
+                <label className="text-xs text-stone-500">{sf.label}{sf.required ? ' *' : ''}</label>
+                {renderField(sf, item[sf.key], v => updateItem(idx, sf.key, v), { data })}
+              </div>
+            ))}
+          </div>
+          <button type="button" onClick={() => removeRow(idx)} className="text-xs text-rose-600 hover:underline whitespace-nowrap">remove</button>
+        </div>
+      ))}
+      <button type="button" onClick={addRow} className="text-sm px-2 py-1 border border-stone-300 rounded hover:bg-stone-100">+ add row</button>
+    </div>
+  );
+}
+
+function labelForEntity(source, e) {
+  if (source === 'artists') return e.name;
+  if (source === 'galleries') return e.name;
+  if (source === 'literature') return `${e.title}${e.year ? ` (${e.year})` : ''}`;
+  if (source === 'events') return `${e.title} — ${(e.date_start || '').slice(0, 10)}`;
+  return e.id;
+}
+function renderField(field, value, onChange, ctx) {
+  switch (field.type) {
+    case 'text': return <TextInput value={value} onChange={onChange} placeholder={field.hint} />;
+    case 'textarea': return <TextareaInput value={value} onChange={onChange} rows={field.rows || 3} placeholder={field.hint} />;
+    case 'number': return <NumberInput value={value} onChange={onChange} placeholder={field.hint} />;
+    case 'date': return <DateInput value={value} onChange={onChange} />;
+    case 'datetime': return <DateTimeInput value={value} onChange={onChange} />;
+    case 'select': return <SelectInput value={value} onChange={onChange} options={field.options} />;
+    case 'csv': return <CSVInput value={value} onChange={onChange} placeholder={field.hint} />;
+    case 'multiselect': {
+      const items = ctx?.data?.[field.source] || [];
+      const filtered = field.filter ? items.filter(field.filter) : items;
+      return <MultiSelectInput value={value} onChange={onChange} items={filtered} getLabel={i => labelForEntity(field.source, i)} />;
+    }
+    case 'select_entity': {
+      const items = ctx?.data?.[field.source] || [];
+      const filtered = field.filter ? items.filter(field.filter) : items;
+      return <SelectEntityInput value={value} onChange={onChange} items={filtered} getLabel={i => labelForEntity(field.source, i)} />;
+    }
+    case 'dynamic_list': return <DynamicListInput value={value} onChange={onChange} subfields={field.subfields} data={ctx?.data} />;
+    default: return null;
+  }
+}
+
+// =================================================================
+// Field configurations
+// =================================================================
+const FIELDS_BY_KIND = {
+  literature: [
+    { key:'title', label:'Title', type:'text', required:true },
+    { key:'authors', label:'Authors', type:'csv', required:true, hint:'Full names, comma-separated' },
+    { key:'year', label:'Year', type:'number' },
+    { key:'type', label:'Type', type:'select', options:['book','paper','journal','essay'], required:true },
+    { key:'reading_status', label:'Reading status', type:'select', options:['unread','reading','read','reference','abandoned'], required:true },
+    { key:'description', label:'Description', type:'textarea' },
+    { key:'publisher', label:'Publisher', type:'text' },
+    { key:'isbn', label:'ISBN', type:'text' },
+    { key:'url', label:'External URL', type:'text' },
+    { key:'pages', label:'Pages', type:'number' },
+    { key:'pdf_path', label:'PDF path', type:'text', hint:'pdfs/<id>.pdf or external URL' },
+    { key:'subject_artist_ids', label:'About these artists', type:'multiselect', source:'artists' },
+    { key:'mentioned_artist_ids', label:'Mentions these artists', type:'multiselect', source:'artists' },
+    { key:'tags', label:'Tags', type:'csv' },
+    { key:'notes', label:'Personal notes', type:'textarea', rows:4 },
+  ],
+  artists: [
+    { key:'name', label:'Name', type:'text', required:true },
+    { key:'birth_year', label:'Birth year', type:'number' },
+    { key:'death_year', label:'Death year', type:'number', hint:'leave blank if living' },
+    { key:'nationality', label:'Nationality', type:'text' },
+    { key:'era', label:'Era', type:'text', hint:'e.g., postwar, contemporary, Pictorialist' },
+    { key:'medium', label:'Medium', type:'csv', hint:'comma-separated; e.g., documentary photography, portraiture' },
+    { key:'why_matter', label:'Why they matter', type:'textarea', rows:4 },
+    { key:'key_works', label:'Key works', type:'dynamic_list', subfields:[
+      { key:'title', label:'Title', type:'text', required:true },
+      { key:'year', label:'Year', type:'number' },
+      { key:'url', label:'URL', type:'text' },
+      { key:'notes', label:'Notes', type:'text' },
+    ]},
+    { key:'literature_ids', label:'Related literature', type:'multiselect', source:'literature' },
+    { key:'gallery_ids', label:'Galleries shown at', type:'multiselect', source:'galleries' },
+    { key:'external_links', label:'External links', type:'dynamic_list', subfields:[
+      { key:'label', label:'Label', type:'text', required:true },
+      { key:'url', label:'URL', type:'text', required:true },
+    ]},
+    { key:'tags', label:'Tags', type:'csv' },
+    { key:'notes', label:'Personal notes', type:'textarea' },
+  ],
+  galleries: [
+    { key:'name', label:'Name', type:'text', required:true },
+    { key:'address', label:'Address', type:'text' },
+    { key:'neighborhood', label:'Neighborhood', type:'text' },
+    { key:'city', label:'City', type:'text', required:true },
+    { key:'country', label:'Country', type:'text', required:true },
+    { key:'focus_areas', label:'Focus areas', type:'csv' },
+    { key:'url', label:'Website', type:'text' },
+    { key:'hours', label:'Hours', type:'text' },
+    { key:'current_show_event_id', label:'Current show', type:'select_entity', source:'events', filter: e => e.kind === 'exhibition' },
+    { key:'represented_artist_ids', label:'Represented artists', type:'multiselect', source:'artists' },
+    { key:'visit_log', label:'Visit log', type:'dynamic_list', subfields:[
+      { key:'date', label:'Date', type:'date', required:true },
+      { key:'notes', label:'Notes', type:'text' },
+    ]},
+    { key:'tags', label:'Tags', type:'csv' },
+    { key:'notes', label:'Personal notes', type:'textarea' },
+  ],
+  events: [
+    { key:'title', label:'Title', type:'text', required:true },
+    { key:'kind', label:'Kind', type:'select', options:['opening','talk','workshop','fair','screening','exhibition','other'], required:true },
+    { key:'date_start', label:'Start date/time', type:'datetime', required:true },
+    { key:'date_end', label:'End date/time', type:'datetime', hint:'for multi-day exhibitions' },
+    { key:'gallery_id', label:'Gallery', type:'select_entity', source:'galleries' },
+    { key:'venue_name', label:'Venue (if non-gallery)', type:'text' },
+    { key:'artist_ids', label:'Featured artists', type:'multiselect', source:'artists' },
+    { key:'literature_ids', label:'Related literature', type:'multiselect', source:'literature' },
+    { key:'description', label:'Description', type:'textarea' },
+    { key:'source_url', label:'Source URL', type:'text' },
+    { key:'status', label:'Status', type:'select', options:['suggested','confirmed','attended','skipped','past'], required:true },
+    { key:'discovered_via', label:'Discovered via', type:'select', options:['web_search','manual','newsletter','gallery_site'] },
+    { key:'tags', label:'Tags', type:'csv' },
+    { key:'notes', label:'Personal notes', type:'textarea' },
+  ],
+  annotations: [
+    { key:'literature_id', label:'Literature', type:'select_entity', source:'literature', required:true },
+    { key:'locator', label:'Locator', type:'text', required:true, hint:'e.g., p. 14, ch. 3, essay name' },
+    { key:'quote', label:'Quote', type:'textarea', required:true, rows:4 },
+    { key:'commentary', label:'Commentary', type:'textarea', rows:3 },
+    { key:'related_artist_ids', label:'Related artists', type:'multiselect', source:'artists' },
+    { key:'related_gallery_ids', label:'Related galleries', type:'multiselect', source:'galleries' },
+    { key:'tags', label:'Tags', type:'csv' },
+  ],
+  publication_suggestions: [
+    { key:'title', label:'Title', type:'text', required:true },
+    { key:'author', label:'Author', type:'text' },
+    { key:'year', label:'Year', type:'number' },
+    { key:'type', label:'Type', type:'select', options:['book','paper','journal','essay'] },
+    { key:'description', label:'Description', type:'textarea' },
+    { key:'source_url', label:'Source URL', type:'text', required:true },
+    { key:'found_at', label:'Found at', type:'datetime', required:true },
+    { key:'relevance_note', label:'Why this matters', type:'textarea' },
+    { key:'status', label:'Status', type:'select', options:['suggested','added','dismissed'], required:true },
+    { key:'tags', label:'Tags', type:'csv' },
+  ],
+};
+
+const KIND_LABEL = {
+  literature:'literature entry', artists:'artist', galleries:'gallery',
+  events:'event', annotations:'annotation', publication_suggestions:'publication suggestion'
+};
+
+// =================================================================
+// Entity form modal
+// =================================================================
+function prepareEntityForForm(kind, entity) {
+  if (!entity) return {};
+  if (kind === 'galleries' && entity.location) {
+    const { location, ...rest } = entity;
+    return { ...rest, ...location };
+  }
+  return { ...entity };
+}
+function unprepareEntity(kind, draft) {
+  if (kind === 'galleries') {
+    const { address, neighborhood, city, country, ...rest } = draft;
+    return {
+      ...rest,
+      location: {
+        address: address || '',
+        neighborhood: neighborhood || '',
+        city: city || '',
+        country: country || '',
+      }
+    };
+  }
+  return draft;
+}
+
+function EntityForm({ kind, entity, fields, onSave, onCancel, onDelete, data }) {
+  const [draft, setDraft] = useState(() => prepareEntityForForm(kind, entity));
+  const [errors, setErrors] = useState({});
+  const isNew = !entity?.id;
+
+  const updateField = (key, value) => {
+    setDraft(d => ({ ...d, [key]: value }));
+    if (errors[key]) setErrors(e => { const n = { ...e }; delete n[key]; return n; });
+  };
+
+  const handleSave = () => {
+    const newErrors = {};
+    fields.forEach(f => {
+      if (f.required) {
+        const v = draft[f.key];
+        if (v === null || v === undefined || v === '' || (Array.isArray(v) && v.length === 0)) {
+          newErrors[f.key] = 'required';
+        }
+      }
+    });
+    if (Object.keys(newErrors).length > 0) { setErrors(newErrors); return; }
+    onSave(unprepareEntity(kind, draft));
+  };
+
+  return (
+    <Modal onClose={onCancel} title={isNew ? `New ${KIND_LABEL[kind]}` : `Edit ${KIND_LABEL[kind]}`} wide>
+      <div className="space-y-4">
+        {!isNew && <p className="text-xs text-stone-500 font-mono">{entity.id}</p>}
+        {fields.map(f => (
+          <div key={f.key}>
+            <label className="block text-sm font-medium text-stone-700 mb-1">
+              {f.label}{f.required && <span className="text-rose-500"> *</span>}
+            </label>
+            {f.hint && f.type !== 'text' && f.type !== 'textarea' && f.type !== 'number' && f.type !== 'csv' && (
+              <p className="text-xs text-stone-500 mb-1">{f.hint}</p>
+            )}
+            {renderField(f, draft[f.key], v => updateField(f.key, v), { data })}
+            {errors[f.key] && <p className="text-xs text-rose-600 mt-0.5">{errors[f.key]}</p>}
+          </div>
+        ))}
+      </div>
+      <div className="flex justify-between items-center mt-6 pt-4 border-t border-stone-200">
+        <div>{onDelete && <button onClick={onDelete} className="text-sm text-rose-600 hover:underline">Delete</button>}</div>
+        <div className="flex gap-2">
+          <SecondaryButton onClick={onCancel}>Cancel</SecondaryButton>
+          <PrimaryButton onClick={handleSave}>Save</PrimaryButton>
+        </div>
+      </div>
+    </Modal>
+  );
+}
+
+// =================================================================
+// Header
+// =================================================================
+const TABS = [
+  { id:'library', label:'Library' },
+  { id:'artists', label:'Artists' },
+  { id:'calendar', label:'Calendar' },
+  { id:'galleries', label:'Galleries' },
+  { id:'publications', label:'Publications' },
+];
+
+function Header({ tab, navigate, query, setQuery, source, onExport, onExportPerModule, onImport, onReset }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+  return (
+    <header className="border-b border-stone-200 bg-stone-50 sticky top-0 z-30">
+      <div className="max-w-7xl mx-auto px-6 pt-5 pb-3 flex items-baseline justify-between flex-wrap gap-3">
+        <div className="flex items-baseline gap-3">
+          <h1 className="serif text-2xl tracking-tight">The Photo Project</h1>
+          <span className="text-xs text-stone-500">research archive</span>
+        </div>
+        <div className="flex items-center gap-2">
+          <input type="text" value={query} onChange={e => setQuery(e.target.value)}
+            placeholder="Search…"
+            className="px-3 py-1.5 text-sm border border-stone-300 rounded bg-white focus:outline-none focus:border-stone-500 w-48 md:w-72" />
+          <span className={`text-xs px-2 py-0.5 rounded ${source === 'local' ? 'bg-amber-100 text-amber-900' : 'bg-stone-100 text-stone-500'}`}
+            title={source === 'local' ? 'Editing in browser localStorage. Use Export to save back to disk.' : 'Showing snapshot data baked into this HTML.'}>
+            {source === 'local' ? 'editing' : 'snapshot'}
+          </span>
+          <div className="relative">
+            <button onClick={() => setMenuOpen(o => !o)} className="px-2 py-1.5 text-sm border border-stone-300 rounded hover:bg-stone-100">Data ▾</button>
+            {menuOpen && (
+              <>
+                <div className="fixed inset-0 z-10" onClick={() => setMenuOpen(false)} />
+                <div className="absolute right-0 mt-1 z-20 bg-white border border-stone-200 rounded shadow-lg w-56 py-1 text-sm">
+                  <button onClick={() => { onExportPerModule(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Export module files (6 .json)</button>
+                  <button onClick={() => { onExport(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Export single bundle</button>
+                  <button onClick={() => { onImport(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100">Import JSON file…</button>
+                  <div className="border-t border-stone-200 my-1" />
+                  <button onClick={() => { onReset(); setMenuOpen(false); }} className="block w-full text-left px-3 py-2 hover:bg-stone-100 text-rose-600">Reset to snapshot</button>
+                </div>
+              </>
+            )}
+          </div>
+        </div>
+      </div>
+      <nav className="max-w-7xl mx-auto px-6 flex gap-1">
+        {TABS.map(t => (
+          <button key={t.id} onClick={() => navigate(t.id)}
+            className={`px-4 py-2 text-sm border-b-2 -mb-px transition ${tab === t.id ? 'border-stone-900 text-stone-900 font-medium' : 'border-transparent text-stone-500 hover:text-stone-900'}`}>
+            {t.label}
+          </button>
+        ))}
+      </nav>
+    </header>
+  );
+}
+
+// =================================================================
+// Library View
+// =================================================================
+function LibraryView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdit, onAddAnnotation, onEditAnnotation }) {
+  const [filterType, setFilterType] = useState('all');
+  const [filterStatus, setFilterStatus] = useState('all');
+
+  const filtered = useMemo(() => data.literature.filter(lit => {
+    if (filterType !== 'all' && lit.type !== filterType) return false;
+    if (filterStatus !== 'all' && lit.reading_status !== filterStatus) return false;
+    const annos = data.annotations.filter(a => a.literature_id === lit.id);
+    const haystack = [lit.title, (lit.authors || []).join(' '), lit.description, lit.notes,
+      (lit.tags || []).join(' '), ...annos.map(a => `${a.quote || ''} ${a.commentary || ''} ${a.locator || ''}`)
+    ].join(' ').toLowerCase();
+    return !query || haystack.includes(query.toLowerCase());
+  }), [data, query, filterType, filterStatus]);
+
+  return (
+    <div className="grid grid-cols-12 gap-6">
+      <aside className="col-span-12 md:col-span-3 space-y-4">
+        <PrimaryButton onClick={onAdd}>+ Add literature</PrimaryButton>
+        <FilterGroup label="Type" value={filterType} setValue={setFilterType} options={['all','book','paper','journal','essay']} />
+        <FilterGroup label="Reading status" value={filterStatus} setValue={setFilterStatus} options={['all','unread','reading','read','reference','abandoned']} />
+        <div className="text-xs text-stone-500 pt-2 border-t border-stone-200">
+          <p>{filtered.length} of {data.literature.length} entries</p>
+          <p className="mt-1">Search includes annotation quotes and commentary.</p>
+        </div>
+      </aside>
+      <main className="col-span-12 md:col-span-9 space-y-3">
+        {filtered.length === 0 && <p className="text-sm text-stone-500">No literature matches.</p>}
+        {filtered.map(lit => (
+          <LiteratureRow key={lit.id} lit={lit} data={data} navigate={navigate}
+            highlight={lit.id === focusedId} onOpenPdf={onOpenPdf} onEdit={onEdit}
+            onAddAnnotation={onAddAnnotation} onEditAnnotation={onEditAnnotation} />
+        ))}
+      </main>
+    </div>
+  );
+}
+function FilterGroup({ label, value, setValue, options }) {
+  return (
+    <div>
+      <h3 className="text-xs uppercase tracking-wide text-stone-500 mb-2">{label}</h3>
+      <div className="space-y-0.5">
+        {options.map(o => (
+          <button key={o} onClick={() => setValue(o)}
+            className={`block text-left text-sm w-full px-2 py-1 rounded ${value === o ? 'bg-stone-200 font-medium' : 'hover:bg-stone-100'}`}>
+            {o === 'all' ? 'All' : o}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+function LiteratureRow({ lit, data, navigate, highlight, onOpenPdf, onEdit, onAddAnnotation, onEditAnnotation }) {
+  const ref = useRef(null);
+  useEffect(() => { if (highlight) ref.current?.scrollIntoView({ behavior:'smooth', block:'center' }); }, [highlight]);
+
+  const annos = data.annotations.filter(a => a.literature_id === lit.id);
+  const subjects = (lit.subject_artist_ids || []).map(id => byId(data.artists, id)).filter(Boolean);
+  const mentions = (lit.mentioned_artist_ids || []).map(id => byId(data.artists, id)).filter(Boolean);
+
+  return (
+    <article ref={ref} className={`border rounded p-4 bg-white transition ${highlight ? 'border-stone-700 ring-2 ring-stone-300' : 'border-stone-200'}`}>
+      <div className="flex items-start justify-between gap-4">
+        <div className="flex-1 min-w-0">
+          <h3 className="serif text-lg leading-tight">{lit.title}</h3>
+          <p className="text-sm text-stone-600 mt-0.5">
+            {(lit.authors || []).join(', ')}{lit.year ? ` · ${lit.year}` : ''} · {lit.type}
+          </p>
+        </div>
+        <div className="flex items-center gap-2 flex-shrink-0">
+          <StatusPill status={lit.reading_status} />
+          <IconButton onClick={() => onEdit(lit)} title="Edit">edit</IconButton>
+        </div>
+      </div>
+      {lit.description && <p className="text-sm text-stone-700 mt-2">{lit.description}</p>}
+      {lit.pdf_path && (
+        <button onClick={() => onOpenPdf({ url: lit.pdf_path, title: lit.title })}
+          className="mt-3 inline-flex items-center gap-2 text-sm px-3 py-1.5 border border-stone-700 text-stone-800 rounded hover:bg-stone-800 hover:text-white transition">
+          View PDF
+        </button>
+      )}
+      {lit.notes && <p className="text-sm italic text-stone-600 mt-3 border-l-2 border-stone-300 pl-3">{lit.notes}</p>}
+      {(subjects.length + mentions.length) > 0 && (
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          {subjects.map(a => <button key={a.id} onClick={() => navigate('artists', a.id)} className="text-xs px-2 py-0.5 rounded bg-stone-200 hover:bg-stone-300">about: {a.name}</button>)}
+          {mentions.map(a => <button key={a.id} onClick={() => navigate('artists', a.id)} className="text-xs px-2 py-0.5 rounded bg-stone-100 hover:bg-stone-200 text-stone-600">mentions: {a.name}</button>)}
+        </div>
+      )}
+      <div className="mt-3 border-t border-stone-200 pt-3">
+        <div className="flex items-center justify-between mb-2">
+          <p className="text-xs uppercase tracking-wide text-stone-500">{annos.length} annotation{annos.length === 1 ? '' : 's'}</p>
+          <button onClick={() => onAddAnnotation(lit.id)} className="text-xs text-stone-600 hover:underline">+ add annotation</button>
+        </div>
+        {annos.length > 0 && (
+          <div className="space-y-3">
+            {annos.map(a => (
+              <blockquote key={a.id} className="text-sm group">
+                <p className="text-stone-800 serif">"{a.quote}"</p>
+                <p className="text-xs text-stone-500 mt-1 flex items-center gap-2">
+                  — {a.locator}
+                  <button onClick={() => onEditAnnotation(a)} className="opacity-0 group-hover:opacity-100 text-xs hover:underline">edit</button>
+                </p>
+                {a.commentary && <p className="text-sm italic text-stone-600 mt-1">{a.commentary}</p>}
+              </blockquote>
+            ))}
+          </div>
+        )}
+      </div>
+      {(lit.tags || []).length > 0 && (
+        <div className="mt-3 flex flex-wrap gap-1">{lit.tags.map(t => <Tag key={t} dim>{t}</Tag>)}</div>
+      )}
+    </article>
+  );
+}
+
+// =================================================================
+// Artists View
+// =================================================================
+function ArtistsView({ data, query, navigate, focusedId, onOpenPdf, onAdd, onEdit }) {
+  if (focusedId) {
+    const artist = byId(data.artists, focusedId);
+    if (artist) return <ArtistDetail artist={artist} data={data} navigate={navigate} onOpenPdf={onOpenPdf} onEdit={onEdit} />;
+  }
+  const filtered = useMemo(() => data.artists.filter(a => {
+    const haystack = [a.name, a.nationality, a.era, (a.medium || []).join(' '), a.why_matter,
+      (a.key_works || []).map(w => w.title).join(' '), (a.tags || []).join(' ')].join(' ').toLowerCase();
+    return !query || haystack.includes(query.toLowerCase());
+  }), [data, query]);
+
+  return (
+    <div>
+      <div className="flex items-center justify-between mb-4">
+        <p className="text-sm text-stone-600">{filtered.length} of {data.artists.length} artists</p>
+        <PrimaryButton onClick={onAdd}>+ Add artist</PrimaryButton>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {filtered.map(a => (
+          <button key={a.id} onClick={() => navigate('artists', a.id)}
+            className="text-left border border-stone-200 rounded p-4 bg-white hover:border-stone-500 transition">
+            <h3 className="serif text-lg leading-tight">{a.name}</h3>
+            <p className="text-xs text-stone-500 mt-0.5">
+              {a.birth_year}{a.death_year ? `–${a.death_year}` : a.birth_year ? '–' : ''}
+              {a.nationality ? ` · ${a.nationality}` : ''}
+              {a.era ? ` · ${a.era}` : ''}
+            </p>
+            {(a.medium || []).length > 0 && <p className="text-xs text-stone-600 mt-1">{a.medium.join(', ')}</p>}
+            {a.why_matter && <p className="text-sm text-stone-700 mt-3 line-clamp-3">{a.why_matter}</p>}
+            {(a.tags || []).length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-1">{a.tags.slice(0, 4).map(t => <Tag key={t} dim>{t}</Tag>)}</div>
+            )}
+          </button>
+        ))}
+        {filtered.length === 0 && <p className="text-sm text-stone-500 col-span-full">No artists match.</p>}
+      </div>
+    </div>
+  );
+}
+
+function ArtistDetail({ artist, data, navigate, onOpenPdf, onEdit }) {
+  const literature = data.literature.filter(l =>
+    (l.subject_artist_ids || []).includes(artist.id) ||
+    (l.mentioned_artist_ids || []).includes(artist.id)
+  );
+  const galleries = (artist.gallery_ids || []).map(id => byId(data.galleries, id)).filter(Boolean);
+  const events = data.events.filter(e => (e.artist_ids || []).includes(artist.id));
+  const annos = data.annotations.filter(a => (a.related_artist_ids || []).includes(artist.id));
+
+  return (
+    <div className="max-w-3xl mx-auto">
+      <div className="flex items-center justify-between mb-4">
+        <button onClick={() => navigate('artists', null)} className="text-sm text-stone-500 hover:underline">← All artists</button>
+        <IconButton onClick={() => onEdit(artist)}>edit</IconButton>
+      </div>
+      <h2 className="serif text-3xl">{artist.name}</h2>
+      <p className="text-sm text-stone-500 mt-1">
+        {artist.birth_year}{artist.death_year ? `–${artist.death_year}` : artist.birth_year ? ' (living)' : ''}
+        {artist.nationality ? ` · ${artist.nationality}` : ''}{artist.era ? ` · ${artist.era}` : ''}
+      </p>
+      {(artist.medium || []).length > 0 && <p className="text-sm text-stone-700 mt-2">{artist.medium.join(', ')}</p>}
+      {artist.why_matter && <p className="serif text-base text-stone-800 mt-4 leading-relaxed">{artist.why_matter}</p>}
+
+      {(artist.key_works || []).length > 0 && (
+        <Section title="Key works">
+          <ul className="space-y-1.5 text-sm">
+            {artist.key_works.map((w, i) => (
+              <li key={i}>
+                <span>{w.title}</span>
+                {w.year && <span className="text-stone-500"> · {w.year}</span>}
+                {w.url && <a href={w.url} target="_blank" rel="noopener" className="text-stone-500 ml-2 underline">link</a>}
+                {w.notes && <span className="text-stone-500 italic ml-2">— {w.notes}</span>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {(artist.external_links || []).length > 0 && (
+        <Section title="External">
+          <ul className="space-y-1 text-sm">
+            {artist.external_links.map((l, i) => <li key={i}><a href={l.url} target="_blank" rel="noopener" className="underline">{l.label}</a></li>)}
+          </ul>
+        </Section>
+      )}
+      {literature.length > 0 && (
+        <Section title="In the library">
+          <ul className="space-y-1.5 text-sm">
+            {literature.map(l => {
+              const isSubject = (l.subject_artist_ids || []).includes(artist.id);
+              return (
+                <li key={l.id} className="flex items-baseline gap-2 flex-wrap">
+                  <button onClick={() => navigate('library', l.id)} className="hover:underline text-left">
+                    {l.title} <span className="text-stone-500">— {(l.authors || [])[0]}{l.year ? `, ${l.year}` : ''}</span>
+                  </button>
+                  <span className="text-xs text-stone-500">{isSubject ? 'about' : 'mentions'}</span>
+                  {l.pdf_path && (
+                    <button onClick={() => onOpenPdf({ url: l.pdf_path, title: l.title })}
+                      className="text-xs px-1.5 py-0.5 border border-stone-400 text-stone-700 rounded hover:bg-stone-200">PDF</button>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </Section>
+      )}
+      {galleries.length > 0 && (
+        <Section title="Shown at">
+          <ul className="space-y-1 text-sm">
+            {galleries.map(g => (
+              <li key={g.id}>
+                <button onClick={() => navigate('galleries', g.id)} className="hover:underline">{g.name}</button>
+                <span className="text-stone-500 text-xs ml-2">{g.location.neighborhood}, {g.location.city}</span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {events.length > 0 && (
+        <Section title="Events">
+          <ul className="space-y-1 text-sm">
+            {events.map(e => (
+              <li key={e.id}>
+                <button onClick={() => navigate('calendar', e.id)} className="hover:underline">
+                  {e.title} <span className="text-stone-500">— {fmtDate(e.date_start)}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {annos.length > 0 && (
+        <Section title="Passages mentioning this artist">
+          <div className="space-y-3">
+            {annos.map(a => {
+              const lit = byId(data.literature, a.literature_id);
+              return (
+                <blockquote key={a.id} className="text-sm border-l-2 border-stone-300 pl-3">
+                  <p className="serif text-stone-800">"{a.quote}"</p>
+                  <p className="text-xs text-stone-500 mt-1">— {lit?.title || a.literature_id}, {a.locator}</p>
+                  {a.commentary && <p className="text-sm italic text-stone-600 mt-1">{a.commentary}</p>}
+                </blockquote>
+              );
+            })}
+          </div>
+        </Section>
+      )}
+      {(artist.tags || []).length > 0 && (
+        <div className="mt-6 flex flex-wrap gap-1">{artist.tags.map(t => <Tag key={t} dim>{t}</Tag>)}</div>
+      )}
+    </div>
+  );
+}
+
+// =================================================================
+// Calendar View
+// =================================================================
+function CalendarView({ data, query, navigate, focusedId, onAdd, onEdit }) {
+  if (focusedId) {
+    const event = byId(data.events, focusedId);
+    if (event) return <EventDetail event={event} data={data} navigate={navigate} onEdit={onEdit} />;
+  }
+  const [view, setView] = useState('month');
+  const [cursor, setCursor] = useState(new Date());
+
+  const filtered = useMemo(() => data.events.filter(e => {
+    const haystack = [e.title, e.description, e.kind, (e.tags || []).join(' '), (e.artist_ids || []).join(' ')].join(' ').toLowerCase();
+    return !query || haystack.includes(query.toLowerCase());
+  }), [data, query]);
+
+  return (
+    <div>
+      <div className="flex items-center justify-between mb-4 flex-wrap gap-3">
+        <div className="flex items-center gap-2">
+          <button onClick={() => setCursor(new Date(cursor.getFullYear(), cursor.getMonth()-1, 1))} className="px-3 py-1 text-sm border border-stone-300 rounded hover:bg-stone-100">←</button>
+          <button onClick={() => setCursor(new Date())} className="px-3 py-1 text-sm border border-stone-300 rounded hover:bg-stone-100">Today</button>
+          <button onClick={() => setCursor(new Date(cursor.getFullYear(), cursor.getMonth()+1, 1))} className="px-3 py-1 text-sm border border-stone-300 rounded hover:bg-stone-100">→</button>
+          <h2 className="serif text-xl ml-3">{cursor.toLocaleDateString('en-US', { month:'long', year:'numeric' })}</h2>
+        </div>
+        <div className="flex items-center gap-2">
+          <div className="flex border border-stone-300 rounded overflow-hidden text-sm">
+            <button onClick={() => setView('month')} className={`px-3 py-1 ${view === 'month' ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>Month</button>
+            <button onClick={() => setView('list')} className={`px-3 py-1 ${view === 'list' ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>List</button>
+          </div>
+          <PrimaryButton onClick={onAdd}>+ Add event</PrimaryButton>
+        </div>
+      </div>
+      {view === 'month'
+        ? <MonthGrid cursor={cursor} events={filtered} navigate={navigate} />
+        : <EventList events={filtered} data={data} navigate={navigate} />}
+    </div>
+  );
+}
+function MonthGrid({ cursor, events, navigate }) {
+  const startOfMonth = new Date(cursor.getFullYear(), cursor.getMonth(), 1);
+  const startDay = startOfMonth.getDay();
+  const gridStart = new Date(startOfMonth);
+  gridStart.setDate(1 - startDay);
+  const days = [];
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(gridStart);
+    d.setDate(gridStart.getDate() + i);
+    days.push(d);
+  }
+  const eventsByDay = {};
+  events.forEach(e => {
+    const start = new Date(e.date_start);
+    const end = e.date_end ? new Date(e.date_end) : start;
+    if (e.kind !== 'exhibition') {
+      const k = fmtDayKey(start);
+      (eventsByDay[k] = eventsByDay[k] || []).push(e);
+    } else {
+      const cur = new Date(start); cur.setHours(0,0,0,0);
+      const stop = new Date(end); stop.setHours(0,0,0,0);
+      while (cur <= stop) {
+        const k = fmtDayKey(cur);
+        const list = (eventsByDay[k] = eventsByDay[k] || []);
+        if (!list.some(x => x.id === e.id)) list.push(e);
+        cur.setDate(cur.getDate() + 1);
+      }
+    }
+  });
+  const todayKey = fmtDayKey(new Date());
+  return (
+    <div className="border border-stone-200 rounded bg-white overflow-hidden">
+      <div className="grid grid-cols-7 border-b border-stone-200 text-xs uppercase tracking-wide text-stone-500">
+        {['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d => <div key={d} className="p-2 text-center">{d}</div>)}
+      </div>
+      <div className="grid grid-cols-7">
+        {days.map((d, i) => {
+          const k = fmtDayKey(d);
+          const dayEvents = eventsByDay[k] || [];
+          const isThisMonth = d.getMonth() === cursor.getMonth();
+          const isToday = k === todayKey;
+          return (
+            <div key={i} className={`border-r border-b border-stone-200 p-1.5 min-h-24 ${!isThisMonth ? 'bg-stone-50/50' : ''}`}>
+              <div className={`text-xs ${isToday ? 'font-bold text-stone-900 inline-block px-1 rounded bg-amber-200' : isThisMonth ? 'text-stone-700' : 'text-stone-400'}`}>{d.getDate()}</div>
+              <div className="mt-1 space-y-0.5">
+                {dayEvents.slice(0, 3).map(e => (
+                  <button key={e.id} onClick={() => navigate('calendar', e.id)}
+                    className={`block w-full text-left text-xs px-1 py-0.5 rounded truncate border ${KIND_COLORS[e.kind] || KIND_COLORS.other} hover:opacity-80`}
+                    title={e.title}>{e.title}</button>
+                ))}
+                {dayEvents.length > 3 && <p className="text-xs text-stone-500">+{dayEvents.length - 3} more</p>}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+function EventList({ events, data, navigate }) {
+  const sorted = [...events].sort((a, b) => new Date(a.date_start) - new Date(b.date_start));
+  return (
+    <div className="space-y-2">
+      {sorted.map(e => {
+        const gallery = byId(data.galleries, e.gallery_id);
+        const artists = (e.artist_ids || []).map(id => byId(data.artists, id)).filter(Boolean);
+        return (
+          <button key={e.id} onClick={() => navigate('calendar', e.id)}
+            className="w-full text-left border border-stone-200 rounded p-3 bg-white hover:border-stone-500 transition">
+            <div className="flex items-start justify-between gap-3 flex-wrap">
+              <div className="flex-1 min-w-0">
+                <h3 className="font-medium serif text-base">{e.title}</h3>
+                <p className="text-sm text-stone-600 mt-0.5">
+                  {fmtDate(e.date_start)} · {fmtTime(e.date_start)}
+                  {e.date_end && new Date(e.date_end).toDateString() !== new Date(e.date_start).toDateString() && ` – ${fmtDate(e.date_end)}`}
+                  {gallery && ` · ${gallery.name}`}
+                </p>
+                {artists.length > 0 && <p className="text-xs text-stone-500 mt-1">{artists.map(a => a.name).join(', ')}</p>}
+                {e.description && <p className="text-sm text-stone-700 mt-2">{e.description}</p>}
+              </div>
+              <div className="flex items-center gap-2"><KindPill kind={e.kind} /><StatusPill status={e.status} /></div>
+            </div>
+          </button>
+        );
+      })}
+      {sorted.length === 0 && <p className="text-sm text-stone-500">No events match.</p>}
+    </div>
+  );
+}
+function EventDetail({ event, data, navigate, onEdit }) {
+  const gallery = byId(data.galleries, event.gallery_id);
+  const artists = (event.artist_ids || []).map(id => byId(data.artists, id)).filter(Boolean);
+  const literature = (event.literature_ids || []).map(id => byId(data.literature, id)).filter(Boolean);
+  return (
+    <div className="max-w-2xl mx-auto">
+      <div className="flex items-center justify-between mb-4">
+        <button onClick={() => navigate('calendar', null)} className="text-sm text-stone-500 hover:underline">← Calendar</button>
+        <IconButton onClick={() => onEdit(event)}>edit</IconButton>
+      </div>
+      <h2 className="serif text-3xl">{event.title}</h2>
+      <div className="flex items-center gap-2 mt-2"><KindPill kind={event.kind} /><StatusPill status={event.status} /></div>
+      <p className="text-stone-700 mt-3">
+        {fmtDate(event.date_start)} · {fmtTime(event.date_start)}
+        {event.date_end && new Date(event.date_end).toDateString() !== new Date(event.date_start).toDateString() && <span> through {fmtDate(event.date_end)}</span>}
+      </p>
+      {gallery && (
+        <p className="text-sm mt-1">
+          <button onClick={() => navigate('galleries', gallery.id)} className="hover:underline">{gallery.name}</button>
+          <span className="text-stone-500"> · {gallery.location.address}, {gallery.location.neighborhood}</span>
+        </p>
+      )}
+      {!gallery && event.venue_name && <p className="text-sm mt-1 text-stone-600">{event.venue_name}</p>}
+      {event.description && <p className="mt-4 text-stone-800">{event.description}</p>}
+      {artists.length > 0 && (
+        <Section title="Featured artists">
+          <ul className="space-y-1 text-sm">
+            {artists.map(a => <li key={a.id}><button onClick={() => navigate('artists', a.id)} className="hover:underline">{a.name}</button></li>)}
+          </ul>
+        </Section>
+      )}
+      {literature.length > 0 && (
+        <Section title="Related literature">
+          <ul className="space-y-1 text-sm">
+            {literature.map(l => <li key={l.id}><button onClick={() => navigate('library', l.id)} className="hover:underline">{l.title}</button></li>)}
+          </ul>
+        </Section>
+      )}
+      {event.source_url && <p className="mt-6 text-sm"><a href={event.source_url} target="_blank" rel="noopener" className="underline text-stone-700">Source</a></p>}
+      {event.notes && <Section title="Notes"><p className="text-sm italic text-stone-700">{event.notes}</p></Section>}
+      {(event.tags || []).length > 0 && <div className="mt-6 flex flex-wrap gap-1">{event.tags.map(t => <Tag key={t} dim>{t}</Tag>)}</div>}
+    </div>
+  );
+}
+
+// =================================================================
+// Galleries View
+// =================================================================
+function GalleriesView({ data, query, navigate, focusedId, onAdd, onEdit }) {
+  if (focusedId) {
+    const g = byId(data.galleries, focusedId);
+    if (g) return <GalleryDetail gallery={g} data={data} navigate={navigate} onEdit={onEdit} />;
+  }
+  const filtered = useMemo(() => data.galleries.filter(g => {
+    const haystack = [g.name, g.location?.neighborhood, g.location?.address, (g.focus_areas || []).join(' '), (g.tags || []).join(' ')].join(' ').toLowerCase();
+    return !query || haystack.includes(query.toLowerCase());
+  }), [data, query]);
+
+  return (
+    <div>
+      <div className="flex items-center justify-between mb-4">
+        <p className="text-sm text-stone-600">{filtered.length} of {data.galleries.length} galleries</p>
+        <PrimaryButton onClick={onAdd}>+ Add gallery</PrimaryButton>
+      </div>
+      <div className="space-y-3">
+        {filtered.map(g => {
+          const currentShow = g.current_show_event_id ? byId(data.events, g.current_show_event_id) : null;
+          return (
+            <button key={g.id} onClick={() => navigate('galleries', g.id)}
+              className="w-full text-left border border-stone-200 rounded p-4 bg-white hover:border-stone-500 transition">
+              <div className="flex items-start justify-between gap-4 flex-wrap">
+                <div className="flex-1 min-w-0">
+                  <h3 className="serif text-lg">{g.name}</h3>
+                  <p className="text-sm text-stone-600 mt-0.5">
+                    {g.location?.neighborhood}{g.location?.neighborhood ? ', ' : ''}{g.location?.city}
+                  </p>
+                  {(g.focus_areas || []).length > 0 && <p className="text-xs text-stone-500 mt-1">{g.focus_areas.join(' · ')}</p>}
+                </div>
+                {currentShow && (
+                  <div className="text-right max-w-xs">
+                    <p className="text-xs uppercase tracking-wide text-stone-500">Now showing</p>
+                    <p className="serif text-sm mt-0.5">{currentShow.title}</p>
+                    <p className="text-xs text-stone-500 mt-0.5">through {fmtDateShort(currentShow.date_end || currentShow.date_start)}</p>
+                  </div>
+                )}
+              </div>
+            </button>
+          );
+        })}
+        {filtered.length === 0 && <p className="text-sm text-stone-500">No galleries match.</p>}
+      </div>
+    </div>
+  );
+}
+function GalleryDetail({ gallery, data, navigate, onEdit }) {
+  const currentShow = gallery.current_show_event_id ? byId(data.events, gallery.current_show_event_id) : null;
+  const allEvents = data.events.filter(e => e.gallery_id === gallery.id);
+  const allShownArtists = useMemo(() => {
+    const ids = new Set(gallery.represented_artist_ids || []);
+    allEvents.forEach(e => (e.artist_ids || []).forEach(id => ids.add(id)));
+    return [...ids].map(id => byId(data.artists, id)).filter(Boolean);
+  }, [allEvents, gallery, data.artists]);
+
+  return (
+    <div className="max-w-3xl mx-auto">
+      <div className="flex items-center justify-between mb-4">
+        <button onClick={() => navigate('galleries', null)} className="text-sm text-stone-500 hover:underline">← All galleries</button>
+        <IconButton onClick={() => onEdit(gallery)}>edit</IconButton>
+      </div>
+      <h2 className="serif text-3xl">{gallery.name}</h2>
+      <p className="text-stone-700 mt-2">
+        {gallery.location?.address}<br />
+        {gallery.location?.neighborhood}{gallery.location?.neighborhood ? ', ' : ''}{gallery.location?.city}, {gallery.location?.country}
+      </p>
+      {gallery.hours && <p className="text-sm text-stone-600 mt-2">{gallery.hours}</p>}
+      {gallery.url && <p className="text-sm mt-2"><a href={gallery.url} target="_blank" rel="noopener" className="underline">{gallery.url}</a></p>}
+      {(gallery.focus_areas || []).length > 0 && <p className="text-sm text-stone-700 mt-3">{gallery.focus_areas.join(' · ')}</p>}
+
+      {currentShow && (
+        <section className="mt-6 border border-stone-300 rounded p-4 bg-stone-100/60">
+          <p className="text-xs uppercase tracking-wide text-stone-500">Current show</p>
+          <button onClick={() => navigate('calendar', currentShow.id)} className="block mt-1 text-left">
+            <h3 className="serif text-xl">{currentShow.title}</h3>
+            <p className="text-sm text-stone-600 mt-1">{fmtDate(currentShow.date_start)}{currentShow.date_end ? ` – ${fmtDate(currentShow.date_end)}` : ''}</p>
+            {currentShow.description && <p className="text-sm text-stone-700 mt-2">{currentShow.description}</p>}
+          </button>
+        </section>
+      )}
+      {allShownArtists.length > 0 && (
+        <Section title="Artists">
+          <ul className="space-y-1 text-sm">
+            {allShownArtists.map(a => (
+              <li key={a.id}>
+                <button onClick={() => navigate('artists', a.id)} className="hover:underline">{a.name}</button>
+                {(gallery.represented_artist_ids || []).includes(a.id) && <span className="text-xs text-stone-500 ml-2">represented</span>}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {allEvents.length > 0 && (
+        <Section title="Events at this venue">
+          <ul className="space-y-1 text-sm">
+            {allEvents.map(e => (
+              <li key={e.id}>
+                <button onClick={() => navigate('calendar', e.id)} className="hover:underline">
+                  {e.title} <span className="text-stone-500">— {fmtDate(e.date_start)}</span>
+                </button>
+                <span className="text-xs text-stone-500 ml-2">{e.kind}</span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {(gallery.visit_log || []).length > 0 && (
+        <Section title="Visit log">
+          <ul className="space-y-2 text-sm">
+            {gallery.visit_log.map((v, i) => (
+              <li key={i}><span className="font-medium">{fmtDate(v.date)}</span>{v.notes && <span className="text-stone-700"> — {v.notes}</span>}</li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {gallery.notes && <Section title="Notes"><p className="text-sm italic text-stone-700">{gallery.notes}</p></Section>}
+      {(gallery.tags || []).length > 0 && <div className="mt-6 flex flex-wrap gap-1">{gallery.tags.map(t => <Tag key={t} dim>{t}</Tag>)}</div>}
+    </div>
+  );
+}
+
+// =================================================================
+// Publications View
+// =================================================================
+function PublicationsView({ data, query, onAdd, onEdit, onPromote }) {
+  const [statusFilter, setStatusFilter] = useState('suggested');
+  const filtered = useMemo(() => data.publication_suggestions.filter(p => {
+    if (statusFilter !== 'all' && p.status !== statusFilter) return false;
+    const haystack = [p.title, p.author, p.description, p.relevance_note, (p.tags || []).join(' ')].join(' ').toLowerCase();
+    return !query || haystack.includes(query.toLowerCase());
+  }), [data, query, statusFilter]);
+
+  return (
+    <div>
+      <div className="flex items-center justify-between mb-4 flex-wrap gap-3">
+        <div className="flex border border-stone-300 rounded overflow-hidden text-sm">
+          {['suggested','added','dismissed','all'].map(s => (
+            <button key={s} onClick={() => setStatusFilter(s)} className={`px-3 py-1 ${statusFilter === s ? 'bg-stone-900 text-white' : 'hover:bg-stone-100'}`}>{s}</button>
+          ))}
+        </div>
+        <PrimaryButton onClick={onAdd}>+ Add suggestion</PrimaryButton>
+      </div>
+      <div className="space-y-3">
+        {filtered.map(p => (
+          <article key={p.id} className="border border-stone-200 rounded p-4 bg-white">
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex-1">
+                <h3 className="serif text-lg leading-tight">{p.title}</h3>
+                <p className="text-sm text-stone-600 mt-0.5">{p.author}{p.year ? ` · ${p.year}` : ''}{p.type ? ` · ${p.type}` : ''}</p>
+              </div>
+              <div className="flex items-center gap-2">
+                <StatusPill status={p.status} />
+                <IconButton onClick={() => onEdit(p)}>edit</IconButton>
+              </div>
+            </div>
+            {p.description && <p className="text-sm text-stone-700 mt-2">{p.description}</p>}
+            {p.relevance_note && (
+              <p className="text-sm italic text-stone-600 mt-2 border-l-2 border-amber-300 pl-3">
+                <span className="text-xs uppercase tracking-wide text-stone-500 not-italic">Why this matters: </span>{p.relevance_note}
+              </p>
+            )}
+            {p.source_url && <p className="text-sm mt-2"><a href={p.source_url} target="_blank" rel="noopener" className="underline text-stone-700 break-all">{p.source_url}</a></p>}
+            <div className="flex items-center justify-between mt-3 pt-3 border-t border-stone-200">
+              <p className="text-xs text-stone-500">found {fmtDate(p.found_at)}</p>
+              {p.status === 'suggested' && (
+                <button onClick={() => onPromote(p)} className="text-xs px-2 py-1 border border-emerald-400 text-emerald-700 rounded hover:bg-emerald-50">
+                  Promote to library →
+                </button>
+              )}
+            </div>
+          </article>
+        ))}
+        {filtered.length === 0 && <p className="text-sm text-stone-500">No publications match.</p>}
+      </div>
+    </div>
+  );
+}
+
+// =================================================================
+// App
+// =================================================================
+function App() {
+  const [tab, setTab] = useState('library');
+  const [query, setQuery] = useState('');
+  const [focused, setFocused] = useState({ library:null, artists:null, calendar:null, galleries:null, publications:null });
+  const [data, setData] = useState(null);
+  const [source, setSource] = useState('snapshot');
+  const [pdfViewer, setPdfViewer] = useState(null);
+  const [editing, setEditing] = useState(null);
+  const [confirmAction, setConfirmAction] = useState(null);
+  const [toast, setToast] = useState(null);
+  const fileInputRef = useRef(null);
+
+  useEffect(() => {
+    const init = loadInitialData();
+    setData(init.data);
+    setSource(init.source);
+  }, []);
+
+  useEffect(() => {
+    if (data && source === 'local') saveData(data);
+  }, [data, source]);
+
+  const navigate = useCallback((newTab, focusId) => {
+    setTab(newTab);
+    if (focusId !== undefined) setFocused(prev => ({ ...prev, [newTab]: focusId }));
+    window.scrollTo(0, 0);
+  }, []);
+
+  const showToast = (m) => setToast({ message: m });
+
+  const handleSaveEntity = (kind, draft, extraUpdate) => {
+    setData(prev => {
+      const items = prev[kind] || [];
+      const isNew = !draft.id;
+      const now = new Date().toISOString();
+      let entity;
+      if (isNew) {
+        const id = generateId(kind, draft, items);
+        entity = { ...draft, id, created_at: now, updated_at: now };
+      } else {
+        entity = { ...draft, updated_at: now };
+      }
+      let next = { ...prev, [kind]: isNew ? [...items, entity] : items.map(i => i.id === entity.id ? entity : i) };
+      if (extraUpdate) next = extraUpdate(next, entity);
+      return next;
+    });
+    setSource('local');
+    setEditing(null);
+    showToast(draft.id ? 'Updated' : 'Added');
+  };
+
+  const handleDeleteEntity = (kind, id) => {
+    setData(prev => {
+      let next = { ...prev, [kind]: prev[kind].filter(i => i.id !== id) };
+      // Clean cross-references
+      if (kind === 'artists') {
+        next.literature = next.literature.map(l => ({ ...l,
+          subject_artist_ids: (l.subject_artist_ids || []).filter(x => x !== id),
+          mentioned_artist_ids: (l.mentioned_artist_ids || []).filter(x => x !== id),
+        }));
+        next.galleries = next.galleries.map(g => ({ ...g,
+          represented_artist_ids: (g.represented_artist_ids || []).filter(x => x !== id),
+        }));
+        next.events = next.events.map(e => ({ ...e, artist_ids: (e.artist_ids || []).filter(x => x !== id) }));
+        next.annotations = next.annotations.map(a => ({ ...a, related_artist_ids: (a.related_artist_ids || []).filter(x => x !== id) }));
+      } else if (kind === 'galleries') {
+        next.artists = next.artists.map(a => ({ ...a, gallery_ids: (a.gallery_ids || []).filter(x => x !== id) }));
+        next.events = next.events.map(e => ({ ...e, gallery_id: e.gallery_id === id ? null : e.gallery_id }));
+        next.annotations = next.annotations.map(a => ({ ...a, related_gallery_ids: (a.related_gallery_ids || []).filter(x => x !== id) }));
+      } else if (kind === 'literature') {
+        next.artists = next.artists.map(a => ({ ...a, literature_ids: (a.literature_ids || []).filter(x => x !== id) }));
+        next.annotations = next.annotations.filter(a => a.literature_id !== id);
+        next.events = next.events.map(e => ({ ...e, literature_ids: (e.literature_ids || []).filter(x => x !== id) }));
+      } else if (kind === 'events') {
+        next.galleries = next.galleries.map(g => ({ ...g, current_show_event_id: g.current_show_event_id === id ? null : g.current_show_event_id }));
+      }
+      return next;
+    });
+    setSource('local');
+    setEditing(null);
+    setConfirmAction(null);
+    showToast('Deleted');
+  };
+
+  const handleExportBundle = () => { exportBundle(data); showToast('Bundle downloaded'); };
+  const handleExportPerModule = () => { exportPerModule(data); showToast('6 module files downloaded'); };
+  const handleImportClick = () => fileInputRef.current?.click();
+  const handleImportFile = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        if (parsed.literature && parsed.artists && parsed.galleries) {
+          // Full bundle
+          const next = { ...parsed };
+          MODULES.forEach(m => { if (!next[m]) next[m] = []; });
+          setData(next);
+          setSource('local');
+          showToast('Bundle imported');
+        } else if (parsed.module && Array.isArray(parsed.items)) {
+          // Single module file
+          setData(prev => ({ ...prev, [parsed.module]: parsed.items }));
+          setSource('local');
+          showToast(`${parsed.module} imported`);
+        } else {
+          alert('Unrecognized JSON shape. Expected a bundle or a module file with { module, items }.');
+        }
+      } catch (err) { alert('Failed to parse JSON: ' + err.message); }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
+  const handleReset = () => {
+    setConfirmAction({
+      message:'Discard all local edits and revert to the snapshot baked into this HTML?',
+      onConfirm: () => {
+        clearLocalData();
+        setData(getInlineData());
+        setSource('snapshot');
+        setConfirmAction(null);
+        showToast('Reset to snapshot');
+      }
+    });
+  };
+
+  if (!data) return <div className="p-12 text-center text-stone-500">Loading…</div>;
+
+  const requestDelete = () => {
+    setConfirmAction({
+      message: `Delete this ${KIND_LABEL[editing.kind]}? Cross-references will be cleaned up.`,
+      onConfirm: () => handleDeleteEntity(editing.kind, editing.entity.id),
+    });
+  };
+
+  const handleSaveFromForm = (draft) => {
+    if (draft._promote_from) {
+      const promoteId = draft._promote_from;
+      delete draft._promote_from;
+      handleSaveEntity('literature', draft, (next, entity) => ({
+        ...next,
+        publication_suggestions: next.publication_suggestions.map(p =>
+          p.id === promoteId ? { ...p, status:'added', promoted_to_literature_id: entity.id } : p
+        )
+      }));
+      navigate('library', null);
+    } else {
+      handleSaveEntity(editing.kind, draft);
+    }
+  };
+
+  return (
+    <div className="min-h-screen">
+      <Header tab={tab} navigate={navigate} query={query} setQuery={setQuery} source={source}
+        onExport={handleExportBundle} onExportPerModule={handleExportPerModule}
+        onImport={handleImportClick} onReset={handleReset} />
+      <input ref={fileInputRef} type="file" accept=".json" className="hidden" onChange={handleImportFile} />
+
+      <main className="max-w-7xl mx-auto px-6 py-6">
+        {tab === 'library' && (
+          <LibraryView data={data} query={query} navigate={navigate} focusedId={focused.library}
+            onOpenPdf={setPdfViewer}
+            onAdd={() => setEditing({ kind:'literature', entity:null })}
+            onEdit={(lit) => setEditing({ kind:'literature', entity:lit })}
+            onAddAnnotation={(litId) => setEditing({ kind:'annotations', entity:{ literature_id: litId } })}
+            onEditAnnotation={(a) => setEditing({ kind:'annotations', entity:a })} />
+        )}
+        {tab === 'artists' && (
+          <ArtistsView data={data} query={query} navigate={navigate} focusedId={focused.artists}
+            onOpenPdf={setPdfViewer}
+            onAdd={() => setEditing({ kind:'artists', entity:null })}
+            onEdit={(a) => setEditing({ kind:'artists', entity:a })} />
+        )}
+        {tab === 'calendar' && (
+          <CalendarView data={data} query={query} navigate={navigate} focusedId={focused.calendar}
+            onAdd={() => setEditing({ kind:'events', entity:null })}
+            onEdit={(e) => setEditing({ kind:'events', entity:e })} />
+        )}
+        {tab === 'galleries' && (
+          <GalleriesView data={data} query={query} navigate={navigate} focusedId={focused.galleries}
+            onAdd={() => setEditing({ kind:'galleries', entity:null })}
+            onEdit={(g) => setEditing({ kind:'galleries', entity:g })} />
+        )}
+        {tab === 'publications' && (
+          <PublicationsView data={data} query={query}
+            onAdd={() => setEditing({ kind:'publication_suggestions', entity:null })}
+            onEdit={(p) => setEditing({ kind:'publication_suggestions', entity:p })}
+            onPromote={(p) => {
+              setEditing({ kind:'literature', entity:{
+                title: p.title,
+                authors: p.author ? [p.author] : [],
+                year: p.year,
+                type: p.type || 'book',
+                description: p.description || '',
+                reading_status: 'unread',
+                tags: p.tags || [],
+                _promote_from: p.id,
+              }});
+            }} />
+        )}
+      </main>
+
+      <footer className="max-w-7xl mx-auto px-6 py-8 text-xs text-stone-400 border-t border-stone-200 mt-8">
+        The Photo Project · v0.3 · {source === 'local' ? 'edits in browser localStorage — use Data ▾ → Export to save back to disk' : 'snapshot mode — any edit will switch to local mode'}
+      </footer>
+
+      {pdfViewer && <PdfViewer url={pdfViewer.url} title={pdfViewer.title} onClose={() => setPdfViewer(null)} />}
+      {editing && (
+        <EntityForm kind={editing.kind} entity={editing.entity}
+          fields={FIELDS_BY_KIND[editing.kind]} data={data}
+          onSave={handleSaveFromForm}
+          onCancel={() => setEditing(null)}
+          onDelete={editing.entity?.id ? requestDelete : null} />
+      )}
+      {confirmAction && (
+        <ConfirmDialog message={confirmAction.message}
+          onConfirm={confirmAction.onConfirm}
+          onCancel={() => setConfirmAction(null)} />
+      )}
+      {toast && <Toast message={toast.message} onDismiss={() => setToast(null)} />}
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
