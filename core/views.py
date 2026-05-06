@@ -1,3 +1,4 @@
+import re
 import json
 from pathlib import Path
 from django.shortcuts import render
@@ -157,7 +158,9 @@ def api_artist_detail(request, artist_id):
 
 
 def api_literature(request):
-    return JsonResponse({'items': load_module('literature')})
+    items = load_module('literature')
+    items = scan_and_merge_pdfs(items)
+    return JsonResponse({'items': items})
 
 
 def api_events(request):
@@ -214,3 +217,137 @@ def serve_pdf(request, rest='', prefix='pdfs'):
         as_attachment=False,
         filename=target.name,
     )
+
+
+# ── PDF auto-scan ─────────────────────────────────────────────
+
+def _clean_title(s):
+    """Normalise a raw title string: strip, collapse whitespace/hyphens."""
+    s = s.strip()
+    # Replace underscores with spaces
+    s = s.replace('_', ' ')
+    # Collapse multiple spaces
+    s = re.sub(r' {2,}', ' ', s)
+    # Collapse double-hyphens that might remain after year extraction
+    s = re.sub(r'-{2,}', '-', s)
+    # Strip leading/trailing hyphens
+    s = s.strip(' -')
+    return s
+
+
+def parse_pdf_filename(stem):
+    """
+    Parse a PDF filename stem into (title, authors, year, isbn).
+    Handles Anna's Archive format:
+        Title -- Author -- Publisher -- isbn13 XXXXXXXXX -- hash -- Source
+    and simple formats like:
+        Title_Words_Year  /  title-with-hyphens
+    """
+    YEAR_RE = re.compile(r'(?<![\d])(1[5-9]\d{2}|20[012]\d)(?![\d])')
+
+    # ── Anna's Archive / structured (has ' -- ' separators) ──
+    if ' -- ' in stem:
+        parts = [p.strip() for p in stem.split(' -- ')]
+        title = parts[0] if parts else stem
+
+        # Authors: second segment
+        authors = []
+        raw_auth = parts[1] if len(parts) > 1 else ''
+        # Skip if literally "None", empty, or looks like a 32-char hash
+        if raw_auth and raw_auth.lower() != 'none' and not re.fullmatch(r'[0-9a-f]{32}', raw_auth):
+            raw_auth = re.sub(r',\s*\d{4}-\d{4}\s*$', '', raw_auth)
+            for a in re.split(r'[;]', raw_auth):
+                a = a.strip().strip(',').strip()
+                if a and len(a) > 1 and not a.lower().startswith('none'):
+                    authors.append(a)
+
+        # ISBN
+        isbn = None
+        for part in parts:
+            m = re.search(r'isbn(?:13)?\s*(\d{10,13})', part, re.I)
+            if m:
+                isbn = m.group(1)
+                break
+
+        # Year: look in parts 2–5
+        year = None
+        for part in parts[2:6]:
+            m = YEAR_RE.search(part)
+            if m:
+                year = int(m.group(1))
+                break
+
+        return _clean_title(title), authors, year, isbn
+
+    # ── Simple filenames ──
+    # Replace underscores first so year pattern works correctly
+    stem_spaced = stem.replace('_', ' ')
+
+    # Remove ALL year occurrences; keep the last one as the year
+    years_found = YEAR_RE.findall(stem_spaced)
+    year = int(years_found[-1]) if years_found else None
+    stem_no_year = YEAR_RE.sub(' ', stem_spaced)
+
+    title = stem_no_year.replace('-', ' ')
+    title = re.sub(r'\s{2,}', ' ', title).strip()
+
+    if title == title.lower() or title == title.upper():
+        title = title.title()
+
+    # For simple filenames we don't attempt author extraction —
+    # patterns like "Barthes Roland" look like names but are ambiguous.
+    # Author info comes from the catalogue or Anna's Archive metadata.
+    authors = []
+
+    return _clean_title(title), authors, year, None
+
+def scan_and_merge_pdfs(catalogued_items):
+    """
+    Scan the pdfs/ directory for .pdf files. For each file not already
+    referenced by a catalogued item, create a synthetic library entry.
+    Returns catalogued_items + synthetic entries (sorted by year).
+    """
+    from pathlib import Path
+
+    pdf_dir = settings.BASE_DIR / 'pdfs'
+    if not pdf_dir.is_dir():
+        return catalogued_items
+
+    # Build a set of pdf_paths already in the catalogue
+    known_paths = {
+        item.get('pdf_path', '').lower()
+        for item in catalogued_items
+        if item.get('pdf_path')
+    }
+
+    synthetic = []
+    for pdf_file in sorted(pdf_dir.iterdir()):
+        if pdf_file.suffix.lower() != '.pdf':
+            continue
+        rel_path = f'pdfs/{pdf_file.name}'
+        if rel_path.lower() in known_paths:
+            continue
+
+        stem = pdf_file.stem
+        title, authors, year, isbn = parse_pdf_filename(stem)
+
+        # Slug-safe id
+        slug = re.sub(r'[^a-z0-9]+', '-', title.lower())[:60].strip('-')
+        entry = {
+            'id': f'auto-{slug}',
+            'title': title or stem,
+            'authors': authors,
+            'year': year,
+            'type': 'pdf',
+            'reading_status': 'unread',
+            'pdf_path': rel_path,
+            'tags': ['uncatalogued'],
+            'auto_imported': True,
+            'isbn': isbn or '',
+        }
+        synthetic.append(entry)
+
+    # Merge: catalogued first (preserve their order), then synthetics sorted by year
+    synthetic.sort(key=lambda x: (x.get('year') or 9999, x['title']))
+    return catalogued_items + synthetic
+

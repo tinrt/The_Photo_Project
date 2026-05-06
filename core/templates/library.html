@@ -8,10 +8,11 @@
       autocomplete="off"
       class="border border-stone-300 rounded px-3 py-1.5 text-sm w-72 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
     <div class="flex gap-1" id="type-filter">
-      <button data-f="all"     class="lf-btn active">All</button>
-      <button data-f="book"    class="lf-btn">Books</button>
-      <button data-f="essay"   class="lf-btn">Essays</button>
-      <button data-f="journal" class="lf-btn">Journals</button>
+      <button data-f="all"          class="lf-btn active">All</button>
+      <button data-f="book"         class="lf-btn">Books</button>
+      <button data-f="essay"        class="lf-btn">Essays</button>
+      <button data-f="journal"      class="lf-btn">Journals</button>
+      <button data-f="uncatalogued" class="lf-btn">Uncatalogued</button>
     </div>
     <div class="flex gap-1 ml-2" id="status-filter">
       <button data-s="all"       class="sf-btn active">All status</button>
@@ -46,14 +47,59 @@
   }
   .lf-btn:hover, .sf-btn:hover { background: #f5f5f4; }
   .lf-btn.active, .sf-btn.active { background: #1c1917; color: #fff; border-color: #1c1917; }
+  .auto-badge {
+    display: inline-block; font-size: 0.6rem; padding: 0.1rem 0.45rem;
+    border-radius: 9999px; font-weight: 500; letter-spacing: 0.03em;
+    background: #fef3c7; color: #92400e; border: 1px solid #fde68a;
+  }
   .status-pill {
     display: inline-block; font-size: 0.65rem; padding: 0.1rem 0.5rem;
     border-radius: 9999px; font-weight: 500;
   }
+  .edit-field {
+    width: 100%; border: 1px solid #d6d3d1; border-radius: 0.25rem;
+    padding: 0.35rem 0.6rem; font-size: 0.875rem; color: #1c1917;
+    background: #fafaf9; outline: none; transition: border-color 0.15s;
+  }
+  .edit-field:focus { border-color: #78716c; background: #fff; }
+  .edit-row { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 0.75rem; }
+  .edit-label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: #a8a29e; }
+  .edit-saved { font-size: 0.7rem; color: #16a34a; font-weight: 500; opacity: 0;
+    transition: opacity 0.3s; }
+  .edit-saved.show { opacity: 1; }
 </style>
 
 <script>
 (function () {
+  /* ── Overrides: title/author corrections stored in localStorage ── */
+  const OVR_KEY = 'photo_lib_overrides';
+
+  function getOverrides() {
+    try { return JSON.parse(localStorage.getItem(OVR_KEY) || '{}'); }
+    catch { return {}; }
+  }
+
+  function applyOverrides(items) {
+    const ovr = getOverrides();
+    return items.map(l => {
+      const o = ovr[l.id];
+      if (!o) return l;
+      return Object.assign({}, l, o);
+    });
+  }
+
+  function saveOverride(id, title, authors) {
+    const ovr = getOverrides();
+    ovr[id] = { title: title.trim(), authors: authors.trim() ? authors.split(',').map(s => s.trim()).filter(Boolean) : [] };
+    localStorage.setItem(OVR_KEY, JSON.stringify(ovr));
+    // Patch in-memory litMap + all array
+    const l = litMap[id];
+    if (l) { l.title = ovr[id].title; l.authors = ovr[id].authors; }
+    const idx = all.findIndex(x => x.id === id);
+    if (idx !== -1) { all[idx].title = ovr[id].title; all[idx].authors = ovr[id].authors; }
+  }
+
   const STATUS_COLORS = {
     unread: 'bg-stone-200 text-stone-600',
     reading: 'bg-amber-200 text-amber-900',
@@ -81,7 +127,9 @@
           l.notes, (l.tags || []).join(' ')].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
-      if (typeFilter !== 'all' && l.type !== typeFilter) return false;
+      if (typeFilter === 'uncatalogued') {
+        if (!l.auto_imported) return false;
+      } else if (typeFilter !== 'all' && l.type !== typeFilter) return false;
       if (statusFilter !== 'all' && l.reading_status !== statusFilter) return false;
       return true;
     });
@@ -104,13 +152,14 @@
                class="border border-stone-200 rounded-md bg-white p-4 cursor-pointer hover:border-stone-400 transition group">
         <div class="flex items-start justify-between gap-2 flex-wrap">
           <h3 class="serif text-base font-medium leading-snug group-hover:underline">${esc(l.title)}</h3>
-          <div class="flex gap-1.5 shrink-0 items-center">
+          <div class="flex gap-1.5 shrink-0 items-center flex-wrap">
+            ${l.auto_imported ? '<span class="auto-badge">auto</span>' : ''}
             ${l.pdf_path ? `<button
                 onclick="event.stopPropagation(); openPdf('${esc(l.pdf_path)}', '${esc(l.title).replace(/'/g, '&#39;')}')"
                 class="text-xs px-2 py-0.5 rounded border border-stone-300 text-stone-500 hover:bg-stone-100 hover:text-stone-800 transition"
                 title="Read PDF">PDF</button>` : ''}
-            ${statusPill(l.reading_status)}
-            ${l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : ''}
+            ${l.auto_imported ? '' : statusPill(l.reading_status)}
+            ${l.auto_imported ? '' : (l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : '')}
           </div>
         </div>
         <p class="text-xs text-stone-400 mt-0.5">
@@ -135,6 +184,29 @@
   window.openDetail = function (id) {
     const l = litMap[id]; if (!l) return;
     const body = document.getElementById('detail-body');
+    const editSection = l.auto_imported ? `
+      <div id="edit-form" class="mt-6 border-t border-stone-100 pt-5">
+        <p class="section-title mb-3">Correct detected info</p>
+        <div class="edit-row">
+          <label class="edit-label" for="edit-title">Title</label>
+          <input id="edit-title" class="edit-field" type="text" value="${esc(l.title)}" placeholder="Title">
+        </div>
+        <div class="edit-row">
+          <label class="edit-label" for="edit-authors">Author(s)</label>
+          <input id="edit-authors" class="edit-field" type="text"
+            value="${esc((l.authors || []).join(', '))}"
+            placeholder="Lastname, Firstname · separate multiple with commas">
+          <span class="text-xs text-stone-400">Separate multiple authors with commas</span>
+        </div>
+        <div class="flex items-center gap-3 mt-2">
+          <button onclick="saveEdit('${esc(l.id)}')"
+            class="px-4 py-1.5 bg-stone-800 text-white text-sm rounded hover:bg-stone-700 transition">
+            Save
+          </button>
+          <span id="edit-saved-msg" class="edit-saved">Saved ✓</span>
+        </div>
+      </div>` : '';
+
     body.innerHTML = `
       <h2 class="serif text-2xl leading-snug">${esc(l.title)}</h2>
       <p class="text-sm text-stone-500 mt-1">
@@ -142,12 +214,13 @@
         ${l.year ? ` · ${l.year}` : ''}
         ${l.publisher ? ` · ${esc(l.publisher)}` : ''}
       </p>
-      <div class="flex gap-1.5 mt-2">${statusPill(l.reading_status)}
-        ${l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : ''}
+      <div class="flex gap-1.5 mt-2 flex-wrap">
+        ${l.auto_imported ? '<span class="auto-badge">auto-imported · not yet catalogued</span>' : statusPill(l.reading_status)}
+        ${!l.auto_imported && l.type ? `<span class="status-pill bg-stone-100 text-stone-500">${esc(l.type)}</span>` : ''}
       </div>
+      ${l.isbn ? `<p class="text-xs text-stone-400 mt-1">ISBN: ${esc(l.isbn)}</p>` : ''}
       ${l.description ? `<p class="text-sm text-stone-700 mt-4 leading-relaxed">${esc(l.description)}</p>` : ''}
       ${l.notes ? `<blockquote class="mt-4 border-l-2 border-stone-300 pl-3 text-sm serif italic text-stone-600">${esc(l.notes)}</blockquote>` : ''}
-      ${l.isbn ? `<p class="text-xs text-stone-400 mt-4">ISBN: ${esc(l.isbn)}</p>` : ''}
       ${l.pdf_path ? `
         <div class="mt-5 flex gap-2">
           <button onclick="openPdf('${esc(l.pdf_path)}', '${esc(l.title).replace(/'/g,"&#39;")}')"
@@ -159,6 +232,7 @@
             New tab ↗
           </a>
         </div>` : ''}
+      ${editSection}
     `;
     history.replaceState(null, '', '#' + id);
     document.getElementById('detail-overlay').classList.remove('hidden');
@@ -168,6 +242,32 @@
     if (e && e.target !== document.getElementById('detail-overlay')) return;
     document.getElementById('detail-overlay').classList.add('hidden');
     history.replaceState(null, '', location.pathname);
+  };
+
+  window.saveEdit = function (id) {
+    const titleEl = document.getElementById('edit-title');
+    const authorsEl = document.getElementById('edit-authors');
+    if (!titleEl) return;
+    saveOverride(id, titleEl.value, authorsEl.value);
+    render(); // refresh card in list
+    // Flash "Saved ✓"
+    const msg = document.getElementById('edit-saved-msg');
+    if (msg) {
+      msg.classList.add('show');
+      setTimeout(() => msg.classList.remove('show'), 2000);
+    }
+    // Update the detail heading live
+    const h2 = document.querySelector('#detail-body h2');
+    if (h2) h2.textContent = titleEl.value.trim();
+    const sub = document.querySelector('#detail-body h2 + p');
+    if (sub) {
+      const l = litMap[id];
+      sub.textContent = [
+        (l.authors || []).join(', '),
+        l.year ? String(l.year) : '',
+        l.publisher || ''
+      ].filter(Boolean).join(' · ');
+    }
   };
 
   document.addEventListener('keydown', e => {
@@ -208,7 +308,7 @@
   fetch('/api/literature/')
     .then(r => r.json())
     .then(data => {
-      all = data.items.sort((a, b) => (a.year || 9999) - (b.year || 9999));
+      all = applyOverrides(data.items).sort((a, b) => (a.year || 9999) - (b.year || 9999));
       all.forEach(l => litMap[l.id] = l);
       render();
       document.getElementById('footer-count').textContent =
