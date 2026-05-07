@@ -5,7 +5,7 @@
 <div id="artists-app">
   <!-- Controls -->
   <div class="mb-5 flex items-center gap-3 flex-wrap">
-    <input type="text" id="search" placeholder="Search by name, nationality, medium, era…"
+    <input type="text" id="search" placeholder="Search by name, nationality, medium, era..."
       autocomplete="off"
       class="border border-stone-300 rounded px-3 py-1.5 text-sm w-72 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
     <div class="flex gap-1" id="review-filters">
@@ -13,17 +13,24 @@
       <button data-f="reviewed"   class="rf-btn">Reviewed</button>
       <button data-f="unreviewed" class="rf-btn">Unreviewed</button>
     </div>
-    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+    <span id="count" class="text-sm text-stone-400 tabular-nums"></span>
+    <button onclick="openArtistForm(null)"
+      class="ml-auto text-xs px-3 py-1.5 rounded bg-stone-900 text-white hover:bg-stone-700 transition font-medium">
+      + Add Artist
+    </button>
   </div>
 
   <!-- Grid -->
   <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading artists…</p>
+    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading artists...</p>
   </div>
 
   <!-- Pagination -->
   <div id="pager" class="mt-8 flex items-center gap-3 justify-center text-sm"></div>
 </div>
+
+{% include "artist_form_modal.html" %}
+
 {% endblock %}
 
 {% block scripts %}
@@ -42,10 +49,8 @@
 (function () {
   const REVIEWED_KEY = 'photo_reviewed';
   const PER_PAGE = 60;
-
   let all = [], filtered = [], page = 0, reviewFilter = 'all', query = '';
 
-  /* ── localStorage helpers ── */
   const getReviewed = () => {
     try { return new Set(JSON.parse(localStorage.getItem(REVIEWED_KEY) || '[]')); }
     catch { return new Set(); }
@@ -54,15 +59,12 @@
 
   window.toggleReview = function (id, e) {
     e.preventDefault(); e.stopPropagation();
-    const r = getReviewed();
-    r.has(id) ? r.delete(id) : r.add(id);
-    saveReviewed(r);
-    render();
+    const r = getReviewed(); r.has(id) ? r.delete(id) : r.add(id);
+    saveReviewed(r); render();
   };
 
   window.goPage = function (p) { page = p; renderGrid(); window.scrollTo(0, 0); };
 
-  /* ── Filtering ── */
   function applyFilters() {
     const q = query.toLowerCase();
     const r = getReviewed();
@@ -80,40 +82,34 @@
     page = 0;
   }
 
-  /* ── HTML helpers ── */
   const esc = s => s == null ? '' : String(s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;')
     .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
   function cardHTML(a, r) {
     const isR = r.has(a.id);
-    const life = [
-      a.birth_year || '',
-      a.death_year ? '–' + a.death_year : a.birth_year ? '–' : ''
-    ].join('');
+    const life = (a.birth_year || '') + (a.death_year ? '–' + a.death_year : a.birth_year ? '–' : '');
     const meta = [life, a.nationality, a.era].filter(Boolean).join(' · ');
-    return `
-      <div class="relative border rounded-md p-4 bg-white artist-card
-                  ${isR ? 'border-green-400 bg-green-50' : 'border-stone-200'}">
-        <a href="/artists/${a.id}/" class="block pr-8 focus:outline-none">
-          <h3 class="serif text-lg leading-snug">${esc(a.name)}</h3>
-          ${meta ? `<p class="text-xs text-stone-400 mt-0.5">${esc(meta)}</p>` : ''}
-          ${(a.medium || []).length ? `<p class="text-xs text-stone-600 mt-1">${esc(a.medium.join(', '))}</p>` : ''}
-          ${a.why_matter ? `<p class="text-sm text-stone-700 mt-2 line-clamp-3">${esc(a.why_matter)}</p>` : ''}
-          ${(a.tags || []).length ? `<div class="mt-2 flex flex-wrap gap-1">
-            ${a.tags.slice(0, 4).map(t => `<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">${esc(t)}</span>`).join('')}
-          </div>` : ''}
-        </a>
-        <button onclick="toggleReview('${esc(a.id)}', event)"
-          title="${isR ? 'Remove review mark' : 'Mark as reviewed'}"
-          class="absolute top-3 right-3 w-6 h-6 rounded border-2 flex items-center justify-center text-xs
-                 ${isR ? 'bg-green-500 border-green-500 text-white' : 'border-stone-300 hover:border-stone-500'}">
-          ${isR ? '✓' : ''}
-        </button>
-      </div>`;
+    const cls = isR ? 'border-green-400 bg-green-50' : 'border-stone-200';
+    const revCls = isR ? 'bg-green-500 border-green-500 text-white' : 'border-stone-300 hover:border-stone-500';
+    const medium = (a.medium || []).length ? '<p class="text-xs text-stone-600 mt-1">' + esc(a.medium.join(', ')) + '</p>' : '';
+    const why = a.why_matter ? '<p class="text-sm text-stone-700 mt-2 line-clamp-3">' + esc(a.why_matter) + '</p>' : '';
+    const tags = (a.tags || []).length
+      ? '<div class="mt-2 flex flex-wrap gap-1">' + a.tags.slice(0,4).map(t => '<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">' + esc(t) + '</span>').join('') + '</div>'
+      : '';
+    return '<div class="relative border rounded-md p-4 bg-white artist-card ' + cls + '">'
+      + '<a href="/artists/' + a.id + '/" class="block pr-8 focus:outline-none">'
+      + '<h3 class="serif text-lg leading-snug">' + esc(a.name) + '</h3>'
+      + (meta ? '<p class="text-xs text-stone-400 mt-0.5">' + esc(meta) + '</p>' : '')
+      + medium + why + tags
+      + '</a>'
+      + '<button onclick="toggleReview(\'' + esc(a.id) + '\', event)"'
+      + ' title="' + (isR ? 'Remove review mark' : 'Mark as reviewed') + '"'
+      + ' class="absolute top-3 right-3 w-6 h-6 rounded border-2 flex items-center justify-center text-xs ' + revCls + '">'
+      + (isR ? '✓' : '') + '</button>'
+      + '</div>';
   }
 
-  /* ── Render ── */
   function renderGrid() {
     const r = getReviewed();
     const total = filtered.length;
@@ -122,7 +118,7 @@
     const totalPages = Math.ceil(total / PER_PAGE);
 
     document.getElementById('count').textContent =
-      `${total.toLocaleString()} of ${all.length.toLocaleString()} · ${r.size} reviewed`;
+      total.toLocaleString() + ' of ' + all.length.toLocaleString() + ' · ' + r.size + ' reviewed';
 
     const grid = document.getElementById('grid');
     grid.innerHTML = slice.length
@@ -131,15 +127,14 @@
 
     const pager = document.getElementById('pager');
     if (totalPages <= 1) { pager.innerHTML = ''; return; }
-    pager.innerHTML = `
-      ${page > 0 ? `<button onclick="goPage(${page - 1})" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">← Prev</button>` : ''}
-      <span class="text-stone-400">Page ${page + 1} of ${totalPages}</span>
-      ${page < totalPages - 1 ? `<button onclick="goPage(${page + 1})" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">Next →</button>` : ''}`;
+    pager.innerHTML =
+      (page > 0 ? '<button onclick="goPage(' + (page-1) + ')" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">← Prev</button>' : '')
+      + '<span class="text-stone-400">Page ' + (page+1) + ' of ' + totalPages + '</span>'
+      + (page < totalPages-1 ? '<button onclick="goPage(' + (page+1) + ')" class="px-3 py-1.5 border border-stone-300 rounded hover:bg-stone-100">Next →</button>' : '');
   }
 
   function render() { applyFilters(); renderGrid(); }
 
-  /* ── Event wiring ── */
   let timer;
   document.getElementById('search').addEventListener('input', e => {
     clearTimeout(timer);
@@ -154,19 +149,26 @@
     });
   });
 
-  /* ── Load data ── */
   fetch('/api/artists/?slim=1')
     .then(r => r.json())
     .then(data => {
       all = data.items.sort((a, b) => a.name.localeCompare(b.name));
       render();
-      document.getElementById('footer-count').textContent =
-        `${all.length.toLocaleString()} artists`;
+      const fc = document.getElementById('footer-count');
+      if (fc) fc.textContent = all.length.toLocaleString() + ' artists';
     })
     .catch(() => {
       document.getElementById('grid').innerHTML =
         '<p class="text-red-500 text-sm col-span-full py-12 text-center">Failed to load. Is the server running?</p>';
     });
+
+  window._onArtistSaved = function(artist, isNew) {
+    if (isNew) {
+      all.push(artist);
+      all.sort((a, b) => a.name.localeCompare(b.name));
+      render();
+    }
+  };
 })();
 </script>
 {% endblock %}

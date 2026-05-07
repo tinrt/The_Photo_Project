@@ -1,9 +1,12 @@
 import re
 import json
+import uuid
 from pathlib import Path
 from django.shortcuts import render
 from django.http import JsonResponse, Http404, FileResponse
 from django.conf import settings
+from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.http import require_http_methods
 
 DATA_DIR = settings.DATA_DIR
 
@@ -17,6 +20,15 @@ def load_module(name):
             return json.load(f).get('items', [])
     except FileNotFoundError:
         return []
+
+
+def save_module(name, items):
+    """Atomically save items list back to a JSON data file."""
+    path = DATA_DIR / f'{name}.json'
+    tmp = str(path) + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump({'items': items}, f, ensure_ascii=False, indent=2)
+    Path(tmp).replace(path)
 
 
 def by_id(items, id_val):
@@ -81,8 +93,10 @@ def artist_detail(request, artist_id):
     for e in related_evt:
         e['date_fmt'] = fmt_date(e.get('date_start'))
 
+    import json as _json
     return render(request, 'artist_detail.html', {
         'artist': artist,
+        'artist_json': _json.dumps(artist, ensure_ascii=False),
         'related_lit': related_lit,
         'related_gal': related_gal,
         'related_evt': related_evt,
@@ -178,6 +192,72 @@ def api_publications(request):
 
 def api_annotations(request):
     return JsonResponse({'items': load_module('annotations')})
+
+
+# ── Artist write API ──────────────────────────────────────────
+
+@csrf_exempt
+@require_http_methods(['POST'])
+def api_artist_create(request):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    if not data.get('name', '').strip():
+        return JsonResponse({'error': 'Name is required'}, status=400)
+
+    artists = load_module('artists')
+
+    # Generate a slug-based unique ID
+    slug = re.sub(r'[^a-z0-9]+', '-', data['name'].lower()).strip('-')[:60]
+    existing_ids = {a['id'] for a in artists}
+    artist_id = f'artist-{slug}'
+    counter = 1
+    while artist_id in existing_ids:
+        artist_id = f'artist-{slug}-{counter}'
+        counter += 1
+
+    # Sanitise: only keep known fields, always set id
+    allowed = {
+        'name', 'birth_year', 'death_year', 'nationality', 'era',
+        'medium', 'why_matter', 'key_works', 'external_links',
+        'tags', 'notes', 'literature_ids', 'gallery_ids',
+    }
+    artist = {'id': artist_id}
+    for k in allowed:
+        if k in data:
+            artist[k] = data[k]
+
+    artists.append(artist)
+    save_module('artists', artists)
+    return JsonResponse(artist, status=201)
+
+
+@csrf_exempt
+@require_http_methods(['PUT', 'PATCH'])
+def api_artist_update(request, artist_id):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    artists = load_module('artists')
+    idx = next((i for i, a in enumerate(artists) if a.get('id') == artist_id), None)
+    if idx is None:
+        return JsonResponse({'error': 'Artist not found'}, status=404)
+
+    allowed = {
+        'name', 'birth_year', 'death_year', 'nationality', 'era',
+        'medium', 'why_matter', 'key_works', 'external_links',
+        'tags', 'notes', 'literature_ids', 'gallery_ids',
+    }
+    for k in allowed:
+        if k in data:
+            artists[idx][k] = data[k]
+
+    save_module('artists', artists)
+    return JsonResponse(artists[idx])
 
 
 # ── PDF serving ───────────────────────────────────────────────
@@ -313,12 +393,19 @@ def scan_and_merge_pdfs(catalogued_items):
     if not pdf_dir.is_dir():
         return catalogued_items
 
-    # Build a set of pdf_paths already in the catalogue
-    known_paths = {
-        item.get('pdf_path', '').lower()
-        for item in catalogued_items
-        if item.get('pdf_path')
-    }
+    # Build a set of pdf_paths already in the catalogue (only those whose file exists)
+    known_paths = set()
+    for item in catalogued_items:
+        pp = item.get('pdf_path', '')
+        if pp and (settings.BASE_DIR / pp).is_file():
+            known_paths.add(pp.lower())
+
+    # Only include catalogued items whose pdf_path exists on disk;
+    # suppress catalogue entries with no matching PDF file.
+    catalogued_with_pdf = [
+        item for item in catalogued_items
+        if item.get('pdf_path') and item.get('pdf_path', '').lower() in known_paths
+    ]
 
     synthetic = []
     for pdf_file in sorted(pdf_dir.iterdir()):
@@ -349,5 +436,5 @@ def scan_and_merge_pdfs(catalogued_items):
 
     # Merge: catalogued first (preserve their order), then synthetics sorted by year
     synthetic.sort(key=lambda x: (x.get('year') or 9999, x['title']))
-    return catalogued_items + synthetic
+    return catalogued_with_pdf + synthetic
 
