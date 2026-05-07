@@ -72,34 +72,6 @@
 
 <script>
 (function () {
-  /* ── Overrides: title/author corrections stored in localStorage ── */
-  const OVR_KEY = 'photo_lib_overrides';
-
-  function getOverrides() {
-    try { return JSON.parse(localStorage.getItem(OVR_KEY) || '{}'); }
-    catch { return {}; }
-  }
-
-  function applyOverrides(items) {
-    const ovr = getOverrides();
-    return items.map(l => {
-      const o = ovr[l.id];
-      if (!o) return l;
-      return Object.assign({}, l, o);
-    });
-  }
-
-  function saveOverride(id, title, authors) {
-    const ovr = getOverrides();
-    ovr[id] = { title: title.trim(), authors: authors.trim() ? authors.split(',').map(s => s.trim()).filter(Boolean) : [] };
-    localStorage.setItem(OVR_KEY, JSON.stringify(ovr));
-    // Patch in-memory litMap + all array
-    const l = litMap[id];
-    if (l) { l.title = ovr[id].title; l.authors = ovr[id].authors; }
-    const idx = all.findIndex(x => x.id === id);
-    if (idx !== -1) { all[idx].title = ovr[id].title; all[idx].authors = ovr[id].authors; }
-  }
-
   const STATUS_COLORS = {
     unread: 'bg-stone-200 text-stone-600',
     reading: 'bg-amber-200 text-amber-900',
@@ -186,7 +158,7 @@
     const body = document.getElementById('detail-body');
     const editSection = l.auto_imported ? `
       <div id="edit-form" class="mt-6 border-t border-stone-100 pt-5">
-        <p class="section-title mb-3">Correct detected info</p>
+        <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#44403c;margin-bottom:0.75rem;">Catalogue this PDF</p>
         <div class="edit-row">
           <label class="edit-label" for="edit-title">Title</label>
           <input id="edit-title" class="edit-field" type="text" value="${esc(l.title)}" placeholder="Title">
@@ -195,17 +167,64 @@
           <label class="edit-label" for="edit-authors">Author(s)</label>
           <input id="edit-authors" class="edit-field" type="text"
             value="${esc((l.authors || []).join(', '))}"
-            placeholder="Lastname, Firstname · separate multiple with commas">
+            placeholder="Lastname, Firstname — separate multiple with commas">
           <span class="text-xs text-stone-400">Separate multiple authors with commas</span>
         </div>
-        <div class="flex items-center gap-3 mt-2">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+          <div class="edit-row">
+            <label class="edit-label" for="edit-year">Year</label>
+            <input id="edit-year" class="edit-field" type="number" value="${esc(l.year||'')}" placeholder="e.g. 1971">
+          </div>
+          <div class="edit-row">
+            <label class="edit-label" for="edit-type">Type</label>
+            <select id="edit-type" class="edit-field">
+              <option value="book" ${l.type==='book'?'selected':''}>Book</option>
+              <option value="essay" ${l.type==='essay'?'selected':''}>Essay</option>
+              <option value="journal" ${l.type==='journal'?'selected':''}>Journal</option>
+              <option value="article" ${l.type==='article'?'selected':''}>Article</option>
+              <option value="pdf" ${(!l.type||l.type==='pdf')?'selected':''}>PDF (other)</option>
+            </select>
+          </div>
+        </div>
+        <div class="edit-row">
+          <label class="edit-label" for="edit-status">Reading status</label>
+          <select id="edit-status" class="edit-field">
+            <option value="unread" ${(l.reading_status||'unread')==='unread'?'selected':''}>Unread</option>
+            <option value="reading" ${l.reading_status==='reading'?'selected':''}>Reading</option>
+            <option value="read" ${l.reading_status==='read'?'selected':''}>Read</option>
+            <option value="reference" ${l.reading_status==='reference'?'selected':''}>Reference</option>
+          </select>
+        </div>
+        <div class="edit-row">
+          <label class="edit-label" for="edit-description">Description</label>
+          <textarea id="edit-description" class="edit-field" rows="3" placeholder="Brief description of the content">${esc(l.description||'')}</textarea>
+        </div>
+        <div class="edit-row">
+          <label class="edit-label" for="edit-notes">Notes</label>
+          <textarea id="edit-notes" class="edit-field" rows="2" placeholder="Personal notes">${esc(l.notes||'')}</textarea>
+        </div>
+        <div class="flex items-center gap-3 mt-3">
           <button onclick="saveEdit('${esc(l.id)}')"
             class="px-4 py-1.5 bg-stone-800 text-white text-sm rounded hover:bg-stone-700 transition">
-            Save
+            Save to Library
           </button>
           <span id="edit-saved-msg" class="edit-saved">Saved ✓</span>
+          <span id="edit-error-msg" style="font-size:0.7rem;color:#ef4444;display:none;"></span>
         </div>
-      </div>` : '';
+      </div>` : `
+      <div id="edit-form" class="mt-6 border-t border-stone-100 pt-4">
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <label class="edit-label" style="margin-bottom:0;white-space:nowrap;">Reading status</label>
+          <select id="edit-status" class="edit-field" style="max-width:150px;" onchange="quickSaveStatus('${esc(l.id)}', this.value)">
+            <option value="unread" ${(l.reading_status||'unread')==='unread'?'selected':''}>Unread</option>
+            <option value="reading" ${l.reading_status==='reading'?'selected':''}>Reading</option>
+            <option value="read" ${l.reading_status==='read'?'selected':''}>Read</option>
+            <option value="reference" ${l.reading_status==='reference'?'selected':''}>Reference</option>
+            <option value="abandoned" ${l.reading_status==='abandoned'?'selected':''}>Abandoned</option>
+          </select>
+          <span id="edit-saved-msg" class="edit-saved">Saved ✓</span>
+        </div>
+      </div>`;
 
     body.innerHTML = `
       <h2 class="serif text-2xl leading-snug">${esc(l.title)}</h2>
@@ -244,29 +263,71 @@
     history.replaceState(null, '', location.pathname);
   };
 
-  window.saveEdit = function (id) {
+  window.quickSaveStatus = async function (id, status) {
+    try {
+      const res = await fetch(`/api/literature/${encodeURIComponent(id)}/update/`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ reading_status: status }),
+      });
+      if (!res.ok) return;
+      const saved = await res.json();
+      const idx = all.findIndex(x => x.id === id);
+      if (idx !== -1) { all[idx] = saved; litMap[id] = saved; }
+      render();
+      const msg = document.getElementById('edit-saved-msg');
+      if (msg) { msg.classList.add('show'); setTimeout(() => msg.classList.remove('show'), 2000); }
+    } catch (e) { /* silent */ }
+  };
+
+  window.saveEdit = async function (id) {
     const titleEl = document.getElementById('edit-title');
-    const authorsEl = document.getElementById('edit-authors');
     if (!titleEl) return;
-    saveOverride(id, titleEl.value, authorsEl.value);
-    render(); // refresh card in list
-    // Flash "Saved ✓"
-    const msg = document.getElementById('edit-saved-msg');
-    if (msg) {
-      msg.classList.add('show');
-      setTimeout(() => msg.classList.remove('show'), 2000);
-    }
-    // Update the detail heading live
-    const h2 = document.querySelector('#detail-body h2');
-    if (h2) h2.textContent = titleEl.value.trim();
-    const sub = document.querySelector('#detail-body h2 + p');
-    if (sub) {
-      const l = litMap[id];
-      sub.textContent = [
-        (l.authors || []).join(', '),
-        l.year ? String(l.year) : '',
-        l.publisher || ''
-      ].filter(Boolean).join(' · ');
+
+    const authors = (document.getElementById('edit-authors').value || '')
+      .split(',').map(s => s.trim()).filter(Boolean);
+    const yearVal = document.getElementById('edit-year')?.value;
+    const payload = {
+      title: titleEl.value.trim(),
+      authors,
+      year: yearVal ? Number(yearVal) : null,
+      type: document.getElementById('edit-type')?.value || 'book',
+      reading_status: document.getElementById('edit-status')?.value || 'unread',
+      description: document.getElementById('edit-description')?.value.trim() || null,
+      notes: document.getElementById('edit-notes')?.value.trim() || null,
+    };
+
+    const existing = litMap[id];
+    if (existing?.pdf_path) payload.pdf_path = existing.pdf_path;
+
+    const errEl = document.getElementById('edit-error-msg');
+    const btn = document.querySelector('#edit-form button');
+    if (btn) { btn.textContent = 'Saving…'; btn.disabled = true; }
+    if (errEl) errEl.style.display = 'none';
+
+    try {
+      const res = await fetch('/api/literature/create/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}));
+        throw new Error(d.error || `Server error ${res.status}`);
+      }
+      const saved = await res.json();
+      // Swap out the auto-imported entry for the catalogued one
+      all = all.filter(x => x.id !== id);
+      delete litMap[id];
+      all.push(saved);
+      litMap[saved.id] = saved;
+      all.sort((a, b) => (a.year || 9999) - (b.year || 9999));
+      render();
+      document.getElementById('detail-overlay').classList.add('hidden');
+      history.replaceState(null, '', location.pathname);
+    } catch (e) {
+      if (errEl) { errEl.textContent = e.message; errEl.style.display = 'inline'; }
+      if (btn) { btn.textContent = 'Save to Library'; btn.disabled = false; }
     }
   };
 
@@ -308,7 +369,7 @@
   fetch('/api/literature/')
     .then(r => r.json())
     .then(data => {
-      all = applyOverrides(data.items).sort((a, b) => (a.year || 9999) - (b.year || 9999));
+      all = data.items.sort((a, b) => (a.year || 9999) - (b.year || 9999));
       all.forEach(l => litMap[l.id] = l);
       render();
       document.getElementById('footer-count').textContent =

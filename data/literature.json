@@ -1,26 +1,1554 @@
 {
-  "schema_version": "1.0.1",
-  "module": "literature",
-  "updated_at": "2026-05-03T12:00:00Z",
   "items": [
-  
     {
-      "id": "szarkowski-1966-photographers-eye",
-      "created_at": "2026-05-03T12:00:00Z",
-      "updated_at": "2026-05-03T12:00:00Z",
-      "title": "The Photographer's Eye",
-      "authors": ["John Szarkowski"],
-      "year": 1966,
-      "type": "book",
-      "description": "Szarkowski's foundational MoMA essay/exhibition catalog identifying five characteristics of photographic seeing: the thing itself, the detail, the frame, time, and vantage point.",
-      "reading_status": "read",
-      "publisher": "Museum of Modern Art",
-      "isbn": "9780870705274",
-      "subject_artist_ids": [],
-      "mentioned_artist_ids": ["walker-evans"],
-      "tags": ["theory", "moma", "exhibition-catalog", "canonical"],
-      "notes": ""
+      "id": "auto-a-history-of-photography-social-and-cultural-perspectives",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "A History of photography social and cultural perspectives",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A History of photography _ social and cultural perspectives.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-a-treatise-on-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "A Treatise On Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A TREATISE ON PHOTOGRAPHY.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-aa045-ederhistoryphotography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "aa045 ederHistoryPhotography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/aa045 - ederHistoryPhotography.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-about-photography-and-photographers-literature-of",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "About Photography And Photographers (literature Of",
+      "authors": [
+        "Pritchard, H_ Baden (Henry Baden)"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/About Photography And Photographers (literature Of -- Pritchard, H_ Baden (Henry Baden), 1841-1884.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-access-and-consent-henderson",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Access And Consent Henderson",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/access_and_consent_henderson.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-after-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "After photography",
+      "authors": [
+        "Ritchin, Fred"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/After photography -- Ritchin, Fred.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-barthes-rhetoric-of-the-image",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Barthes Rhetoric of the image",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Barthes-Rhetoric-of-the-image.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-barthes-roland-camera-lucida-reflections-on-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Barthes Roland Camera Lucida Reflections on Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Barthes_Roland_Camera_Lucida_Reflections_on_Photography.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-basic-critical-theory-for-photographers",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Basic Critical Theory for Photographers",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Basic_Critical_Theory_for_Photographers.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-bauhaus-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Bauhaus Photography",
+      "authors": [],
+      "year": 1985,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Bauhaus_Photography_1985.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-brought-to-light-photography-and-the-invisible-1840-1900",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Brought to light photography and the invisible, 1840-1900",
+      "authors": [
+        "Keller, Corey"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Brought to light _ photography and the invisible, 1840-1900 -- Keller, Corey.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-bull-stephen-photography-routledge-introductions-to-media-an",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Bull Stephen Photography Routledge Introductions To Media And Communications Copy",
+      "authors": [],
+      "year": 2010,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/bull-stephen-photography-routledge-introductions-to-media-and-communications-2010-copy.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-cadava-eduardo-words-of-light-theses-on-the-photography-of-h",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Cadava Eduardo Words of Light Theses on the Photography of History",
+      "authors": [],
+      "year": 1997,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Cadava_Eduardo_Words_of_Light_Theses_on_the_Photography_of_History_1997.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-clarke-graham-editor-the-portrait-in-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Clarke Graham editor The Portrait in Photography",
+      "authors": [],
+      "year": 1992,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Clarke_Graham_editor_The_Portrait_in_Photography_1992.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-coming-to-terms-with-photographs",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Coming to Terms with Photographs",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Coming to Terms with Photographs.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-contest-of-meaning-critical-histories-of",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "contest of meaning critical histories of",
+      "authors": [
+        "edited by Richard Bolton"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/contest of meaning critical histories of -- edited by Richard Bolton.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-contesting-images-photography-and-the-world-s-columbian",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Contesting images photography and the World's Columbian",
+      "authors": [
+        "Brown, Julie K_"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Contesting images _ photography and the World's Columbian -- Brown, Julie K_.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-creative-exposures-23-photographers-discuss-art-and",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Creative exposures 23 photographers discuss art and",
+      "authors": [
+        "Ephraums, Eddie"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Creative exposures _ 23 photographers discuss art and -- Ephraums, Eddie,.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-critique-dynamics",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Critique Dynamics",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Critique Dynamics.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-documentary-without-ontology",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Documentary Without Ontology",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/documentary-without-ontology.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-edouard-glissant-for-opacity",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Edouard Glissant For Opacity",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/edouard-glissant-for-opacity.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-elizabeth-edwards-anthropology-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Elizabeth Edwards Anthropology Photography",
+      "authors": [],
+      "year": 1920,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/elizabeth-edwards-anthropology-photography-1860-1920.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-encyclopedia-of-19th-century-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Encyclopedia of 19th Century Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Encyclopedia-of-19th-Century-Photography.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-eugenics-aristogenics-photography-picturing-privilege",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Eugenics, 'Aristogenics', Photography Picturing Privilege",
+      "authors": [
+        "Kris Belden-Adams"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Eugenics, 'Aristogenics', Photography _ Picturing Privilege -- Kris Belden-Adams.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-evolutionofphoto00werguoft",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Evolutionofphoto00Werguoft",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/evolutionofphoto00werguoft.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-futurism-and-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Futurism & [and] photography",
+      "authors": [
+        "Giovanni Lista",
+        "Estorick Collection of Modern Italian Art"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Futurism & [and] photography -- Giovanni Lista; Estorick Collection of Modern Italian Art.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-historyofphotogr00harr-0",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Historyofphotogr00Harr 0",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/historyofphotogr00harr_0.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-in-our-own-image-the-coming-revolution-in-photography-how",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "In Our Own Image The Coming Revolution in Photography How",
+      "authors": [
+        "Ritchin, Fred"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/In Our Own Image_ The Coming Revolution in Photography _ How -- Ritchin, Fred.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-leelibrary",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "LeeLibrary",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/LeeLibrary.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-lister-pr",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Lister Pr",
+      "authors": [],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/lister-pr-1995-2003.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-manualofphotogra00huntuoft",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Manualofphotogra00Huntuoft",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/manualofphotogra00huntuoft.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-moma-catalogue-329-300063010",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Moma Catalogue 329 300063010",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/moma_catalogue_329_300063010.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-naturalistic-photography-2nd-ed-by-p-h-emerson",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Naturalistic Photography. 2nd. Ed., by P. H. Emerson",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Naturalistic Photography. 2nd. Ed., by P. H. Emerson.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-navajo-and-photography-a-critical-history-of-the",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Navajo and photography a critical history of the",
+      "authors": [
+        "Faris, James C"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Navajo and photography _ a critical history of the -- Faris, James C.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-on-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "On Photography",
+      "authors": [
+        "Susan Sontag"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/On Photography -- Susan Sontag.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-origins-of-american-photography-1839-1885",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "origins of American photography 1839 - 1885 ;",
+      "authors": [
+        "Keith F Davis"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/origins of American photography 1839 - 1885 ; -- Keith F Davis.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photographies-east-the-camera-and-its-histories-in-east",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photographies East The Camera and Its Histories in East",
+      "authors": [
+        "Rosalind C_ Morris, Nicholas Thomas, Patricia Spyer"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photographies East _ The Camera and Its Histories in East -- Rosalind C_ Morris, Nicholas Thomas, Patricia Spyer.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photographs-objects-histories-on-the-materiality-of-images",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photographs Objects Histories On the Materiality of Images",
+      "authors": [
+        "Edwards, Elizabeth"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photographs Objects Histories_ On the Materiality of Images -- Edwards, Elizabeth.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-a-critical-introduction",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography a critical introduction",
+      "authors": [
+        "edited by Liz Wells"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography _ a critical introduction -- edited by Liz Wells.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-adapted-from-the-life-library-of-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography adapted from the Life library of photography",
+      "authors": [
+        "London, Barbara, 1936"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography _ adapted from the Life library of photography -- London, Barbara, 1936.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-history-of-an-art",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography history of an art",
+      "authors": [
+        "Daval, Jean"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography _ history of an art -- Daval, Jean.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-and-literature",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography and Literature",
+      "authors": [
+        "François Brunet"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography and Literature -- François Brunet.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-and-the-usa-exposures",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography and the USA (Exposures)",
+      "authors": [
+        "Mick Gidley"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography and the USA (Exposures) -- Mick Gidley.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-at-the-dock-essays-on-photographic-history",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography at the Dock Essays on Photographic History,",
+      "authors": [
+        "Abigail Solomon-Godeau",
+        "foreword by Linda Nochlin"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography at the Dock_ Essays on Photographic History, -- Abigail Solomon-Godeau; foreword by Linda Nochlin.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-discovery-and-invention",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography discovery and invention",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography discovery and invention.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-its-materials-and-processes",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography Its Materials And Processes",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/photography its materials and processes.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-s-other-histories-objects-histories",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography's Other Histories (Objects Histories)",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography's Other Histories (Objects_Histories).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-cinema-memory-the-crystal-image-of-time",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography, Cinema, Memory The Crystal Image of Time",
+      "authors": [
+        "Damian Peter Sutton"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography, Cinema, Memory _ The Crystal Image of Time -- Damian Peter Sutton.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-vision-and-the-production-of-modern-bodies",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography, Vision, and the Production of Modern Bodies",
+      "authors": [
+        "Lalvani, Suren"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography, Vision, and the Production of Modern Bodies -- Lalvani, Suren.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-changes-everything",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography Changes Everything",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/photography-changes-everything.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-a-cultural-history-4th-edition",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography A Cultural History (4th Edition)",
+      "authors": [
+        "Marien, Mary Warner"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography_ A Cultural History (4th Edition) -- Marien, Mary Warner.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-at-the-dock",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Photography At The Dock",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/PHOTOGRAPHY_AT_THE_DOCK.PDF",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-pictorial-photography-in-britain",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Pictorial Photography In Britain,",
+      "authors": [],
+      "year": 1920,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Pictorial Photography In Britain, 1900-1920.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-preview-9780822384717-a35716750",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "preview 9780822384717 A35716750",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/preview-9780822384717_A35716750.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-principles-of-pictorial-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Principles Of Pictorial Photography",
+      "authors": [
+        "Gillies, John Wallace approximately 1884-1927"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Principles Of Pictorial Photography -- Gillies, John Wallace approximately 1884-1927.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-proust-in-the-power-of-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Proust in the Power of Photography",
+      "authors": [
+        "Brassaï"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Proust in the Power of Photography -- Brassaï.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-reading-photographs-an-introduction-to-the-theory-and",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Reading Photographs An Introduction to the Theory and",
+      "authors": [
+        "Richard Salkeld"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Reading Photographs_ An Introduction to the Theory and -- Richard Salkeld.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-rethinking-documentary",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Rethinking documentary",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Rethinking_documentary.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-robin-kelsey-photography-and-the-art-of-chance",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Robin Kelsey Photography And The Art Of Chance",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/robin-kelsey-photography-and-the-art-of-chance.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-rosler-martha-in-around-afterthoughts",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Rosler Martha In Around Afterthoughts",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/rosler-martha_in-around-afterthoughts.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-shooting-from-the-hip-photography-masculinity-and",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Shooting from the hip photography, masculinity, and",
+      "authors": [
+        "Vettel-Becker, Patricia"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Shooting from the hip _ photography, masculinity, and -- Vettel-Becker, Patricia.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-sontag-susan-regarding-the-pain-of-others",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Sontag Susan Regarding the Pain of Others",
+      "authors": [],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Sontag_Susan_2003_Regarding_the_Pain_of_Others.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-text-and-image-a-critical-introduction-a-bateman",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Text and Image A Critical Introduction A Bateman",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Text and Image_A Critical Introduction_A_ Bateman.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-burden-of-representation-essays-on-photographies-and",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The burden of representation essays on photographies and",
+      "authors": [
+        "Tagg, John"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The burden of representation _ essays on photographies and -- Tagg, John.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-changing-face-of-portrait-photography-from",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The changing face of portrait photography from",
+      "authors": [
+        "Perich, Shannon Thomas"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The changing face of portrait photography _ from -- Perich, Shannon Thomas.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-chemistry-of-light",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Chemistry of light",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Chemistry of light.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-disciplinary-frame-photographic-truths-and-the-capture",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Disciplinary Frame Photographic Truths and the Capture",
+      "authors": [
+        "John Tagg (2)"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Disciplinary Frame_ Photographic Truths and the Capture -- John Tagg (2).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-disciplinary-frame-photographic-truths-and-the-capture-1",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Disciplinary Frame Photographic Truths and the Capture",
+      "authors": [
+        "John Tagg"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Disciplinary Frame_ Photographic Truths and the Capture -- John Tagg.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-encyclopedia-of-discovery-and-invention-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Encyclopedia of Discovery and Invention - Photography",
+      "authors": [
+        "by Bradley Steffens"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Encyclopedia of Discovery and Invention - Photography_ -- by Bradley Steffens.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-engine-of-visualization-thinking-through-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The engine of visualization thinking through photography",
+      "authors": [
+        "Maynard, Patrick"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The engine of visualization _ thinking through photography -- Maynard, Patrick.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-history-of-photography-it-s-relation-to-civilization",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The History of Photography It's relation to Civilization",
+      "authors": [
+        "Dr_ Erich Stenger"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The History of Photography_ It's relation to Civilization -- Dr_ Erich Stenger.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-making-of-visual-news-a-history-of-photography-in-the",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The making of visual news a history of photography in the",
+      "authors": [
+        "Gervais, Thierry, author, Morel, Gaëlle"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The making of visual news _ a history of photography in the -- Gervais, Thierry, author, Morel, Gaëlle.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-nature-of-photographs-by-stephen-shore",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Nature of Photographs by Stephen Shore",
+      "authors": [
+        "by Stephen Shore"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Nature of Photographs by Stephen Shore -- by Stephen Shore.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-photographic-image-in-digital-culture",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The photographic image in digital culture",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The photographic image in digital culture.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-photography-reader",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The photography reader",
+      "authors": [
+        "Wells, Liz, 1948"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The photography reader -- Wells, Liz, 1948.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-civil-contract-of-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Civil Contract Of Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/the-civil-contract-of-photography.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-focal-encyclopedia-of-photography-digital-imaging-theory",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Focal Encyclopedia Of Photography Digital Imaging Theory And Applications History And Science",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/the_focal_encyclopedia_of_photography_-_digital_imaging_theory_and_applications_history_and_science.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-pivot-of-the-world-by-blake-stimson",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "The Pivot of the World by Blake Stimson",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The_Pivot_of_the_World__by_Blake_Stimson.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-thenew-history-of-photography",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Thenew History Of Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/THENEW_HISTORY_OF_PHOTOGRAPHY.PDF",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-thinking-photography-victor-burgin-org",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Thinking photography Victor Burgin org",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Thinking_photography_Victor_Burgin_org.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-truth-and-photography-notes-on-looking-and-photographing",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Truth and photography notes on looking and photographing",
+      "authors": [
+        "Thomson, Jerry L"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Truth and photography _ notes on looking and photographing -- Thomson, Jerry L.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-why-photography-matters-mit-press",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Why Photography Matters (MIT Press)",
+      "authors": [
+        "Thompson, Jerry L_"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Why Photography Matters (MIT Press) -- Thompson, Jerry L_.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-why-photography-matters-as-art-as-never-before",
+      "created_at": "2026-05-07T02:56:18Z",
+      "updated_at": "2026-05-07T02:56:18Z",
+      "title": "Why Photography Matters as Art as Never Before",
+      "authors": [
+        "Fried, Michael"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Why Photography Matters as Art as Never Before -- Fried, Michael.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "edwards-1920-anthropology-photography-1860-1920",
+      "created_at": "2026-05-07T03:15:58Z",
+      "updated_at": "2026-05-07T03:15:58Z",
+      "authors": [
+        "Elizabeth Edwards"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1920,
+      "description": null,
+      "title": "ANTHROPOLOGY & PHOTOGRAPHY 1860~1920",
+      "pdf_path": "pdfs/elizabeth-edwards-anthropology-photography-1860-1920.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "society-1978-pictorial-photography-in-britain",
+      "created_at": "2026-05-07T03:17:27Z",
+      "updated_at": "2026-05-07T03:17:27Z",
+      "authors": [
+        "Arts Council of Great Britain in association with The Royal Photographic Society"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1978,
+      "description": null,
+      "title": "Pictorial Photography In Britain",
+      "pdf_path": "pdfs/Pictorial Photography In Britain, 1900-1920.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "art-1937-photography-1839-1937",
+      "created_at": "2026-05-07T03:18:25Z",
+      "updated_at": "2026-05-07T03:18:25Z",
+      "authors": [
+        "THE MUSEUM OF MODERN ART"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1937,
+      "description": null,
+      "title": "Photography  1839-1937",
+      "pdf_path": "pdfs/Photography_1839-1937.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "art-1937-photography-moma-1839-1937",
+      "created_at": "2026-05-07T03:19:07Z",
+      "updated_at": "2026-05-07T03:19:07Z",
+      "authors": [
+        "THE MUSEUM OF MODERN ART"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1937,
+      "description": null,
+      "title": "Photography MoMA  1839-1937",
+      "pdf_path": "pdfs/Photography_1839-1937_MoMA_1937.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "walter-1972-a-short-history-of-photography",
+      "created_at": "2026-05-07T03:24:04Z",
+      "updated_at": "2026-05-07T03:24:04Z",
+      "authors": [
+        "Benjamin Walter"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1972,
+      "description": null,
+      "title": "A Short History of Photography",
+      "pdf_path": "pdfs/Benjamin_Walter_1931_1972_A_Short_History_of_Photography.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "edwards-1920-anthropology-photography",
+      "created_at": "2026-05-07T03:29:00Z",
+      "updated_at": "2026-05-07T03:29:00Z",
+      "authors": [
+        "Elizabeth Edwards"
+      ],
+      "reading_status": "unread",
+      "notes": null,
+      "year": 1920,
+      "description": null,
+      "title": "Anthropology Photography",
+      "pdf_path": "pdfs/elizabeth-edwards-anthropology-photography-1860-1920.pdf",
+      "type": "pdf"
+    },
+    {
+      "id": "auto-image-matters-archive-photography-and-the-african-diaspora",
+      "created_at": "2026-05-07T20:11:29Z",
+      "updated_at": "2026-05-07T20:11:29Z",
+      "title": "Image Matters Archive, Photography, and the African Diaspora",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Image Matters Archive, Photography, and the African Diaspora.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-seeing-through-race-a-reinterpretation-of-civil-rights",
+      "created_at": "2026-05-07T20:11:29Z",
+      "updated_at": "2026-05-07T20:11:29Z",
+      "title": "Seeing through Race A Reinterpretation of Civil Rights",
+      "authors": [
+        "Martin A_ Berger"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Seeing through Race_ A Reinterpretation of Civil Rights -- Martin A_ Berger.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-photography-of-crisis-the-photo-essays-of-weimar",
+      "created_at": "2026-05-07T20:11:29Z",
+      "updated_at": "2026-05-07T20:11:29Z",
+      "title": "The photography of crisis the photo essays of Weimar",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The photography of crisis _ the photo essays of Weimar.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
     }
-  ],
-  "updated_at": "2026-05-04T03:01:36Z"
+  ]
 }

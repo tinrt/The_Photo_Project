@@ -194,6 +194,86 @@ def api_annotations(request):
     return JsonResponse({'items': load_module('annotations')})
 
 
+# ── Literature write API ──────────────────────────────────────
+
+_LIT_ALLOWED = {
+    'title', 'authors', 'year', 'type', 'description', 'reading_status',
+    'publisher', 'isbn', 'subject_artist_ids', 'mentioned_artist_ids',
+    'tags', 'notes', 'pdf_path',
+}
+
+
+@csrf_exempt
+@require_http_methods(['POST'])
+def api_literature_create(request):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    if not data.get('title', '').strip():
+        return JsonResponse({'error': 'Title is required'}, status=400)
+
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+    items = load_module('literature')
+    existing_ids = {x['id'] for x in items}
+
+    # Build a meaningful slug: author-year-title
+    slug_parts = []
+    authors = data.get('authors') or []
+    if authors:
+        last = re.sub(r'[^a-z0-9]', '', authors[0].split(',')[0].strip().split()[-1].lower())
+        if last:
+            slug_parts.append(last)
+    if data.get('year'):
+        slug_parts.append(str(data['year']))
+    title_slug = re.sub(r'[^a-z0-9]+', '-', data['title'].lower())[:40].strip('-')
+    slug_parts.append(title_slug)
+    base_id = '-'.join(slug_parts)
+
+    item_id = base_id
+    counter = 1
+    while item_id in existing_ids:
+        item_id = f'{base_id}-{counter}'
+        counter += 1
+
+    item = {'id': item_id, 'created_at': now, 'updated_at': now}
+    for k in _LIT_ALLOWED:
+        if k in data:
+            item[k] = data[k]
+
+    items.append(item)
+    save_module('literature', items)
+    return JsonResponse(item, status=201)
+
+
+@csrf_exempt
+@require_http_methods(['PUT', 'PATCH'])
+def api_literature_update(request, item_id):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+    items = load_module('literature')
+    idx = next((i for i, x in enumerate(items) if x.get('id') == item_id), None)
+    if idx is None:
+        return JsonResponse({'error': 'Item not found'}, status=404)
+
+    for k in _LIT_ALLOWED:
+        if k in data:
+            items[idx][k] = data[k]
+    items[idx]['updated_at'] = now
+
+    save_module('literature', items)
+    return JsonResponse(items[idx])
+
+
 # ── Artist write API ──────────────────────────────────────────
 
 @csrf_exempt
@@ -224,7 +304,9 @@ def api_artist_create(request):
         'medium', 'why_matter', 'key_works', 'external_links',
         'tags', 'notes', 'literature_ids', 'gallery_ids',
     }
-    artist = {'id': artist_id}
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    artist = {'id': artist_id, 'created_at': now, 'updated_at': now}
     for k in allowed:
         if k in data:
             artist[k] = data[k]
@@ -252,9 +334,11 @@ def api_artist_update(request, artist_id):
         'medium', 'why_matter', 'key_works', 'external_links',
         'tags', 'notes', 'literature_ids', 'gallery_ids',
     }
+    from datetime import datetime, timezone
     for k in allowed:
         if k in data:
             artists[idx][k] = data[k]
+    artists[idx]['updated_at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
     save_module('artists', artists)
     return JsonResponse(artists[idx])
@@ -383,31 +467,27 @@ def parse_pdf_filename(stem):
 
 def scan_and_merge_pdfs(catalogued_items):
     """
-    Scan the pdfs/ directory for .pdf files. For each file not already
-    referenced by a catalogued item, create a synthetic library entry.
-    Returns catalogued_items + synthetic entries (sorted by year).
+    Scan the pdfs/ directory for .pdf files.
+    Any file not already referenced in literature.json is appended to it
+    as an auto-imported entry and immediately persisted.
+    Returns the full up-to-date items list.
     """
-    from pathlib import Path
+    from datetime import datetime, timezone
 
     pdf_dir = settings.BASE_DIR / 'pdfs'
     if not pdf_dir.is_dir():
         return catalogued_items
 
-    # Build a set of pdf_paths already in the catalogue (only those whose file exists)
-    known_paths = set()
-    for item in catalogued_items:
-        pp = item.get('pdf_path', '')
-        if pp and (settings.BASE_DIR / pp).is_file():
-            known_paths.add(pp.lower())
+    # Collect every pdf_path already tracked (by any item, catalogued or not)
+    known_paths = {
+        item['pdf_path'].lower()
+        for item in catalogued_items
+        if item.get('pdf_path')
+    }
+    # Also keep a set of all existing ids to avoid slug collisions
+    existing_ids = {item['id'] for item in catalogued_items}
 
-    # Only include catalogued items whose pdf_path exists on disk;
-    # suppress catalogue entries with no matching PDF file.
-    catalogued_with_pdf = [
-        item for item in catalogued_items
-        if item.get('pdf_path') and item.get('pdf_path', '').lower() in known_paths
-    ]
-
-    synthetic = []
+    new_entries = []
     for pdf_file in sorted(pdf_dir.iterdir()):
         if pdf_file.suffix.lower() != '.pdf':
             continue
@@ -418,10 +498,20 @@ def scan_and_merge_pdfs(catalogued_items):
         stem = pdf_file.stem
         title, authors, year, isbn = parse_pdf_filename(stem)
 
-        # Slug-safe id
-        slug = re.sub(r'[^a-z0-9]+', '-', title.lower())[:60].strip('-')
+        # Unique slug-based id
+        slug = re.sub(r'[^a-z0-9]+', '-', (title or stem).lower())[:60].strip('-')
+        entry_id = f'auto-{slug}'
+        counter = 1
+        while entry_id in existing_ids:
+            entry_id = f'auto-{slug}-{counter}'
+            counter += 1
+        existing_ids.add(entry_id)
+
+        now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         entry = {
-            'id': f'auto-{slug}',
+            'id': entry_id,
+            'created_at': now,
+            'updated_at': now,
             'title': title or stem,
             'authors': authors,
             'year': year,
@@ -432,9 +522,13 @@ def scan_and_merge_pdfs(catalogued_items):
             'auto_imported': True,
             'isbn': isbn or '',
         }
-        synthetic.append(entry)
+        new_entries.append(entry)
+        known_paths.add(rel_path.lower())
 
-    # Merge: catalogued first (preserve their order), then synthetics sorted by year
-    synthetic.sort(key=lambda x: (x.get('year') or 9999, x['title']))
-    return catalogued_with_pdf + synthetic
+    if new_entries:
+        updated = catalogued_items + new_entries
+        save_module('literature', updated)
+        return updated
+
+    return catalogued_items
 
