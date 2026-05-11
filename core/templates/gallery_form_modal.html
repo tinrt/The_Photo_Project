@@ -1,0 +1,234 @@
+<!-- ============================================================
+     Gallery / Publisher Add / Edit slide-in modal
+     Usage:
+       openGalleryForm(null)          → add new entry
+       openGalleryForm(galleryObject) → edit existing
+     Callback: window._onGallerySaved(gallery, isNew)
+     ============================================================ -->
+
+<!-- Backdrop -->
+<div id="gf-backdrop"
+  style="display:none;position:fixed;inset:0;z-index:40;background:rgba(0,0,0,0.5);"
+  onclick="closeGalleryForm()"></div>
+
+<!-- Panel -->
+<div id="gf-panel"
+  style="display:none;position:fixed;top:0;right:0;bottom:0;width:100%;max-width:600px;z-index:50;
+         background:#fff;box-shadow:-4px 0 24px rgba(0,0,0,0.15);
+         flex-direction:column;overflow:hidden;">
+
+  <!-- Header -->
+  <div style="border-bottom:1px solid #e7e5e4;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;background:#fff;">
+    <h2 id="gf-title" class="serif" style="font-size:1.2rem;font-weight:500;"></h2>
+    <button onclick="closeGalleryForm()" style="font-size:1.5rem;line-height:1;color:#a8a29e;background:none;border:none;cursor:pointer;">&times;</button>
+  </div>
+
+  <!-- Body -->
+  <div style="flex:1;overflow-y:auto;padding:1.5rem;">
+    <div class="space-y-5">
+
+      <!-- Name -->
+      <div>
+        <label class="gf-label">Name <span style="color:#ef4444;">*</span></label>
+        <input id="gf-name" type="text" class="gf-input" placeholder="Gallery or publisher name">
+      </div>
+
+      <!-- Type -->
+      <div>
+        <label class="gf-label">Type</label>
+        <select id="gf-type" class="gf-input">
+          <option value="gallery">Gallery</option>
+          <option value="publisher">Publisher</option>
+          <option value="magazine">Magazine</option>
+          <option value="institution">Institution</option>
+        </select>
+      </div>
+
+      <!-- Source -->
+      <div>
+        <label class="gf-label">Source / Context</label>
+        <p class="gf-hint">Where did you encounter this? e.g. AIPAD, photobook_fair, personal</p>
+        <input id="gf-source" type="text" class="gf-input" placeholder="e.g. AIPAD, photobook_fair">
+      </div>
+
+      <!-- Location -->
+      <div>
+        <label class="gf-label">Location</label>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;">
+          <div>
+            <label class="gf-hint" style="margin-bottom:0.2rem;display:block;">City</label>
+            <input id="gf-city" type="text" class="gf-input" placeholder="New York">
+          </div>
+          <div>
+            <label class="gf-hint" style="margin-bottom:0.2rem;display:block;">Neighborhood</label>
+            <input id="gf-neighborhood" type="text" class="gf-input" placeholder="Chelsea">
+          </div>
+          <div>
+            <label class="gf-hint" style="margin-bottom:0.2rem;display:block;">Address</label>
+            <input id="gf-address" type="text" class="gf-input" placeholder="123 W 25th St">
+          </div>
+          <div>
+            <label class="gf-hint" style="margin-bottom:0.2rem;display:block;">Country</label>
+            <input id="gf-country" type="text" class="gf-input" placeholder="USA">
+          </div>
+        </div>
+      </div>
+
+      <!-- Focus areas -->
+      <div>
+        <label class="gf-label">Focus areas</label>
+        <p class="gf-hint">Comma-separated: e.g. documentary, portraiture, photobooks</p>
+        <input id="gf-focus" type="text" class="gf-input" placeholder="photography, photobooks, …">
+      </div>
+
+      <!-- URL -->
+      <div>
+        <label class="gf-label">Website</label>
+        <input id="gf-url" type="url" class="gf-input" placeholder="https://…">
+      </div>
+
+      <!-- Hours -->
+      <div>
+        <label class="gf-label">Hours</label>
+        <input id="gf-hours" type="text" class="gf-input" placeholder="Tue–Sat 10am–6pm">
+      </div>
+
+      <!-- Tags -->
+      <div>
+        <label class="gf-label">Tags</label>
+        <p class="gf-hint">Comma-separated keywords</p>
+        <input id="gf-tags" type="text" class="gf-input" placeholder="nyc, chelsea, blue-chip, …">
+      </div>
+
+      <!-- Notes -->
+      <div>
+        <label class="gf-label">Personal notes</label>
+        <textarea id="gf-notes" class="gf-input" rows="3" placeholder="Private annotations, visit impressions…"></textarea>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="border-top:1px solid #e7e5e4;padding:1rem 1.5rem;flex-shrink:0;background:#fff;">
+    <div id="gf-error" style="display:none;color:#ef4444;font-size:0.85rem;margin-bottom:0.5rem;"></div>
+    <div style="display:flex;gap:0.5rem;justify-content:flex-end;">
+      <button onclick="closeGalleryForm()"
+        style="padding:0.4rem 1rem;font-size:0.875rem;border:1px solid #d6d3d1;border-radius:0.25rem;background:#fff;cursor:pointer;">
+        Cancel
+      </button>
+      <button id="gf-save-btn" onclick="saveGallery()"
+        style="padding:0.4rem 1.25rem;font-size:0.875rem;border-radius:0.25rem;background:#1c1917;color:#fff;border:none;cursor:pointer;font-weight:500;">
+        Save
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .gf-label { display:block; font-size:0.875rem; font-weight:500; color:#44403c; margin-bottom:0.25rem; }
+  .gf-hint  { font-size:0.75rem; color:#a8a29e; margin-bottom:0.25rem; margin-top:-0.125rem; }
+  .gf-input { width:100%; padding:0.375rem 0.625rem; font-size:0.875rem; border:1px solid #d6d3d1; border-radius:0.25rem; background:#fff; box-sizing:border-box; }
+  .gf-input:focus { outline:none; border-color:#78716c; }
+</style>
+
+<script>
+(function () {
+  let _editingGallery = null;
+
+  const v   = id => document.getElementById(id);
+  const val = id => v(id) ? v(id).value.trim() : '';
+  const set = (id, x) => { if (v(id)) v(id).value = x || ''; };
+  const csv = id => val(id).split(',').map(s => s.trim()).filter(Boolean);
+
+  window.openGalleryForm = function (gallery) {
+    _editingGallery = gallery || null;
+    const isNew = !gallery;
+    v('gf-title').textContent = isNew ? 'Add Gallery / Publisher' : 'Edit: ' + gallery.name;
+    v('gf-save-btn').textContent = isNew ? 'Add Entry' : 'Save Changes';
+    v('gf-error').style.display = 'none';
+
+    set('gf-name',         gallery?.name);
+    set('gf-type',         gallery?.type || 'gallery');
+    set('gf-source',       gallery?.source);
+    set('gf-city',         gallery?.location?.city);
+    set('gf-neighborhood', gallery?.location?.neighborhood);
+    set('gf-address',      gallery?.location?.address);
+    set('gf-country',      gallery?.location?.country);
+    set('gf-focus',        (gallery?.focus_areas || []).join(', '));
+    set('gf-url',          gallery?.url);
+    set('gf-hours',        gallery?.hours);
+    set('gf-tags',         (gallery?.tags || []).join(', '));
+    set('gf-notes',        gallery?.notes);
+
+    v('gf-backdrop').style.display = 'block';
+    v('gf-panel').style.display    = 'flex';
+    document.body.style.overflow   = 'hidden';
+    v('gf-name').focus();
+  };
+
+  window.closeGalleryForm = function () {
+    v('gf-backdrop').style.display = 'none';
+    v('gf-panel').style.display    = 'none';
+    document.body.style.overflow   = '';
+  };
+
+  window.saveGallery = async function () {
+    const name = val('gf-name');
+    if (!name) {
+      v('gf-error').textContent = 'Name is required.';
+      v('gf-error').style.display = 'block';
+      return;
+    }
+
+    const loc = {};
+    ['city','neighborhood','address','country'].forEach(k => {
+      const x = val('gf-' + k); if (x) loc[k] = x;
+    });
+
+    const payload = {
+      name,
+      type:         val('gf-type') || 'gallery',
+      source:       val('gf-source') || '',
+      location:     loc,
+      focus_areas:  csv('gf-focus'),
+      url:          val('gf-url'),
+      hours:        val('gf-hours'),
+      tags:         csv('gf-tags'),
+      notes:        val('gf-notes'),
+    };
+
+    const btn = v('gf-save-btn');
+    const err = v('gf-error');
+    btn.textContent = 'Saving…'; btn.disabled = true;
+    err.style.display = 'none';
+
+    try {
+      const isNew = !_editingGallery;
+      const url    = isNew ? '/api/galleries/create/' : `/api/galleries/${_editingGallery.id}/update/`;
+      const method = isNew ? 'POST' : 'PUT';
+      const res = await fetch(url, {
+        method,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}));
+        throw new Error(d.error || `Server error ${res.status}`);
+      }
+      const saved = await res.json();
+      closeGalleryForm();
+      if (typeof window._onGallerySaved === 'function') window._onGallerySaved(saved, isNew);
+      if (!isNew) window.location.reload();
+    } catch (e) {
+      err.textContent = e.message; err.style.display = 'block';
+      btn.textContent = _editingGallery ? 'Save Changes' : 'Add Entry';
+      btn.disabled = false;
+    }
+  };
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && v('gf-panel').style.display !== 'none') closeGalleryForm();
+  });
+})();
+</script>

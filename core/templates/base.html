@@ -58,7 +58,7 @@
         <a href="/{{ tab }}/"
            class="px-3 py-1.5 rounded whitespace-nowrap transition
                   {% if active_tab == tab %}bg-stone-800 text-white{% else %}text-stone-500 hover:text-stone-900 hover:bg-stone-100{% endif %}">
-          {{ tab|capfirst }}
+          {% if tab == 'galleries' %}Galleries &amp; Publishers{% else %}{{ tab|capfirst }}{% endif %}
         </a>
         {% endfor %}
         {% endwith %}

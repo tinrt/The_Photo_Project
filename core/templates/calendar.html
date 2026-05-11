@@ -7,14 +7,20 @@
     <input type="text" id="search" placeholder="Search events…"
       autocomplete="off"
       class="border border-stone-300 rounded px-3 py-1.5 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
-    <div class="flex gap-1" id="kind-filter">
+    <div class="flex gap-1.5 flex-wrap" id="kind-filter">
       <button data-k="all"        class="kf-btn active">All</button>
       <button data-k="exhibition" class="kf-btn">Exhibitions</button>
       <button data-k="opening"    class="kf-btn">Openings</button>
       <button data-k="talk"       class="kf-btn">Talks</button>
       <button data-k="workshop"   class="kf-btn">Workshops</button>
+      <button data-k="fair"       class="kf-btn">Fairs</button>
+      <button data-k="screening"  class="kf-btn">Screenings</button>
     </div>
-    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+    <span id="count" class="text-sm text-stone-400 tabular-nums"></span>
+    <button onclick="openEventForm(null)"
+      class="ml-auto text-xs px-3 py-1.5 rounded bg-stone-900 text-white hover:bg-stone-700 transition font-medium">
+      + Add Event
+    </button>
   </div>
 
   <div id="list" class="space-y-3">
@@ -31,11 +37,13 @@
     <div id="detail-body"></div>
   </div>
 </div>
+
+{% include "event_form_modal.html" %}
 {% endblock %}
 
 {% block scripts %}
 <style>
-  .kf-btn { font-size:0.75rem; padding:0.2rem 0.75rem; border-radius:0.25rem; border:1px solid #d6d3d1; color:#78716c; cursor:pointer; transition:all 0.1s; }
+  .kf-btn { font-size:0.75rem; padding:0.25rem 0.75rem; border-radius:9999px; border:1px solid #d6d3d1; color:#78716c; cursor:pointer; transition:all 0.15s; background:transparent; }
   .kf-btn:hover { background:#f5f5f4; }
   .kf-btn.active { background:#1c1917; color:#fff; border-color:#1c1917; }
 </style>
@@ -185,6 +193,19 @@
       document.getElementById('list').innerHTML =
         '<p class="text-red-500 text-sm py-12 text-center">Failed to load events.</p>';
     });
+
+  window._onEventSaved = function(evt, isNew) {
+    evtMap[evt.id] = evt;
+    if (isNew) {
+      all.push(evt);
+      all.sort((a, b) => (a.date_start || '').localeCompare(b.date_start || ''));
+    } else {
+      const idx = all.findIndex(e => e.id === evt.id);
+      if (idx !== -1) all[idx] = evt;
+    }
+    render();
+    document.getElementById('footer-count').textContent = `${all.length} events`;
+  };
 })();
 </script>
 {% endblock %}

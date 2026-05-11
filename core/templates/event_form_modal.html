@@ -1,0 +1,228 @@
+<!-- ============================================================
+     Event Add / Edit slide-in modal
+     Usage:
+       openEventForm(null)        → add new event
+       openEventForm(eventObject) → edit existing
+     Callback: window._onEventSaved(event, isNew)
+     ============================================================ -->
+
+<!-- Backdrop -->
+<div id="ef-backdrop"
+  style="display:none;position:fixed;inset:0;z-index:40;background:rgba(0,0,0,0.5);"
+  onclick="closeEventForm()"></div>
+
+<!-- Panel -->
+<div id="ef-panel"
+  style="display:none;position:fixed;top:0;right:0;bottom:0;width:100%;max-width:600px;z-index:50;
+         background:#fff;box-shadow:-4px 0 24px rgba(0,0,0,0.15);
+         flex-direction:column;overflow:hidden;">
+
+  <!-- Header -->
+  <div style="border-bottom:1px solid #e7e5e4;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;background:#fff;">
+    <h2 id="ef-title" class="serif" style="font-size:1.2rem;font-weight:500;"></h2>
+    <button onclick="closeEventForm()" style="font-size:1.5rem;line-height:1;color:#a8a29e;background:none;border:none;cursor:pointer;">&times;</button>
+  </div>
+
+  <!-- Body -->
+  <div style="flex:1;overflow-y:auto;padding:1.5rem;">
+    <div class="space-y-5">
+
+      <!-- Title -->
+      <div>
+        <label class="ef-label">Title <span style="color:#ef4444;">*</span></label>
+        <input id="ef-title-inp" type="text" class="ef-input" placeholder="Exhibition or event name">
+      </div>
+
+      <!-- Kind + Status -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+        <div>
+          <label class="ef-label">Kind</label>
+          <select id="ef-kind" class="ef-input">
+            <option value="exhibition">Exhibition</option>
+            <option value="opening">Opening</option>
+            <option value="talk">Talk</option>
+            <option value="workshop">Workshop</option>
+            <option value="fair">Fair</option>
+            <option value="screening">Screening</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="ef-label">Status</label>
+          <select id="ef-status" class="ef-input">
+            <option value="confirmed">Confirmed</option>
+            <option value="suggested">Suggested</option>
+            <option value="attended">Attended</option>
+            <option value="skipped">Skipped</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dates -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+        <div>
+          <label class="ef-label">Start date</label>
+          <input id="ef-date-start" type="date" class="ef-input">
+        </div>
+        <div>
+          <label class="ef-label">End date</label>
+          <input id="ef-date-end" type="date" class="ef-input">
+        </div>
+      </div>
+
+      <!-- Venue -->
+      <div>
+        <label class="ef-label">Venue / Gallery</label>
+        <p class="ef-hint">Name of the gallery, museum, or space</p>
+        <input id="ef-venue" type="text" class="ef-input" placeholder="e.g. Howard Greenberg Gallery">
+      </div>
+
+      <!-- Description -->
+      <div>
+        <label class="ef-label">Description</label>
+        <textarea id="ef-description" class="ef-input" rows="4" placeholder="What is this event about?"></textarea>
+      </div>
+
+      <!-- Source URL -->
+      <div>
+        <label class="ef-label">Event page / URL</label>
+        <input id="ef-url" type="url" class="ef-input" placeholder="https://…">
+      </div>
+
+      <!-- Tags -->
+      <div>
+        <label class="ef-label">Tags</label>
+        <p class="ef-hint">Comma-separated: e.g. documentary, portrait, monographic</p>
+        <input id="ef-tags" type="text" class="ef-input" placeholder="exhibition, monographic, nyc, …">
+      </div>
+
+      <!-- Notes -->
+      <div>
+        <label class="ef-label">Personal notes</label>
+        <textarea id="ef-notes" class="ef-input" rows="3" placeholder="Reminders, impressions, why you want to attend…"></textarea>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="border-top:1px solid #e7e5e4;padding:1rem 1.5rem;flex-shrink:0;background:#fff;">
+    <div id="ef-error" style="display:none;color:#ef4444;font-size:0.85rem;margin-bottom:0.5rem;"></div>
+    <div style="display:flex;gap:0.5rem;justify-content:flex-end;">
+      <button onclick="closeEventForm()"
+        style="padding:0.4rem 1rem;font-size:0.875rem;border:1px solid #d6d3d1;border-radius:0.25rem;background:#fff;cursor:pointer;">
+        Cancel
+      </button>
+      <button id="ef-save-btn" onclick="saveEvent()"
+        style="padding:0.4rem 1.25rem;font-size:0.875rem;border-radius:0.25rem;background:#1c1917;color:#fff;border:none;cursor:pointer;font-weight:500;">
+        Save
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ef-label { display:block; font-size:0.875rem; font-weight:500; color:#44403c; margin-bottom:0.25rem; }
+  .ef-hint  { font-size:0.75rem; color:#a8a29e; margin-bottom:0.25rem; margin-top:-0.125rem; }
+  .ef-input { width:100%; padding:0.375rem 0.625rem; font-size:0.875rem; border:1px solid #d6d3d1; border-radius:0.25rem; background:#fff; box-sizing:border-box; }
+  .ef-input:focus { outline:none; border-color:#78716c; }
+</style>
+
+<script>
+(function () {
+  let _editingEvent = null;
+
+  const v   = id => document.getElementById(id);
+  const val = id => v(id) ? v(id).value.trim() : '';
+  const set = (id, x) => { if (v(id)) v(id).value = x || ''; };
+  const csv = id => val(id).split(',').map(s => s.trim()).filter(Boolean);
+
+  /* date helpers – strip time portion for <input type="date"> */
+  const toDateInput = iso => iso ? iso.slice(0, 10) : '';
+
+  window.openEventForm = function (evt) {
+    _editingEvent = evt || null;
+    const isNew = !evt;
+    v('ef-title').textContent = isNew ? 'Add Event' : 'Edit: ' + evt.title;
+    v('ef-save-btn').textContent = isNew ? 'Add Event' : 'Save Changes';
+    v('ef-error').style.display = 'none';
+
+    set('ef-title-inp',  evt?.title);
+    set('ef-kind',       evt?.kind       || 'exhibition');
+    set('ef-status',     evt?.status     || 'confirmed');
+    set('ef-date-start', toDateInput(evt?.date_start));
+    set('ef-date-end',   toDateInput(evt?.date_end));
+    set('ef-venue',      evt?.gallery_id || '');
+    set('ef-description',evt?.description);
+    set('ef-url',        evt?.source_url);
+    set('ef-tags',       (evt?.tags || []).join(', '));
+    set('ef-notes',      evt?.notes);
+
+    v('ef-backdrop').style.display = 'block';
+    v('ef-panel').style.display    = 'flex';
+    document.body.style.overflow   = 'hidden';
+    v('ef-title-inp').focus();
+  };
+
+  window.closeEventForm = function () {
+    v('ef-backdrop').style.display = 'none';
+    v('ef-panel').style.display    = 'none';
+    document.body.style.overflow   = '';
+  };
+
+  window.saveEvent = async function () {
+    const title = val('ef-title-inp');
+    if (!title) {
+      v('ef-error').textContent = 'Title is required.';
+      v('ef-error').style.display = 'block';
+      return;
+    }
+
+    const payload = {
+      title,
+      kind:        val('ef-kind'),
+      status:      val('ef-status'),
+      date_start:  val('ef-date-start') || null,
+      date_end:    val('ef-date-end')   || null,
+      gallery_id:  val('ef-venue')      || null,
+      description: val('ef-description') || null,
+      source_url:  val('ef-url')         || null,
+      tags:        csv('ef-tags'),
+      notes:       val('ef-notes')       || null,
+      discovered_via: 'manual',
+    };
+
+    const btn = v('ef-save-btn');
+    const err = v('ef-error');
+    btn.textContent = 'Saving…'; btn.disabled = true;
+    err.style.display = 'none';
+
+    try {
+      const isNew = !_editingEvent;
+      const url    = isNew ? '/api/events/create/' : `/api/events/${_editingEvent.id}/update/`;
+      const method = isNew ? 'POST' : 'PUT';
+      const res = await fetch(url, {
+        method,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}));
+        throw new Error(d.error || `Server error ${res.status}`);
+      }
+      const saved = await res.json();
+      closeEventForm();
+      if (typeof window._onEventSaved === 'function') window._onEventSaved(saved, isNew);
+      if (!isNew) window.location.reload();
+    } catch (e) {
+      err.textContent = e.message; err.style.display = 'block';
+      btn.textContent = _editingEvent ? 'Save Changes' : 'Add Event';
+      btn.disabled = false;
+    }
+  };
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && v('ef-panel').style.display !== 'none') closeEventForm();
+  });
+})();
+</script>

@@ -1,25 +1,49 @@
 {% extends "base.html" %}
-{% block title %}Galleries — The Photo Project{% endblock %}
+{% block title %}Galleries &amp; Publishers — The Photo Project{% endblock %}
 
 {% block content %}
 <div id="gal-app">
-  <div class="mb-5 flex items-center gap-3">
-    <input type="text" id="search" placeholder="Search galleries…"
+  <div class="mb-5 flex flex-wrap items-center gap-3">
+    <input type="text" id="search" placeholder="Search galleries &amp; publishers…"
       autocomplete="off"
-      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
-    <span id="count" class="text-sm text-stone-400 ml-auto tabular-nums"></span>
+      class="border border-stone-300 rounded px-3 py-1.5 text-sm w-72 focus:outline-none focus:ring-2 focus:ring-stone-400 bg-white">
+
+    <!-- Type filter pills -->
+    <div class="flex gap-1.5 flex-wrap">
+      <button data-type="" class="type-btn active text-xs px-2.5 py-1 rounded-full border border-stone-300 bg-stone-800 text-white transition">All</button>
+      <button data-type="gallery" class="type-btn text-xs px-2.5 py-1 rounded-full border border-stone-300 text-stone-500 hover:bg-stone-100 transition">Galleries</button>
+      <button data-type="publisher" class="type-btn text-xs px-2.5 py-1 rounded-full border border-stone-300 text-stone-500 hover:bg-stone-100 transition">Publishers</button>
+      <button data-type="magazine" class="type-btn text-xs px-2.5 py-1 rounded-full border border-stone-300 text-stone-500 hover:bg-stone-100 transition">Magazines</button>
+      <button data-type="institution" class="type-btn text-xs px-2.5 py-1 rounded-full border border-stone-300 text-stone-500 hover:bg-stone-100 transition">Institutions</button>
+    </div>
+
+    <span id="count" class="text-sm text-stone-400 tabular-nums"></span>
+
+    <button onclick="openGalleryForm(null)"
+      class="ml-auto text-xs px-3 py-1.5 rounded bg-stone-900 text-white hover:bg-stone-700 transition font-medium">
+      + Add Entry
+    </button>
   </div>
 
-  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading galleries…</p>
+  <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+    <p class="text-stone-400 text-sm col-span-full py-12 text-center">Loading…</p>
   </div>
 </div>
+
+{% include "gallery_form_modal.html" %}
 {% endblock %}
 
 {% block scripts %}
 <script>
 (function () {
-  let all = [], query = '';
+  let all = [], query = '', activeType = '';
+
+  const TYPE_COLOR = {
+    gallery:     'bg-blue-50 text-blue-600',
+    publisher:   'bg-amber-50 text-amber-700',
+    magazine:    'bg-rose-50 text-rose-600',
+    institution: 'bg-emerald-50 text-emerald-700',
+  };
 
   const esc = s => s == null ? '' : String(s)
     .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -27,39 +51,64 @@
   function render() {
     const q = query.toLowerCase();
     const filtered = all.filter(g => {
+      if (activeType && g.type !== activeType) return false;
       if (!q) return true;
-      const hay = [g.name, (g.focus_areas||[]).join(' '),
+      const hay = [g.name, g.type, (g.focus_areas||[]).join(' '),
         g.location?.city, g.location?.neighborhood,
-        g.visit_notes].join(' ').toLowerCase();
+        g.source, g.notes].join(' ').toLowerCase();
       return hay.includes(q);
     });
 
-    document.getElementById('count').textContent = `${filtered.length} galleries`;
+    const total = filtered.length;
+    const label = activeType ? `${total} ${activeType}${total !== 1 ? 's' : ''}` : `${total} entries`;
+    document.getElementById('count').textContent = label;
     const grid = document.getElementById('grid');
 
     if (!filtered.length) {
-      grid.innerHTML = '<p class="text-stone-400 text-sm col-span-full py-12 text-center">No galleries match.</p>';
+      grid.innerHTML = '<p class="text-stone-400 text-sm col-span-full py-12 text-center">No results match.</p>';
       return;
     }
 
-    grid.innerHTML = filtered.map(g => `
+    grid.innerHTML = filtered.map(g => {
+      const typeColor = TYPE_COLOR[g.type] || 'bg-stone-100 text-stone-500';
+      const locParts = [g.location?.neighborhood, g.location?.city].filter(Boolean);
+      return `
       <a href="/galleries/${esc(g.id)}/"
          class="block border border-stone-200 rounded-md bg-white p-5 hover:border-stone-400 transition group">
-        <h3 class="serif text-lg leading-snug group-hover:underline">${esc(g.name)}</h3>
-        ${g.location ? `<p class="text-xs text-stone-400 mt-0.5">${esc(g.location.neighborhood)}, ${esc(g.location.city)}</p>` : ''}
+        <div class="flex items-start justify-between gap-2 mb-1">
+          <h3 class="serif text-base leading-snug group-hover:underline flex-1">${esc(g.name)}</h3>
+          <span class="text-xs px-1.5 py-0.5 rounded ${typeColor} shrink-0 capitalize">${esc(g.type)}</span>
+        </div>
+        ${locParts.length ? `<p class="text-xs text-stone-400">${esc(locParts.join(', '))}</p>` : ''}
+        ${g.source ? `<p class="text-xs text-stone-300 mt-0.5">${esc(g.source)}</p>` : ''}
         ${(g.focus_areas||[]).length ? `
           <div class="mt-2 flex flex-wrap gap-1">
-            ${g.focus_areas.map(f=>`<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">${esc(f)}</span>`).join('')}
+            ${g.focus_areas.slice(0,4).map(f=>`<span class="text-xs px-1.5 py-0.5 rounded bg-stone-100 text-stone-500">${esc(f)}</span>`).join('')}
           </div>` : ''}
-        ${g.hours ? `<p class="text-xs text-stone-400 mt-2">${esc(g.hours)}</p>` : ''}
-        ${g.url ? `<p class="text-xs mt-2"><span class="text-stone-400 underline">${esc(g.url.replace(/^https?:\/\//, ''))}</span></p>` : ''}
-      </a>`).join('');
+        ${g.url ? `<p class="text-xs mt-2 text-stone-400 underline truncate">${esc(g.url.replace(/^https?:\/\//, ''))}</p>` : ''}
+      </a>`;
+    }).join('');
   }
 
+  // search
   let timer;
   document.getElementById('search').addEventListener('input', e => {
     clearTimeout(timer);
     timer = setTimeout(() => { query = e.target.value; render(); }, 180);
+  });
+
+  // type filter buttons
+  document.querySelectorAll('.type-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.type-btn').forEach(b => {
+        b.classList.remove('active', 'bg-stone-800', 'text-white');
+        b.classList.add('text-stone-500');
+      });
+      btn.classList.add('active', 'bg-stone-800', 'text-white');
+      btn.classList.remove('text-stone-500');
+      activeType = btn.dataset.type;
+      render();
+    });
   });
 
   fetch('/api/galleries/')
@@ -67,12 +116,24 @@
     .then(data => {
       all = data.items.sort((a,b) => a.name.localeCompare(b.name));
       render();
-      document.getElementById('footer-count').textContent = `${all.length} galleries`;
+      document.getElementById('footer-count').textContent = `${all.length} galleries & publishers`;
     })
     .catch(() => {
       document.getElementById('grid').innerHTML =
-        '<p class="text-red-500 text-sm col-span-full py-12 text-center">Failed to load galleries.</p>';
+        '<p class="text-red-500 text-sm col-span-full py-12 text-center">Failed to load.</p>';
     });
+
+  window._onGallerySaved = function(gallery, isNew) {
+    if (isNew) {
+      all.push(gallery);
+      all.sort((a, b) => a.name.localeCompare(b.name));
+    } else {
+      const idx = all.findIndex(g => g.id === gallery.id);
+      if (idx !== -1) all[idx] = gallery;
+    }
+    render();
+    document.getElementById('footer-count').textContent = `${all.length} galleries & publishers`;
+  };
 })();
 </script>
 {% endblock %}

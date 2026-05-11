@@ -1,26 +1,1591 @@
 {
-  "schema_version": "1.0.0",
-  "module": "galleries",
-  "updated_at": "2026-05-03T12:00:00Z",
+  "schema_version": "1.1.0",
+  "module": "galleries_publishers",
+  "updated_at": "2026-05-11T00:00:00Z",
   "items": [
     {
-      "id": "icp-museum",
+      "id": "19th-century-rare-book-photograph-shop",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "19th Century Rare Book & Photograph Shop",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "rare books",
+        "vintage photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "alta",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Alta",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "alta-free-air-and-beyond",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Alta | Free Air and Beyond",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "augusta-edwards-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Augusta Edwards Fine Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "be-fine-art-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Be Fine Art Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "bildhalle",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Bildhalle",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "bruce-silverstein-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Bruce Silverstein Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "c-c-photography-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "C+C Photography Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "calle-project",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "CALLE Project",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "catherine-couturier-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Catherine Couturier Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "cavalier-galleries",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Cavalier Galleries",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "central-server-works",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Central Server Works",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "charles-isaacs-photographs",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Charles Isaacs Photographs",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "vintage"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "clamp",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "CLAMP",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "curatorial-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Curatorial Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "daniel-oliver",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Daniel / Oliver",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "danziger-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Danziger Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "deborah-bell-photographs",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Deborah Bell Photographs",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "vintage"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "duncan-miller-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Duncan Miller Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "echo-fine-arts",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Echo Fine Arts",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "edwynn-houk-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Edwynn Houk Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "form-photography",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Form.photography",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "galerie-catherine-et-andr-hug",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Galerie Catherine et André Hug",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "galerie-olivier-waltman",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "GALERIE OLIVIER WALTMAN",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "galerie-sophie-scheidecker",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Galerie Sophie Scheidecker",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "galerie-xii",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "GALERIE XII",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gana-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gana Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gatz-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gatz Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gilman-contemporary",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gilman Contemporary",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gitterman-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gitterman Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gregory-leroy-photographs",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gregory Leroy Photographs",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "hackelbury",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "HackelBury",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "hans-p-kraus-jr-inc",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Hans P. Kraus Jr. Inc.",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "19th century",
+        "rare"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "higher-pictures",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Higher Pictures",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "holden-luntz-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Holden Luntz Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "howard-greenberg-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Howard Greenberg Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "ibasho-in-dependance-by-ibasho",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "IBASHO & IN-DEPENDANCE by IBASHO",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "Japanese photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "ilaria-quadrani-fine-arts-i-q-f-a",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Ilaria Quadrani Fine Arts - I.Q.F.A",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "in-the-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "In The Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "jackson-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Jackson Fine Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "janet-borden-inc",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Janet Borden, Inc.",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "jdc-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "jdc Fine Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "jeffrey-millstein",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Jeffrey Millstein",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "keith-de-lellis-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Keith de Lellis Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "vintage",
+        "illustration"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "l-parker-stephenson-photographs",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "L. Parker Stephenson Photographs",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "vintage"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "la-galerie-de-linstant",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "La Galerie de l'Instant",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "large-glass",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "LARGE GLASS",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "las-contemporary",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "LAS Contemporary",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "leica-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Leica Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "marshall-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Marshall Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "michael-hoppen",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Michael Hoppen",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fine art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "michael-shapiro-photographs",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "MICHAEL SHAPIRO PHOTOGRAPHS",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "vintage"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "momentum",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "MOMENTUM",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "monroe-gallery-of-photography",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Monroe Gallery of Photography",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "civil rights"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "na-lya-alexander-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Naïlya Alexander Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "obscura-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Obscura Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "pace-gallery",
       "created_at": "2026-05-03T12:00:00Z",
       "updated_at": "2026-05-03T12:00:00Z",
-      "name": "International Center of Photography",
+      "name": "Pace Gallery",
+      "type": "gallery",
+      "source": "",
       "location": {
-        "address": "84 Ludlow Street",
-        "neighborhood": "Lower East Side",
+        "address": "540 West 25th Street",
+        "neighborhood": "Chelsea",
         "city": "New York",
         "country": "USA"
       },
-      "focus_areas": ["photography", "documentary", "photojournalism", "education"],
-      "url": "https://www.icp.org",
-      "hours": "Wed-Mon 11am-7pm; closed Tuesdays",
-      "current_show_event_id": "event-2026-05-15-icp-arbus-constellation",
+      "focus_areas": [
+        "contemporary art",
+        "photography"
+      ],
+      "url": "https://www.pacegallery.com",
+      "hours": "Tue-Sat 10am-6pm",
+      "current_show_event_id": "event-2026-05-21-pace-tillmans-opening",
+      "represented_artist_ids": [
+        "cindy-sherman",
+        "wolfgang-tillmans"
+      ],
+      "visit_log": [],
+      "tags": [
+        "commercial",
+        "nyc",
+        "chelsea",
+        "blue-chip"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "paul-m-hertzmann-inc",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Paul M. Hertzmann, Inc.",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "19th century",
+        "rare"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["museum", "nyc", "lower-east-side"],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "polka",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "POLKA",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "rick-wester-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "RICK WESTER FINE ART",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "robert-klein-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Robert Klein Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "robert-koch-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Robert Koch Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "roland-belgrave",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "ROLAND BELGRAVE",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "rolf-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "ROLF ART",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "Latin American"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "ruiz-healy-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Ruiz-Healy Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "Latin American"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "scheinbaum-russek-ltd",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Scheinbaum & Russek Ltd",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "scott-nichols-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Scott Nichols Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "somad",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "SoMad",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "staley-wise-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Staley-Wise Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "fashion",
+        "celebrity"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "stephen-bulger-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Stephen Bulger Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "stephen-daiter-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Stephen Daiter Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "20th century"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "the-hulett-collection",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "The Hulett Collection",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "thomas-erben-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Thomas Erben Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "throckmorton-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Throckmorton Fine Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "Latin American",
+        "pre-Columbian"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "toluca-fine-art",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Toluca Fine Art",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "vasari",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "VASARI",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "von-lintel-gallery",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Von Lintel Gallery",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "yancey-richardson",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Yancey Richardson",
+      "type": "gallery",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "contemporary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "abbeville-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Abbeville Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "alex-cheung",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Alex Cheung",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
       "notes": ""
     },
     {
@@ -28,41 +1593,1723 @@
       "created_at": "2026-05-03T12:00:00Z",
       "updated_at": "2026-05-03T12:00:00Z",
       "name": "Aperture Foundation",
+      "type": "publisher",
+      "source": "",
       "location": {
         "address": "548 West 28th Street, 4th Floor",
         "neighborhood": "Chelsea",
         "city": "New York",
         "country": "USA"
       },
-      "focus_areas": ["photography", "publishing", "photobooks", "education"],
+      "focus_areas": [
+        "photography",
+        "publishing",
+        "photobooks",
+        "education"
+      ],
       "url": "https://aperture.org",
       "hours": "Mon-Fri 10am-6pm",
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "publisher", "nyc", "chelsea"],
+      "tags": [
+        "nonprofit",
+        "publisher",
+        "nyc",
+        "chelsea"
+      ],
       "notes": "Bookstore on the same floor is worth the trip alone."
     },
     {
-      "id": "pace-gallery",
+      "id": "artbook-d-a-p",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Artbook | D.A.P.",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "art books",
+        "distribution"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "balam",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Balam",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "blow-up-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "BLOW UP PRESS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "blurring-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Blurring Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "book-and-sons",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "BOOK AND SONS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "bookdummypress",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "bookdummypress",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "cademy",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "'cademy",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "calipso-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Calipso Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "capricious-publishing",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Capricious Publishing",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "charcoal-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Charcoal Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "chinatown-basketball-club",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Chinatown Basketball Club",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "zines"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "chose-commune",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Chose Commune",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "com-as",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Com,,,as",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "conveyor-editions",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Conveyor Editions",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "datz-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Datz Press",
+      "type": "publisher",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "daylight-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Daylight Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "deadbeat-club",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Deadbeat Club",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "zines"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "dust-collective",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Dust Collective",
+      "type": "publisher",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "ediciones-replica",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Ediciones Replica",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "elephant",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "ELEPHANT",
+      "type": "publisher",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "fall-line-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Fall Line Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "forgotten-lands",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "FORGOTTEN LANDS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "fotoevidence",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "FotoEvidence",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "human rights"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gateways-projects",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gateways Projects",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gold-rain",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Gold Rain",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "gost-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "GOST Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "handsome-crow",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Handsome Crow",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "imageless",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Imageless",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "immaterial-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Immaterial Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "jane-jeremy",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Jane & Jeremy",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "jzzp",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "JZZP",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "kgp-monolith",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "KGP MONOLITH",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "kurt-boone-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Kurt Boone Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "kwy-ediciones",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "KWY Ediciones",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "l-nour-editions",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "L Nour Editions",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "lartiere",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "L'Artiere",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "la-chancleta-voladora-the-flying-flip-flop",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "La Chancleta Voladora (The Flying Flip Flop)",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "la-maison-de-z",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "La Maison de Z",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "lili-bradford",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Lili Bradford",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "look-publishing",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "LOOK PUBLISHING",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "loose-joints",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Loose Joints",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "los-sumergidos",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Los Sumergidos",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "mack",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "MACK",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "makan-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Makan Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "matarile-ediciones",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Matarile Ediciones",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "mike-mandel-chantal-zakari-aka-eighteen-publications",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Mike Mandel/Chantal Zakari aka Eighteen Publications",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "minor-matters",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Minor Matters",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "mw-editions",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "MW Editions",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "nazraeli-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Nazraeli Press",
+      "type": "publisher",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "new-poetics-publishing",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "New Poetics Publishing",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "overlapse",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Overlapse",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "palermo-publishing",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "PALERMO PUBLISHING",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "pomegranate-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Pomegranate Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "red-hook-edi-ti-ons",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "RED HOOK EDİTİONS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "roman-nvmerals",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "ROMAN NVMERALS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "saint-lucy-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Saint Lucy Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "seaton-street-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Seaton Street Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "setanta-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Setanta Books",
+      "type": "publisher",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "song-lu",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Song Lu",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "squeeze-sour",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Squeeze Sour",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "studio-21",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Studio 21",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "subjectively-objective",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Subjectively Objective",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "tbw-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "TBW Books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "thames-hudson",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Thames & Hudson",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "tin-roof-press",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Tin Roof Press",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "tis-books",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "TIS books",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "umbilicus",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "UMBILICUS",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "w-hole",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "(w)hole",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "workshop-arts",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Workshop Arts",
+      "type": "publisher",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "dear-dave-magazine",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "DEAR DAVE, magazine",
+      "type": "magazine",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "float-photo-magazine",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Float Photo Magazine",
+      "type": "magazine",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "hotshoe-magazine",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Hotshoe Magazine",
+      "type": "magazine",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "social-documentary-network-zeke-magazine",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Social Documentary Network/ZEKE Magazine",
+      "type": "magazine",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "documentary photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "the-photo-review",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "The Photo Review",
+      "type": "magazine",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "criticism"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "tribe-photo-magazine",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Tribe Photo Magazine",
+      "type": "magazine",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "a-yellow-rose-project",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "A Yellow Rose Project",
+      "type": "institution",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "archive"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "american-photography-archives-group",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "American Photography Archives Group",
+      "type": "institution",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "archive"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "getty-images",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Getty Images",
+      "type": "institution",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "stock",
+        "archive"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "icp-museum",
       "created_at": "2026-05-03T12:00:00Z",
       "updated_at": "2026-05-03T12:00:00Z",
-      "name": "Pace Gallery",
+      "name": "International Center of Photography",
+      "type": "institution",
+      "source": "",
       "location": {
-        "address": "540 West 25th Street",
-        "neighborhood": "Chelsea",
+        "address": "84 Ludlow Street",
+        "neighborhood": "Lower East Side",
         "city": "New York",
         "country": "USA"
       },
-      "focus_areas": ["contemporary art", "photography"],
-      "url": "https://www.pacegallery.com",
-      "hours": "Tue-Sat 10am-6pm",
-      "current_show_event_id": "event-2026-05-21-pace-tillmans-opening",
-      "represented_artist_ids": ["cindy-sherman", "wolfgang-tillmans"],
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "photojournalism",
+        "education"
+      ],
+      "url": "https://www.icp.org",
+      "hours": "Wed-Mon 11am-7pm; closed Tuesdays",
+      "current_show_event_id": "event-2026-05-15-icp-arbus-constellation",
+      "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["commercial", "nyc", "chelsea", "blue-chip"],
+      "tags": [
+        "museum",
+        "nyc",
+        "lower-east-side"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "leica",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Leica",
+      "type": "institution",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "cameras"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "magnum-photos",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "Magnum Photos",
+      "type": "institution",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "agency"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "the-photo-collector",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "The Photo Collector",
+      "type": "institution",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "collecting"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "tilt-institute",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "TILT Institute",
+      "type": "institution",
+      "source": "AIPAD",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "education"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
+      "notes": ""
+    },
+    {
+      "id": "university-of-hartford-mfa-photography-program",
+      "created_at": "2026-05-11T00:00:00Z",
+      "updated_at": "2026-05-11T00:00:00Z",
+      "name": "University of Hartford MFA Photography Program",
+      "type": "institution",
+      "source": "photobook_fair",
+      "location": {},
+      "focus_areas": [
+        "photography",
+        "education"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [],
       "notes": ""
     }
-  ],
-  "updated_at": "2026-05-04T03:01:36Z"
+  ]
 }

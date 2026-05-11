@@ -344,6 +344,135 @@ def api_artist_update(request, artist_id):
     return JsonResponse(artists[idx])
 
 
+# ── Gallery / Publisher write API ─────────────────────────────
+
+_GAL_ALLOWED = {
+    'name', 'type', 'source', 'location', 'focus_areas', 'url',
+    'hours', 'tags', 'notes', 'represented_artist_ids',
+}
+
+@csrf_exempt
+@require_http_methods(['POST'])
+def api_gallery_create(request):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    if not data.get('name', '').strip():
+        return JsonResponse({'error': 'Name is required'}, status=400)
+
+    galleries = load_module('galleries')
+    slug = re.sub(r'[^a-z0-9]+', '-', data['name'].lower()).strip('-')[:60]
+    existing_ids = {g['id'] for g in galleries}
+    gid = slug
+    counter = 1
+    while gid in existing_ids:
+        gid = f'{slug}-{counter}'
+        counter += 1
+
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    gallery = {
+        'id': gid, 'created_at': now, 'updated_at': now,
+        'current_show_event_id': None, 'visit_log': [],
+    }
+    for k in _GAL_ALLOWED:
+        if k in data:
+            gallery[k] = data[k]
+
+    galleries.append(gallery)
+    save_module('galleries', galleries)
+    return JsonResponse(gallery, status=201)
+
+
+@csrf_exempt
+@require_http_methods(['PUT', 'PATCH'])
+def api_gallery_update(request, gallery_id):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    galleries = load_module('galleries')
+    idx = next((i for i, g in enumerate(galleries) if g.get('id') == gallery_id), None)
+    if idx is None:
+        return JsonResponse({'error': 'Gallery not found'}, status=404)
+
+    from datetime import datetime, timezone
+    for k in _GAL_ALLOWED:
+        if k in data:
+            galleries[idx][k] = data[k]
+    galleries[idx]['updated_at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+    save_module('galleries', galleries)
+    return JsonResponse(galleries[idx])
+
+
+# ── Events write API ──────────────────────────────────────────
+
+_EVT_ALLOWED = {
+    'title', 'kind', 'date_start', 'date_end', 'gallery_id',
+    'artist_ids', 'literature_ids', 'description', 'source_url',
+    'status', 'discovered_via', 'tags', 'notes',
+}
+
+@csrf_exempt
+@require_http_methods(['POST'])
+def api_event_create(request):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    if not data.get('title', '').strip():
+        return JsonResponse({'error': 'Title is required'}, status=400)
+
+    events = load_module('events')
+    slug = re.sub(r'[^a-z0-9]+', '-', data['title'].lower()).strip('-')[:50]
+    date_part = (data.get('date_start') or '')[:10].replace('-', '') or 'nodате'
+    existing_ids = {e['id'] for e in events}
+    eid = f'event-{date_part}-{slug}'
+    counter = 1
+    while eid in existing_ids:
+        eid = f'event-{date_part}-{slug}-{counter}'
+        counter += 1
+
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    event = {'id': eid, 'created_at': now, 'updated_at': now}
+    for k in _EVT_ALLOWED:
+        if k in data:
+            event[k] = data[k]
+
+    events.append(event)
+    save_module('events', events)
+    return JsonResponse(event, status=201)
+
+
+@csrf_exempt
+@require_http_methods(['PUT', 'PATCH'])
+def api_event_update(request, event_id):
+    try:
+        data = json.loads(request.body)
+    except (json.JSONDecodeError, ValueError):
+        return JsonResponse({'error': 'Invalid JSON'}, status=400)
+
+    events = load_module('events')
+    idx = next((i for i, e in enumerate(events) if e.get('id') == event_id), None)
+    if idx is None:
+        return JsonResponse({'error': 'Event not found'}, status=404)
+
+    from datetime import datetime, timezone
+    for k in _EVT_ALLOWED:
+        if k in data:
+            events[idx][k] = data[k]
+    events[idx]['updated_at'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+    save_module('events', events)
+    return JsonResponse(events[idx])
+
+
 # ── PDF serving ───────────────────────────────────────────────
 
 # Subdirectories (relative to BASE_DIR) allowed to serve PDFs from.
@@ -399,6 +528,7 @@ def _clean_title(s):
     return s
 
 
+
 def parse_pdf_filename(stem):
     """
     Parse a PDF filename stem into (title, authors, year, isbn).
@@ -409,15 +539,13 @@ def parse_pdf_filename(stem):
     """
     YEAR_RE = re.compile(r'(?<![\d])(1[5-9]\d{2}|20[012]\d)(?![\d])')
 
-    # ── Anna's Archive / structured (has ' -- ' separators) ──
+    # Anna's Archive / structured (has ' -- ' separators)
     if ' -- ' in stem:
         parts = [p.strip() for p in stem.split(' -- ')]
         title = parts[0] if parts else stem
 
-        # Authors: second segment
         authors = []
         raw_auth = parts[1] if len(parts) > 1 else ''
-        # Skip if literally "None", empty, or looks like a 32-char hash
         if raw_auth and raw_auth.lower() != 'none' and not re.fullmatch(r'[0-9a-f]{32}', raw_auth):
             raw_auth = re.sub(r',\s*\d{4}-\d{4}\s*$', '', raw_auth)
             for a in re.split(r'[;]', raw_auth):
@@ -425,7 +553,6 @@ def parse_pdf_filename(stem):
                 if a and len(a) > 1 and not a.lower().startswith('none'):
                     authors.append(a)
 
-        # ISBN
         isbn = None
         for part in parts:
             m = re.search(r'isbn(?:13)?\s*(\d{10,13})', part, re.I)
@@ -433,7 +560,6 @@ def parse_pdf_filename(stem):
                 isbn = m.group(1)
                 break
 
-        # Year: look in parts 2–5
         year = None
         for part in parts[2:6]:
             m = YEAR_RE.search(part)
@@ -443,11 +569,8 @@ def parse_pdf_filename(stem):
 
         return _clean_title(title), authors, year, isbn
 
-    # ── Simple filenames ──
-    # Replace underscores first so year pattern works correctly
+    # Simple filenames
     stem_spaced = stem.replace('_', ' ')
-
-    # Remove ALL year occurrences; keep the last one as the year
     years_found = YEAR_RE.findall(stem_spaced)
     year = int(years_found[-1]) if years_found else None
     stem_no_year = YEAR_RE.sub(' ', stem_spaced)
@@ -458,18 +581,14 @@ def parse_pdf_filename(stem):
     if title == title.lower() or title == title.upper():
         title = title.title()
 
-    # For simple filenames we don't attempt author extraction —
-    # patterns like "Barthes Roland" look like names but are ambiguous.
-    # Author info comes from the catalogue or Anna's Archive metadata.
-    authors = []
+    return _clean_title(title), [], year, None
 
-    return _clean_title(title), authors, year, None
 
 def scan_and_merge_pdfs(catalogued_items):
     """
     Scan the pdfs/ directory for .pdf files.
-    Any file not already referenced in literature.json is appended to it
-    as an auto-imported entry and immediately persisted.
+    Any file not already referenced in literature.json is appended as an
+    auto-imported entry and immediately persisted.
     Returns the full up-to-date items list.
     """
     from datetime import datetime, timezone
@@ -478,13 +597,11 @@ def scan_and_merge_pdfs(catalogued_items):
     if not pdf_dir.is_dir():
         return catalogued_items
 
-    # Collect every pdf_path already tracked (by any item, catalogued or not)
     known_paths = {
         item['pdf_path'].lower()
         for item in catalogued_items
         if item.get('pdf_path')
     }
-    # Also keep a set of all existing ids to avoid slug collisions
     existing_ids = {item['id'] for item in catalogued_items}
 
     new_entries = []
@@ -498,7 +615,6 @@ def scan_and_merge_pdfs(catalogued_items):
         stem = pdf_file.stem
         title, authors, year, isbn = parse_pdf_filename(stem)
 
-        # Unique slug-based id
         slug = re.sub(r'[^a-z0-9]+', '-', (title or stem).lower())[:60].strip('-')
         entry_id = f'auto-{slug}'
         counter = 1
@@ -531,4 +647,3 @@ def scan_and_merge_pdfs(catalogued_items):
         return updated
 
     return catalogued_items
-
