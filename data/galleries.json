@@ -3310,6 +3310,654 @@
       "visit_log": [],
       "tags": [],
       "notes": ""
+    },
+    {
+      "id": "griffin-museum-of-photography",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Griffin Museum of Photography",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Winchester",
+        "state": "MA",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "exhibitions",
+        "education"
+      ],
+      "url": "https://griffinmuseum.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "museum", "new-england"],
+      "notes": ""
+    },
+    {
+      "id": "center-for-photography-at-woodstock",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Center for Photography at Woodstock",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Woodstock",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "residency",
+        "education",
+        "exhibitions"
+      ],
+      "url": "https://cpw.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "residency", "upstate-ny"],
+      "notes": ""
+    },
+    {
+      "id": "international-center-of-photography",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "International Center of Photography",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "address": "79 Essex Street",
+        "neighborhood": "Lower East Side",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "photojournalism",
+        "documentary",
+        "education",
+        "exhibitions"
+      ],
+      "url": "https://www.icp.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "museum", "nyc", "lower-east-side"],
+      "notes": ""
+    },
+    {
+      "id": "penumbra-foundation",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Penumbra Foundation",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "alternative processes",
+        "darkroom",
+        "education"
+      ],
+      "url": "https://penumbrафoundation.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "nyc", "darkroom", "alternative-processes"],
+      "notes": ""
+    },
+    {
+      "id": "bronx-documentary-center",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Bronx Documentary Center",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "neighborhood": "Mott Haven",
+        "city": "Bronx",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "documentary",
+        "social justice",
+        "education"
+      ],
+      "url": "https://bronxdoc.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "nyc", "bronx", "documentary"],
+      "notes": ""
+    },
+    {
+      "id": "center-for-photographic-art",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Center for Photographic Art",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Carmel",
+        "state": "CA",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "fine art",
+        "exhibitions"
+      ],
+      "url": "https://photography.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "west-coast"],
+      "notes": ""
+    },
+    {
+      "id": "houston-center-for-photography",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Houston Center for Photography",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Houston",
+        "state": "TX",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "exhibitions",
+        "education"
+      ],
+      "url": "https://hcponline.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "texas"],
+      "notes": ""
+    },
+    {
+      "id": "vermont-center-for-photography",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Vermont Center for Photography",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Brattleboro",
+        "state": "VT",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "exhibitions",
+        "education"
+      ],
+      "url": "https://vcphoto.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "new-england"],
+      "notes": ""
+    },
+    {
+      "id": "photographic-center-northwest",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Photographic Center Northwest",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Seattle",
+        "state": "WA",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "education",
+        "exhibitions"
+      ],
+      "url": "https://pcnw.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "northwest"],
+      "notes": ""
+    },
+    {
+      "id": "harvey-milk-photo-center",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Harvey Milk Photo Center",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "neighborhood": "Castro",
+        "city": "San Francisco",
+        "state": "CA",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "darkroom",
+        "community",
+        "education"
+      ],
+      "url": "https://harveymilkphotocenter.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "west-coast", "darkroom", "community"],
+      "notes": ""
+    },
+    {
+      "id": "light-work",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Light Work",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Syracuse",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "residency",
+        "publishing",
+        "education"
+      ],
+      "url": "https://lightwork.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "residency", "upstate-ny", "publisher"],
+      "notes": "Publishes Contact Sheet. Artist-in-residence program is highly regarded."
+    },
+    {
+      "id": "museum-of-contemporary-photography",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Museum of Contemporary Photography",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Chicago",
+        "state": "IL",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "contemporary",
+        "exhibitions",
+        "education"
+      ],
+      "url": "https://mocp.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["museum", "chicago", "contemporary"],
+      "notes": "Part of Columbia College Chicago."
+    },
+    {
+      "id": "the-image-centre",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "The Image Centre",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "focus_areas": [
+        "photography",
+        "exhibitions",
+        "research",
+        "archives"
+      ],
+      "url": "https://theimagecentre.ca",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["museum", "canada", "archives"],
+      "notes": ""
+    },
+    {
+      "id": "fotografiska",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Fotografiska",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "address": "281 Park Avenue South",
+        "neighborhood": "Flatiron",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "contemporary",
+        "exhibitions"
+      ],
+      "url": "https://fotografiska.com/nyc",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["museum", "nyc", "flatiron", "contemporary"],
+      "notes": "Originally from Stockholm; NYC location opened 2021."
+    },
+    {
+      "id": "visual-studies-workshop",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Visual Studies Workshop",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Rochester",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "artists books",
+        "media arts",
+        "education",
+        "publishing"
+      ],
+      "url": "https://vsw.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["nonprofit", "upstate-ny", "artists-books", "education"],
+      "notes": ""
+    },
+    {
+      "id": "george-eastman-museum",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "George Eastman Museum",
+      "type": "institution",
+      "source": "",
+      "location": {
+        "city": "Rochester",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "film",
+        "archives",
+        "history",
+        "exhibitions"
+      ],
+      "url": "https://www.eastman.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["museum", "upstate-ny", "archives", "history"],
+      "notes": "World's oldest photography museum. Major archive and collection."
+    },
+    {
+      "id": "dashwood-books",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Dashwood Books",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "33 Bond Street",
+        "neighborhood": "NoHo",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "photobooks",
+        "fashion",
+        "art books"
+      ],
+      "url": "https://dashwoodbooks.com",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "noho", "photobooks"],
+      "notes": ""
+    },
+    {
+      "id": "printed-matter",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Printed Matter",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "231 11th Avenue",
+        "neighborhood": "Chelsea",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "artists books",
+        "zines",
+        "photography",
+        "art publications"
+      ],
+      "url": "https://printedmatter.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "chelsea", "artists-books", "zines"],
+      "notes": "Essential for zines, artists' books, and small press photography publications."
+    },
+    {
+      "id": "spaces-corners-at-icp-museum",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Spaces Corners at ICP Museum",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "79 Essex Street",
+        "neighborhood": "Lower East Side",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "photobooks",
+        "art books"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "lower-east-side"],
+      "notes": "Located inside the ICP Museum."
+    },
+    {
+      "id": "aperture-bookstore",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Aperture Bookstore",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "548 West 28th Street",
+        "neighborhood": "Chelsea",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "photography",
+        "photobooks"
+      ],
+      "url": "https://aperture.org/store",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "chelsea"],
+      "notes": "On-site at Aperture Foundation."
+    },
+    {
+      "id": "karma-bookstore",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Karma Bookstore",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "neighborhood": "East Village",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "art books",
+        "photography",
+        "contemporary art"
+      ],
+      "url": "https://karmakarma.org",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "east-village"],
+      "notes": ""
+    },
+    {
+      "id": "mast-books",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Mast Books",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "neighborhood": "East Village",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "art books",
+        "photography",
+        "used books"
+      ],
+      "url": "https://mastbooks.com",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "east-village", "used-books"],
+      "notes": ""
+    },
+    {
+      "id": "mcnally-jackson-books",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "McNally Jackson Books",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "general books",
+        "art books",
+        "photography"
+      ],
+      "url": "https://mcnallyjackson.com",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc"],
+      "notes": "Multiple NYC locations. Good art and photography section."
+    },
+    {
+      "id": "rizzoli-bookstore",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Rizzoli Bookstore",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "1133 Broadway",
+        "neighborhood": "Flatiron",
+        "city": "New York",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "art books",
+        "photography",
+        "design",
+        "architecture"
+      ],
+      "url": "https://rizzolibookstore.com",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "flatiron"],
+      "notes": ""
+    },
+    {
+      "id": "artbook-at-moma-ps1",
+      "created_at": "2026-05-31T00:00:00Z",
+      "updated_at": "2026-05-31T00:00:00Z",
+      "name": "Artbook @ MoMA PS1",
+      "type": "bookstore",
+      "source": "",
+      "location": {
+        "address": "22-25 Jackson Avenue",
+        "neighborhood": "Long Island City",
+        "city": "Queens",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [
+        "art books",
+        "photography",
+        "contemporary art"
+      ],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": ["bookstore", "nyc", "queens", "moma-ps1"],
+      "notes": "Located inside MoMA PS1."
     }
   ]
 }
