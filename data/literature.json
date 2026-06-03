@@ -1811,6 +1811,123 @@
       ],
       "auto_imported": true,
       "isbn": "9780405049385"
+    },
+    {
+      "id": "auto-artisticsideofph00ande",
+      "created_at": "2026-06-03T01:09:10Z",
+      "updated_at": "2026-06-03T01:09:10Z",
+      "title": "Artisticsideofph00Ande",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/artisticsideofph00ande.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-burning-with-desire-the-conception-of-photography",
+      "created_at": "2026-06-03T01:19:49Z",
+      "updated_at": "2026-06-03T01:19:49Z",
+      "title": "Burning with desire the conception of photography",
+      "authors": [
+        "Batchen, Geoffrey"
+      ],
+      "year": 1997,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Burning with desire _ the conception of photography -- Batchen, Geoffrey -- Cambridge, Mass, Massachusetts, 1997 -- Cambridge, Mass_ _ The MIT Press -- isbn13 9780262024273 -- 8b0b244aedad83812cc87de9c8790e24 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780262024273"
+    },
+    {
+      "id": "auto-john-berger-ways-of-seeing-text",
+      "created_at": "2026-06-03T01:19:49Z",
+      "updated_at": "2026-06-03T01:19:49Z",
+      "title": "John Berger Ways of Seeing text",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/John Berger - Ways of Seeing_text.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-literature-and-photography-4s9yovxcuw",
+      "created_at": "2026-06-03T01:19:49Z",
+      "updated_at": "2026-06-03T01:19:49Z",
+      "title": "Literature And Photography 4S9Yovxcuw",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/literature-and-photography-4s9yovxcuw.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photogenicmanipu12bing",
+      "created_at": "2026-06-03T01:19:49Z",
+      "updated_at": "2026-06-03T01:19:49Z",
+      "title": "Photogenicmanipu12Bing",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/photogenicmanipu12bing.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-bourdieu-pierre-photography-a-middle-brow-art",
+      "created_at": "2026-06-03T01:27:05Z",
+      "updated_at": "2026-06-03T01:27:05Z",
+      "title": "Bourdieu Pierre Photography A Middle brow Art",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Bourdieu_Pierre_Photography_A_Middle-brow_Art.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-international-museum-of-photography-at-george-eastman-house",
+      "created_at": "2026-06-03T01:57:51Z",
+      "updated_at": "2026-06-03T01:57:51Z",
+      "title": "International Museum Of Photography At George Eastman House",
+      "authors": [
+        "Dover Publications, Inc_",
+        "International Museum of Photography"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/International Museum Of Photography At George Eastman House -- Dover Publications, Inc_;International Museum of Photography -- re-ed_ Dover -- isbn13 9780486837307 -- ec960e00fcf689c8e97293ca594b4e6a -- Anna’s Arc.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780486837307"
     }
   ]
 }
