@@ -1761,6 +1761,56 @@
       ],
       "auto_imported": true,
       "isbn": "9780405049262"
+    },
+    {
+      "id": "auto-513527-a-treatise",
+      "created_at": "2026-06-03T00:56:19Z",
+      "updated_at": "2026-06-03T00:56:19Z",
+      "title": ".513527.A Treatise",
+      "authors": [],
+      "year": 2015,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/2015.513527.A-Treatise.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-tomwedgwoodfirst00litcrich",
+      "created_at": "2026-06-03T00:56:19Z",
+      "updated_at": "2026-06-03T00:56:19Z",
+      "title": "Tomwedgwoodfirst00Litcrich",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/tomwedgwoodfirst00litcrich.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-twenty-three-years-under-a-skylight-or-life-and",
+      "created_at": "2026-06-03T00:56:19Z",
+      "updated_at": "2026-06-03T00:56:19Z",
+      "title": "Twenty-Three Years Under a Skylight Or, Life and",
+      "authors": [
+        "Rodgers, H_ J_"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Twenty-Three Years Under a Skylight_ Or, Life and -- Rodgers, H_ J_ -- The Literature of photography, New York, New York State, -- New York, Arno -- isbn13 9780405049385 -- 811416deed38e5a08af8f7d319275c38 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780405049385"
     }
   ]
 }
