@@ -1928,6 +1928,70 @@
       ],
       "auto_imported": true,
       "isbn": "9780486837307"
+    },
+    {
+      "id": "auto-amanualphotogra02pricgoog",
+      "created_at": "2026-06-03T13:43:01Z",
+      "updated_at": "2026-06-03T13:43:01Z",
+      "title": "Amanualphotogra02Pricgoog",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/amanualphotogra02pricgoog.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-naturalisticphot00emerrich",
+      "created_at": "2026-06-03T13:43:01Z",
+      "updated_at": "2026-06-03T13:43:01Z",
+      "title": "Naturalisticphot00Emerrich",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/naturalisticphot00emerrich.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photographicstu00pritgoog",
+      "created_at": "2026-06-03T13:43:01Z",
+      "updated_at": "2026-06-03T13:43:01Z",
+      "title": "Photographicstu00Pritgoog",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/photographicstu00pritgoog.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-plain-directions",
+      "created_at": "2026-06-03T13:43:01Z",
+      "updated_at": "2026-06-03T13:43:01Z",
+      "title": "Plain Directions",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/PLAIN DIRECTIONS.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
     }
   ]
 }

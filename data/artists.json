@@ -75661,18 +75661,26 @@
     {
       "id": "terese-conway",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Terese Conway",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Swedish",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "nature photography"
+      ],
+      "why_matter": "Swedish-born fine art photographer based in Carmel-by-the-Sea, California. Grew up in Sweden; studied graphic design at Missouri Southern State College. Former product design and trend professional in Northwest Arkansas; became a full-time photographer in 2020. Work blends nature photography with analog-reminiscent textures, blurring the line between reality and imagination. Arkansas Committee of the National Museum of Women in the Arts Artist Registry (2023\u201325). Rising Photographer recognition from All About Photo (B&W Competition). Monovisions Award Honorable Mention (2019).",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://girlwithoutatripod.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -75973,50 +75981,70 @@
     {
       "id": "jeff-corwin",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Jeff Corwin",
-      "birth_year": null,
+      "birth_year": 1954,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "landscape photography",
+        "commercial photography"
+      ],
+      "why_matter": "Bozeman, Montana-based fine art photographer born June 4, 1954. Began assisting a professional photographer at 18; went independent in 1979. Spent decades as a commercial photographer shooting for aerospace and industrial clients, ad agencies, and as a stringer for Time, Fortune, and Forbes. After 40+ years of commercial work, has fully transitioned to fine art landscape photography \u2014 carrying the same design-grounded vision into western American vistas.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.jeffcorwinphoto.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "sonia-costa",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Sonia Costa",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "portrait photography",
+        "street photography"
+      ],
+      "why_matter": "Northeast Italian photographer temporarily based in Rome. Geography graduate with a lifelong passion for travel and cultural study \u2014 has documented the interrelationship between people and environment across remote regions of the world. Inspired by 20th-century humanist photography; works between documentary and photojournalism. Internationally awarded; work exhibited in solo shows in Italy and group shows in the US, Spain, Italy, Greece, and Japan.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "LensCulture",
+          "url": "https://www.lensculture.com/sonia-costa-2"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "matt-coughlin",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Matt Coughlin",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "commercial photography",
+        "portrait photography"
+      ],
+      "why_matter": "Los Angeles-based self-taught photographer specializing in creative portraiture and fashion. Celebrates the essence and intrinsic beauty of subjects while paying homage to the masters of earlier generations.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -77499,14 +77527,16 @@
     {
       "id": "marina-dego",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Marina Dego",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "photography"
+      ],
+      "why_matter": "Italian contemporary photographer. Listed on All About Photo.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -77694,18 +77724,26 @@
     {
       "id": "rosita-delfino",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Rosita Delfino",
-      "birth_year": null,
+      "birth_year": 1965,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "conceptual photography",
+        "fine art photography"
+      ],
+      "why_matter": "Italian fine art and conceptual photographer born June 23, 1965. Began photography in 2009. Uses photography as a therapeutic tool to express her interior world \u2014 transforming objective reality into dreamlike imagery of women's experiences, the body across space and time. Work characterized by poetic, psychological depth. IPA 2015 Special Prize (New Voice); Premio Art Caff\u00e8 Letterario 2015; multiple international awards and Honorable Mentions. ND Awards 2016 Fine Art Conceptual Honorable Mention.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.rositadelfino.it"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -78526,18 +78564,27 @@
     {
       "id": "maurizio-di-pietro",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Maurizio Di Pietro",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism",
+        "environmental photography"
+      ],
+      "why_matter": "Italian documentary photographer and photojournalism teacher at Factory10. Computer Science graduate (2001). Career began with NGO work in Morocco, Sri Lanka, Guatemala, and the West Bank. Freelance photographer published in National Geographic, Geo France, Der Spiegel, BBC, L'Espresso, and others. Sony World Photography Awards, Pictures of the Year, and Lucie award winner. Environmental Photographer of the Year (2023). ND Awards judge.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.mauriziodipietro.org"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -79404,18 +79451,26 @@
     {
       "id": "phil-duval",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Phil Duval",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Australian",
+      "era": "contemporary",
+      "medium": [
+        "street photography",
+        "travel photography"
+      ],
+      "why_matter": "Adelaide-based Australian self-taught photographer who rekindled his passion for photography over the past decade. Extensive travel through India, Bangladesh, Cuba, Bolivia, Morocco, and across Europe and Asia. Known for candid high-contrast color street photography, particularly of Australian urban environments.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://philduvalphotography.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -80400,18 +80455,27 @@
     {
       "id": "jim-esposito",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Jim Esposito",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "commercial photography",
+        "product photography",
+        "medium format photography"
+      ],
+      "why_matter": "Caldwell, New Jersey-based commercial photographer with 20 years of professional experience. Grew up around photography through his parents' graphic design studio. Clients include Christmas Tree Shops, Cra Z Art, Bed Bath & Beyond, and French's Foods. Also works on conceptual personal photography projects. Immersed in building a 4x5 medium format fine art collection.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.jephoto.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -80767,18 +80831,33 @@
     {
       "id": "pierre-faure",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Pierre Faure",
-      "birth_year": null,
+      "birth_year": 1972,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "street photography"
+      ],
+      "why_matter": "Nice-born French photographer. Studied economics before turning to photography in 2010; member of Hans Lucas Studio (since 2013). Early work in abstract photography (series Rhizomes, Plis, Palimpsests); shifted to social documentary \u2014 documenting a Roma community in \u00cele-de-France (2011\u201312), people in emergency reception centers (2013 onward), and urban trees. Commissioned by the French Ministry of Culture for the Grande Commande Photojournalisme project (France p\u00e9riph\u00e9rique, Nouvelle-Aquitaine). Featured in L'Oeil de la Photographie.",
+      "key_works": [
+        {
+          "title": "France p\u00e9riph\u00e9rique",
+          "year": null,
+          "url": null,
+          "notes": "French Ministry of Culture Grande Commande Photojournalisme commission, Nouvelle-Aquitaine"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://pierre-faure.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -80824,18 +80903,40 @@
     {
       "id": "jeanpierre-favreau",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Jean-Pierre Favreau",
-      "birth_year": null,
+      "birth_year": 1940,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "street photography",
+        "documentary photography",
+        "black and white photography"
+      ],
+      "why_matter": "La Rochelle-born French photographer based in Paris since 1962. Joined the Viva agency in 1970. Traveled extensively through the Americas and Southeast Asia (1970\u20131980); later turned his focus to urban portraits \u2014 especially in Cape Verde (1985\u20131991), Havana (1991\u20131998, book Rue Cara\u00efbes), and Japan (2001\u20132016). Work \u2014 primarily black and white \u2014 freezes passersby in intimate, dreamy street moments. Work in the M\u00e9diath\u00e8que du patrimoine et de la photographie and the CNAP (France). Five Continents Editions published Passagers.",
+      "key_works": [
+        {
+          "title": "Rue Cara\u00efbes",
+          "year": 1999,
+          "url": null,
+          "notes": "Book on Havana; published by En Vues"
+        },
+        {
+          "title": "Passagers",
+          "year": null,
+          "url": null,
+          "notes": "Published by Five Continents Editions"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "http://www.jpfavreau.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -82095,14 +82196,17 @@
     {
       "id": "john-francis",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "John Francis",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "landscape photography",
+        "fine art photography"
+      ],
+      "why_matter": "Boise, Idaho-based fine art landscape photographer. Studied at Kansas City Art Institute; BS from University of Cincinnati; MS in Communication from Florida State University. Taught photography at Boise State University and the College of Idaho. Work explores the parameters of landscape as both physical space and cultural artifact. Exhibited in the US, Japan, and Germany.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -82873,14 +82977,17 @@
     {
       "id": "rempo-gaola",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Rempo Gaola",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "experimental photography"
+      ],
+      "why_matter": "French photographer known for ghostly, atmospheric imagery combining blurry exposures, sepia tones, black and white, and superimposed layers to evoke memory, nostalgia, and the overlap of past and present. Featured in L'Oeil de la Photographie.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -83292,14 +83399,18 @@
     {
       "id": "lucianio-gerini",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Lucianio Gerini",
-      "birth_year": null,
+      "birth_year": 1966,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Italian",
+      "era": "contemporary",
+      "medium": [
+        "architectural photography",
+        "landscape photography",
+        "still life photography"
+      ],
+      "why_matter": "Rome-born Italian photographer and Civil Engineer/Geographer. Began photography as a child, taught by his father who was also a photographer. Work focuses on lines, lights, and their interaction with shapes \u2014 primarily buildings, landscapes, and still life. Active contributor to photography platforms and publications including Fuji X Passion.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -83368,14 +83479,18 @@
     {
       "id": "paul-gibert",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Paul Gibert",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "street photography",
+        "landscape photography",
+        "black and white photography"
+      ],
+      "why_matter": "Los Angeles and South American-based photographer. Philosophy BA from St. John's College (Maryland). Began freelance press photography in the mid-1990s after workshops with prestigious photographers; contributed to local and national newspapers, press agencies, and magazines. Black-and-white urban and nature work captures mood and inner reflection rather than pure documentation. Represented by Volakis Gallery.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -85633,14 +85748,16 @@
     {
       "id": "maxine-harraway",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:17:00Z",
       "name": "Maxine Harraway",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "British",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography"
+      ],
+      "why_matter": "British fine art photographer known for shadow and light photography. Featured in All About Photo (25 Winning Photographers Who Masterfully Captured the Art of Shadows, 2025). Active presence on Flickr with 480+ photographs.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -86500,36 +86617,52 @@
     {
       "id": "sandy-hill",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Sandy Hill",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "portrait photography",
+        "fine art photography"
+      ],
+      "why_matter": "Northeastern Massachusetts-based fine art photographer. BFA in Narrative Documentary Editorial Photography from Rochester Institute of Technology. Former news photographer for daily newspapers and wire services in the greater Boston area; sole PR photographer at the University of Rochester. Current work explores portraiture and fine art photography. Solo exhibitions at the Griffin Museum of Photography (The Gift, 2021\u201322). Featured in Lenscratch and The Center for Fine Art Photography juried shows.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Griffin Museum",
+          "url": "https://griffinmuseum.org/visionary-sandy-hill-american-lawn-decor/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "virginia-hines",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Virginia Hines",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "street photography"
+      ],
+      "why_matter": "San Francisco-based American street photographer and author. Studied photography at Rice University with Geoff Winningham; later with Harvey Stein, Bruce Gilden, and Alex Webb. Worked part-time for her family's local newspaper from high school. Frequent contributor to Street Photography Magazine (featured during their Year of Women Photographers, 2021). Wrote the introductory essay for Harvey Stein's Coney Island People: 50 Years (Schiffer, 2022). Exhibited in group shows across the US, Europe, and South America.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.virginiahines.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -86689,15 +86822,25 @@
     {
       "id": "stephen-hoffman",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Stephen Hoffman",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "black and white photography"
+      ],
+      "why_matter": "New York-based documentary photographer who spent more than a decade documenting the people living in the housing projects of Coney Island. Began photographing homeless people while volunteering with the Coalition for the Homeless in the 1990s. Trained at ICP. Influences include Bruce Davidson, Ansel Adams, and W. Eugene Smith. Works primarily in black and white. Solo exhibition Coney Island: Beyond the Boardwalk at All About Photo.",
+      "key_works": [
+        {
+          "title": "Coney Island: Beyond the Boardwalk",
+          "year": null,
+          "url": null,
+          "notes": "Solo exhibition documenting Coney Island housing project residents"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
       "external_links": [],
@@ -86744,18 +86887,26 @@
     {
       "id": "thomas-hofmann",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Thomas Hofmann",
-      "birth_year": null,
+      "birth_year": 1974,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "German",
+      "era": "contemporary",
+      "medium": [
+        "architectural photography",
+        "fine art photography"
+      ],
+      "why_matter": "Berlin/Brussels-based German photographer born in East Germany (1974). Tax lawyer by training; passion for architectural fine art photography led him to pursue it seriously. Seeks the extraordinary angle and the impressive moment in built environments. Annual Photography Awards Architecture Honorable Mention (2019). Splits time between Berlin and Brussels for professional reasons.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.photofineartist.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -86830,18 +86981,26 @@
     {
       "id": "lisa-holden",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Lisa Holden",
-      "birth_year": null,
+      "birth_year": 1961,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "British",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "mixed media photography"
+      ],
+      "why_matter": "British-born, Amsterdam-based artist born in Camberwell, London (1961). BA in English Literature (Leeds); MA in English Language (VU Amsterdam); BFA (Rietveld Academy Amsterdam); MFA (Ateliers Arnhem). Former painter; turned to photography to document her adopted family and eventually herself. Creates complex layered works combining photography, painting, drawing, and digital manipulation in up to 60 stages \u2014 each piece exploring displacement, adoption, and identity reinvention. Work in collections at the Peabody Essex Museum (Salem); cover of Dutch translations of 2004 Nobel laureate Elfriede Jelinek's novels.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "LA Noble Gallery",
+          "url": "https://www.lauraannnoble.com/lisa-holden/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -87127,18 +87286,34 @@
     {
       "id": "james-houston",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "James Houston",
-      "birth_year": null,
+      "birth_year": 1965,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Australian",
+      "era": "contemporary",
+      "medium": [
+        "beauty photography",
+        "celebrity photography",
+        "fine art photography"
+      ],
+      "why_matter": "New York-based Australian beauty and celebrity photographer. Grew up in the Australian outback; started photography while modeling in Tokyo in the early 1980s. Shot for Australian Vogue and Oyster before moving to NYC in 1999. Advertising clients include L'Or\u00e9al Paris, GAP, Donna Karan, Hugo Boss, and Givenchy. Background as sculptor shapes his graphic visual style. MOVE (PowerHouse Books, 2006) raised nearly $500,000 for HIV/AIDS charities with support from Elton John, Hugh Jackman, and Baz Luhrmann. Five award-winning international books published.",
+      "key_works": [
+        {
+          "title": "MOVE",
+          "year": 2006,
+          "url": null,
+          "notes": "PowerHouse Books; raised ~$500,000 for HIV/AIDS charities"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.houstonphoto.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -88799,18 +88974,34 @@
     {
       "id": "jamie-johnson",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Jamie Johnson",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "wet plate collodion photography",
+        "portrait photography"
+      ],
+      "why_matter": "Brooklyn-born documentary photographer and fine artist specializing in children. Trained in acting headshots at NYU before transitioning to documentary photography of children globally \u2014 from Ecuadorian rainforest tribes to Mongolian eagle hunters, Irish Travellers, and Gypsy kids in France. Monograph Growing Up Travelling (Kehrer Verlag, 2020) won dozens of best photobook awards. Julia Margaret Cameron Portfolio Award and Spider B&W Photography Award winner. Work in permanent collections at the Hammer Museum (LA) and the Archaeology Museum (Alabama).",
+      "key_works": [
+        {
+          "title": "Growing Up Travelling",
+          "year": 2020,
+          "url": null,
+          "notes": "Monograph; Kehrer Verlag; won dozens of best photobook awards"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.jamiejohnsonphotography.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -89391,18 +89582,30 @@
     {
       "id": "neil-kremer-cory-johnson",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Neil Kremer & Cory Johnson",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "portrait photography",
+        "advertising photography"
+      ],
+      "why_matter": "Los Angeles-based collaborative photography duo. Neil Kremer (Rochester, NY) and Cory Johnson (Iowa) formed Kremer/Johnson around 2012\u20132013 after unrelated careers in technical apparel design and video post-production. Known for character-based portraits and narrative-driven scenes for editorial, corporate, and advertising clients. 30+ major photography awards. LensCulture Portrait Awards (2018). AAP Magazine #2 Faces. Exhibited at ICP. Represented by Heather Elder.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.kremerjohnson.com"
+        },
+        {
+          "label": "Heather Elder Represents",
+          "url": "https://heatherelder.com/talent/kremer-johnson-portfolios"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -92614,18 +92817,39 @@
     {
       "id": "richard-le-manz",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Richard Le Manz",
-      "birth_year": null,
+      "birth_year": 1971,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Spanish",
+      "era": "contemporary",
+      "medium": [
+        "conceptual photography",
+        "environmental photography"
+      ],
+      "why_matter": "Le\u00f3n-based Spanish photographer and visual artist born in Toledo (1971). Industrial Engineering background. Developed his own conceptual approach called Philography (Photography + Philosophy). Work uses everyday elements and minimalist compositions loaded with symbolism, irony, and social critique \u2014 primarily focused on environmental and climate crisis. Major projects: Habitat, beyond photography (2018), In Our Hands, and Decisive Moment. Featured in L'Oeil de la Photographie. Multiple national and international awards.",
+      "key_works": [
+        {
+          "title": "Habitat, beyond photography",
+          "year": 2018,
+          "url": null,
+          "notes": "First major project; environmental conceptual series"
+        },
+        {
+          "title": "In Our Hands",
+          "year": null,
+          "url": null,
+          "notes": "Reflection on humanity's intrinsic connection with nature"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.richardlemanz.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -92969,14 +93193,16 @@
     {
       "id": "kojo-leon",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Kojo Leon",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "photography"
+      ],
+      "why_matter": "Contemporary photographer. Listed on All About Photo. Limited public biographical information available.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -92987,14 +93213,16 @@
     {
       "id": "yves-lonard",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:15:07Z",
       "name": "Yves L\u00e9onard",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "photography"
+      ],
+      "why_matter": "Contemporary French photographer. Listed on All About Photo. Limited public biographical information available.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -94020,18 +94248,33 @@
     {
       "id": "steeve-luncker",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Steeve Luncker",
-      "birth_year": null,
+      "birth_year": 1969,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Swiss",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "photojournalism"
+      ],
+      "why_matter": "Geneva-based Swiss photographer born in 1969. Studied at the Photography School in Vevey; member of Agence VU' since 2000. Work focuses on human vulnerability, social taboos, and the limits of photographic representation. Best known for A jeudi, 15 heures \u2014 a two-year face-to-face portrait project documenting Xavier, a young man living with HIV, until his death. Won the Nicolas Bouvier Prize (2012) for this series. Work produced in black-and-white film with digital post-processing.",
+      "key_works": [
+        {
+          "title": "\u00c0 jeudi, 15 heures",
+          "year": null,
+          "url": null,
+          "notes": "Nicolas Bouvier Prize 2012; two-year documentary portrait of Xavier, who had HIV"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Agence VU'",
+          "url": "https://agencevu.com/en/photographer/steeve-iuncker/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -94821,18 +95064,38 @@
     {
       "id": "liam-man",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Liam Man",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "British",
+      "era": "contemporary",
+      "medium": [
+        "aerial photography",
+        "light painting photography",
+        "landscape photography"
+      ],
+      "why_matter": "UK-based fine art aerial photographer and Sony and Epson Ambassador. Self-taught; specializes in drone-based aerial light painting, illuminating landscapes at night to reveal hidden textures and forms. Named Open Photographer of the Year at the Sony World Photography Awards. Environmental advocate \u2014 his project Icebreaker documents disappearing glaciers across Switzerland, France, Chile, and Iceland; selected for the 2025 UN World Expo in Japan. Work published in National Geographic, CNN, BBC, and The New York Times. Exhibited across Europe, Asia, and North America.",
+      "key_works": [
+        {
+          "title": "Icebreaker",
+          "year": null,
+          "url": null,
+          "notes": "Glacier documentation project; selected for 2025 UN World Expo, Japan"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.theliamman.com"
+        },
+        {
+          "label": "World Photography Organisation",
+          "url": "https://www.worldphoto.org/team-profile/liam-man-united-kingdom"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -94876,18 +95139,33 @@
     {
       "id": "michael-philip-manheim",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Michael Philip Manheim",
-      "birth_year": null,
+      "birth_year": 1940,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "documentary photography",
+        "multiple exposure photography"
+      ],
+      "why_matter": "Canton, Ohio-born American photographer with a professional career since 1969. Studied Biosystems Engineering at the University of Pennsylvania. Began as a documentary photographer; developed a signature technique of layering whole movement phases onto a single film frame \u2014 his Rhythm from Within series. Contributed to the EPA's DOCUMERICA project. Artist in Residence at Bates College and Phillips Exeter Academy. Work in the Library of Congress, National Archives, International Photography Hall of Fame, and Danforth Museum of Art.",
+      "key_works": [
+        {
+          "title": "Rhythm from Within",
+          "year": null,
+          "url": null,
+          "notes": "Signature multiple-exposure series layering movement phases onto single frames"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Griffin Museum",
+          "url": "https://griffinmuseum.org/show/michael-manheim-re%E2%80%A2flex%E2%80%A2ive/"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -94962,18 +95240,40 @@
     {
       "id": "steven-stanley-manolakis",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:13:57Z",
       "name": "Steven Stanley Manolakis",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "Australian",
+      "era": "contemporary",
+      "medium": [
+        "aerial photography",
+        "landscape photography",
+        "medium format photography"
+      ],
+      "why_matter": "Australian fine art aerial landscape photographer born in America, now based in Australia. Began in 2018 after encountering Brooke Holm's salt field photographs. Philosophy student at Macquarie University (Sydney); work inspired by Existentialist philosophy and explores longing, unrequited love, and human inner space. Hires fixed-wing aircraft and helicopters; shoots medium format. 150+ international awards. Semi-finalist, Head On Photo Awards (2023). Finalist, Australian Geographic Nature Photographer of the Year (2020).",
+      "key_works": [
+        {
+          "title": "The Shimmer",
+          "year": 2018,
+          "url": null,
+          "notes": "First aerial fine art work, over Shark Bay, Western Australia"
+        },
+        {
+          "title": "Physis",
+          "year": 2018,
+          "url": null,
+          "notes": "Aerial series over Shark Bay, Western Australia"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://stevenstanleymanolakis.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -95008,36 +95308,53 @@
     {
       "id": "julio-marchamalo",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:12:49Z",
       "name": "Julio Marchamalo",
-      "birth_year": null,
+      "birth_year": 1994,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "Spanish",
+      "era": "contemporary",
+      "medium": [
+        "street photography",
+        "color photography"
+      ],
+      "why_matter": "Madrid-based Spanish color street photographer, sculptor, and science fiction writer born on Book Day (April 23) in 1994. Studied Physics; son of writer and journalist parents. Work uses light, shadow, and color as three structural pillars \u2014 transforming familiar Madrid corners with the play of natural light. Published in Street Photography Gallery and Docu Magazine.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.juliomarchamalo.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
     {
       "id": "philippe-marchand",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:12:49Z",
       "name": "Philippe Marchand",
-      "birth_year": null,
+      "birth_year": 1961,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "French",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "landscape photography",
+        "black and white photography"
+      ],
+      "why_matter": "Nantes-based self-taught French photographer born in 1961. Began at 16 with a borrowed Zenith camera; influenced by Jean-Loup Sieff. Specializes in panoramic black-and-white work on the relationship between man and the sea. Photo of the Year Award (2008). Collaborates with advertising agencies for major brands; work regularly published in the international press. Adobe Stock featured artist.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.philippemarchandphotography.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
@@ -95442,14 +95759,17 @@
     {
       "id": "john-martinez",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:12:49Z",
       "name": "John Martinez",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "portrait photography",
+        "street photography"
+      ],
+      "why_matter": "American photographer with a studio portrait and street photography practice. Work is interpretive \u2014 melding the photographer's visual personality with the sitter's essence to create unique atmosphere. Also documents San Antonio street life, capturing singular moments. Prefers the photobook as a medium for visual narrative.",
       "key_works": [],
       "literature_ids": [],
       "gallery_ids": [],
@@ -97681,18 +98001,34 @@
     {
       "id": "mary-anne-mitchell",
       "created_at": "2026-05-04T03:01:36Z",
-      "updated_at": "2026-05-04T03:01:36Z",
+      "updated_at": "2026-06-03T17:12:49Z",
       "name": "Mary Anne Mitchell",
       "birth_year": null,
       "death_year": null,
-      "nationality": "",
-      "era": "",
-      "medium": [],
-      "why_matter": "",
-      "key_works": [],
+      "nationality": "American",
+      "era": "contemporary",
+      "medium": [
+        "fine art photography",
+        "wet plate collodion photography",
+        "large format photography"
+      ],
+      "why_matter": "Atlanta-based fine art photographer. BFA in Photography from the University of Georgia (1982). Works across digital, large format B&W film, and wet plate collodion \u2014 a process she uses for her ethereal portrait series Meet Me in My Dreams. Imagery reflects her Southern roots with a mysterious, dreamlike quality. Julia Margaret Cameron Award finalist (8th Edition); invited to the 4th Berlin Biennial of Photography. Work in private and corporate collections in the US, Dubai, Taiwan, and Canada. Represented by Thomas Deans Fine Art.",
+      "key_works": [
+        {
+          "title": "Meet Me in My Dreams",
+          "year": null,
+          "url": null,
+          "notes": "Wet plate collodion portrait series"
+        }
+      ],
       "literature_ids": [],
       "gallery_ids": [],
-      "external_links": [],
+      "external_links": [
+        {
+          "label": "Official website",
+          "url": "https://www.maryannemitchellphotography.com"
+        }
+      ],
       "tags": [],
       "notes": ""
     },
