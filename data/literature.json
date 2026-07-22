@@ -1992,6 +1992,2497 @@
       ],
       "auto_imported": true,
       "isbn": ""
+    },
+    {
+      "id": "auto-a-history-of-photography-in-50-cameras",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "A History of Photography in 50 Cameras",
+      "authors": [
+        "Michael Pritchard"
+      ],
+      "year": 2014,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A History of Photography in 50 Cameras -- Michael Pritchard -- London, New York, England, 2014 -- Bloomsbury Publishing -- isbn13 9781472575388 -- 345a60a07e6524c9a066d9effc2ed479 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781472575388"
+    },
+    {
+      "id": "auto-artofretouching00ourdiala",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Artofretouching00Ourdiala",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/artofretouching00ourdiala.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-artpracticeofsil00robirich",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Artpracticeofsil00Robirich",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/artpracticeofsil00robirich.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-artprinciplesinp00beck",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Artprinciplesinp00Beck",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/artprinciplesinp00beck.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-b2930488x",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "B2930488X",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/b2930488x.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-bisbee-a-history-and-practice-of-daguerreotyping",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Bisbee, A. ( ) History and Practice of Daguerreotyping",
+      "authors": [],
+      "year": 1853,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Bisbee, A. (1853) History and Practice of Daguerreotyping.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-cameraashistoria00gowe",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Cameraashistoria00Gowe",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/cameraashistoria00gowe.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-chemistryoflight00voge-0",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Chemistryoflight00Voge 0",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/chemistryoflight00voge_0.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-cu31924030709483",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Cu31924030709483",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/cu31924030709483.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-historyhandbooko00tissuoft",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Historyhandbooko00Tissuoft",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/historyhandbooko00tissuoft.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-infrared-ultraviolet-photography",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Infrared Ultraviolet Photography",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/infrared-ultraviolet-photography.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-practiceofphotog00dela",
+      "created_at": "2026-06-04T17:17:50Z",
+      "updated_at": "2026-06-04T17:17:50Z",
+      "title": "Practiceofphotog00Dela",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/practiceofphotog00dela.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "heiferman-2012-photography-changes-everything",
+      "created_at": "2026-06-04T17:26:18Z",
+      "updated_at": "2026-06-04T17:26:18Z",
+      "title": "Photography Changes Everything",
+      "notes": null,
+      "year": 2012,
+      "type": "pdf",
+      "pdf_path": "pdfs/Photography Changes Everything -- edited by Marvin Heiferman; foreword by Merry Foresta -- New York, Washington, D_C, New York State, 2012 -- Aperture -- isbn13 9781597111997 -- 33ea0b8840d055e16e13b912bdcf9545 --.pdf",
+      "reading_status": "reading",
+      "description": null,
+      "authors": [
+        "edited by Marvin Heiferman",
+        "foreword by Merry Foresta"
+      ]
+    },
+    {
+      "id": "auto-0892368055",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "0892368055",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/0892368055.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-american-photography-and-the-american-dream-cultural",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "American Photography and the American Dream (Cultural",
+      "authors": [
+        "Guimond, James"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/American Photography and the American Dream (Cultural -- Guimond, James -- Cultural studies of the United States, Chapel Hill, North -- Chapel Hill _ -- isbn13 9780807819463 -- dc6b35039fc8cfb6dd15755b5e023e16 -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780807819463"
+    },
+    {
+      "id": "auto-ansel-adams-an-american-place-1936",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "Ansel Adams an American Place, 1936",
+      "authors": [
+        "Stillman, Andrea Gray, Adams, Ansel, 1902-1984",
+        "American"
+      ],
+      "year": 1982,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Ansel Adams _ an American Place, 1936 -- Stillman, Andrea Gray, Adams, Ansel, 1902-1984; American -- Supplement to the archive, Tucson, 1982 -- Tucson -- isbn13 9780938262060 -- 416bd7dd778f1d55476a757eabdf32ce --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780938262060"
+    },
+    {
+      "id": "auto-applied-photographic-theory-wiley-series-on-photographic",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "Applied photographic theory (Wiley series on photographic",
+      "authors": [
+        "Kowaliski, Paweł, 1908-"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Applied photographic theory (Wiley series on photographic -- Kowaliski, Paweł, 1908- -- Wiley series on photographic science and technology and the -- isbn13 9780471506003 -- 43305626b24b7d488c43f674209f66bc -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780471506003"
+    },
+    {
+      "id": "auto-merewether-charles-ed-the-archive",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "Merewether Charles ed The Archive",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Merewether_Charles_ed_The_Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-american-tintype",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "The American tintype",
+      "authors": [
+        "Rinhart, Floyd, Rinhart, Marion",
+        "Wagner, Robert W"
+      ],
+      "year": 1999,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The American tintype -- Rinhart, Floyd, Rinhart, Marion; Wagner, Robert W -- Columbus, Ohio, 1999 -- Columbus _ Ohio State University Press -- isbn13 9780814208069 -- 291000d2d0b1d70eb8b65a483ba86be0 -- Anna’s Arc.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780814208069"
+    },
+    {
+      "id": "auto-the-artificial-of-the-real-anton-josef-tr-ka-edward",
+      "created_at": "2026-06-06T17:53:51Z",
+      "updated_at": "2026-06-06T17:53:51Z",
+      "title": "The Artificial of the real Anton Josef Trčka - Edward",
+      "authors": [
+        "Trčka, Anton Josef, 1893-1940_, Weston, Edward Henry_"
+      ],
+      "year": 1998,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Artificial of the real_ Anton Josef Trčka - Edward -- Trčka, Anton Josef, 1893-1940_, Weston, Edward Henry_, -- Catalogue -- 1_2, 1998_, Katalog -- isbn13 9783931141882 -- 3eab89bd0bc89ef7a4e329e04e47ade9 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9783931141882"
+    },
+    {
+      "id": "auto-essay-on-art-and-photography",
+      "created_at": "2026-06-06T17:56:30Z",
+      "updated_at": "2026-06-06T17:56:30Z",
+      "title": "Essay on art and photography",
+      "authors": [
+        "A_ V_ Sutton"
+      ],
+      "year": 2023,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Essay on art and photography -- A_ V_ Sutton -- 2023 -- e2b042424cab1a5529a7c7e88887de14 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-art-and-photography-themes-movements-s",
+      "created_at": "2026-06-10T02:11:13Z",
+      "updated_at": "2026-06-10T02:11:13Z",
+      "title": "Art and Photography (Themes & Movements S )",
+      "authors": [
+        "edited by David Campany_, Campany, David"
+      ],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Art and Photography (Themes & Movements S_) -- edited by David Campany_, Campany, David -- 2003, 2003 -- Phaidon Press Ltd -- isbn13 9780714842868 -- eabb8f5e289ef1fd9524158cdf95ada6 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780714842868"
+    },
+    {
+      "id": "auto-art-and-photography-forerunners-and-influences-selected",
+      "created_at": "2026-06-10T02:11:13Z",
+      "updated_at": "2026-06-10T02:11:13Z",
+      "title": "Art and photography forerunners and influences selected",
+      "authors": [
+        "Schwarz, Heinrich, 1894-1974, Parker, William E_ (William"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Art and photography _ forerunners and influences _ selected -- Schwarz, Heinrich, 1894-1974, Parker, William E_ (William -- Rochester, N_Y_, Layton, -- isbn13 9780879051884 -- bb9fe85832beda73fb87ecb72b50ccdf -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780879051884"
+    },
+    {
+      "id": "auto-art-history-of-photography-volker-kahmen-translated-by",
+      "created_at": "2026-06-10T02:11:13Z",
+      "updated_at": "2026-06-10T02:11:13Z",
+      "title": "Art history of photography Volker Kahmen ; translated by",
+      "authors": [
+        "Kahmen, Volker, 1939- author, Translation of_ Kahmen"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Art history of photography _ Volker Kahmen ; translated by -- Kahmen, Volker, 1939- author, Translation of_ Kahmen, -- A Studio book, New York, New -- isbn13 9780670134373 -- f7bf55607adcee7948392a3673a3ec56 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780670134373"
+    },
+    {
+      "id": "auto-artinphotography00holm",
+      "created_at": "2026-06-10T02:11:13Z",
+      "updated_at": "2026-06-10T02:11:13Z",
+      "title": "Artinphotography00Holm",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/artinphotography00holm.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-photography-and-cinema-reaktion-books-exposures",
+      "created_at": "2026-06-10T02:11:13Z",
+      "updated_at": "2026-06-10T02:11:13Z",
+      "title": "Photography and Cinema (Reaktion Books - Exposures)",
+      "authors": [
+        "David Campany"
+      ],
+      "year": 2008,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography and Cinema (Reaktion Books - Exposures) -- David Campany -- Reaktion Books Ltd_, London, 2008 -- Reaktion Books -- isbn13 9781282796171 -- 055e85bb0df32df9230ef929864b24c4 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781282796171"
+    },
+    {
+      "id": "auto-black-and-white-field-guide",
+      "created_at": "2026-06-10T02:12:19Z",
+      "updated_at": "2026-06-10T02:12:19Z",
+      "title": "Black and White Field Guide",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Black-and-White-Field-Guide.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-ebooksclub-org-creative-black-and-white-photography-advance",
+      "created_at": "2026-06-10T02:19:08Z",
+      "updated_at": "2026-06-10T02:19:08Z",
+      "title": "Ebooksclub Org Creative Black And White Photography Advance Camera And Darkroom Techniques",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/ebooksclub-org__creative_black_and_white_photography__advance_camera_and_darkroom_techniques.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-sl-charlottecotton",
+      "created_at": "2026-06-10T02:19:08Z",
+      "updated_at": "2026-06-10T02:19:08Z",
+      "title": "SL charlottecotton",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/SL_charlottecotton.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-art-of-the-american-snapshot-1888-1978-from-the",
+      "created_at": "2026-06-10T02:23:39Z",
+      "updated_at": "2026-06-10T02:23:39Z",
+      "title": "The art of the American snapshot 1888-1978, from the",
+      "authors": [
+        "Greenough, Sarah, 1951-, Waggoner, Diane",
+        "Kennel, Sarah"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/__The__ art of the American snapshot 1888-1978, from the -- Greenough, Sarah, 1951-, Waggoner, Diane; Kennel, Sarah; -- Washington [D_C_], Princeton, -- isbn13 9780691133683 -- c909a53f22903fb8e238846ed40c098c -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780691133683"
+    },
+    {
+      "id": "auto-art-photography-now",
+      "created_at": "2026-06-10T02:48:28Z",
+      "updated_at": "2026-06-10T02:48:28Z",
+      "title": "Art photography now",
+      "authors": [
+        "Bright, Susan, 1969-"
+      ],
+      "year": 2005,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Art photography now -- Bright, Susan, 1969- -- 1st Aperture ed, New York, New York State, October 15, 2005 -- New York _ Aperture -- isbn13 9781597110266 -- 7d5d4fee213949c6cbb6c2e2aa3513e0 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781597110266"
+    },
+    {
+      "id": "auto-art-principles-in-portrait-photography-composition",
+      "created_at": "2026-06-10T02:48:28Z",
+      "updated_at": "2026-06-10T02:48:28Z",
+      "title": "Art principles in portrait photography; composition,",
+      "authors": [
+        "Beck, Walter"
+      ],
+      "year": 1713,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Art principles in portrait photography; composition, -- Beck, Walter , 1864-1954 -- The Literature of photography, New York, New York State, -- New -- isbn13 9780405048890 -- b33143a1713db2182dc540a8b30683f0 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780405048890"
+    },
+    {
+      "id": "auto-the-artist-and-the-camera-degas-to-picasso-san-francisco",
+      "created_at": "2026-06-10T02:48:28Z",
+      "updated_at": "2026-06-10T02:48:28Z",
+      "title": "The artist and the camera Degas to Picasso [San Francisco",
+      "authors": [
+        "Kosinski, Dorothy M, San Francisco Museum of Modern Art"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The artist and the camera _ Degas to Picasso_ [San Francisco -- Kosinski, Dorothy M, San Francisco Museum of Modern Art; -- Dallas, TX, New Haven, -- isbn13 9780300081688 -- 37c2576bd8ad910b23aca09ac41720aa -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780300081688"
+    },
+    {
+      "id": "auto-as-i-remember",
+      "created_at": "2026-06-10T03:00:47Z",
+      "updated_at": "2026-06-10T03:00:47Z",
+      "title": "As I remember;",
+      "authors": [
+        "Genthe, Arnold"
+      ],
+      "year": 1936,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/As I remember; -- Genthe, Arnold, 1869-1942 -- New York, New York State, 1936 -- New York, Reynal & Hitchcock -- oclc 1147732226 -- 012427460cf9f6bc5a9d249528950c31 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-asmp-professional-business-practices-in-photography",
+      "created_at": "2026-06-10T03:00:47Z",
+      "updated_at": "2026-06-10T03:00:47Z",
+      "title": "ASMP Professional Business Practices in Photography",
+      "authors": [
+        "by the American Society of Media Photographers",
+        "[edited by"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/ASMP Professional Business Practices in Photography -- by the American Society of Media Photographers; [edited by -- Seventh edition, New York, NY, -- isbn13 9781581154979 -- a808ec0551ae1fc41758da062362c512 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781581154979"
+    },
+    {
+      "id": "auto-atget-s-seven-albums-yale-publications-in-the-history-of",
+      "created_at": "2026-06-10T03:00:47Z",
+      "updated_at": "2026-06-10T03:00:47Z",
+      "title": "Atget's Seven Albums (Yale Publications in the History of",
+      "authors": [
+        "Molly Nesbit",
+        "Eugène Atget"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Atget's Seven Albums (Yale Publications in the History of -- Molly Nesbit; Eugène Atget -- Yale publications in the history of art, Yale publications -- isbn13 9780300035803 -- 447c424ea679c7db6ad2d77c679a518d -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780300035803"
+    },
+    {
+      "id": "auto-the-self-in-black-and-white-race-and-subjectivity-in",
+      "created_at": "2026-06-10T03:00:47Z",
+      "updated_at": "2026-06-10T03:00:47Z",
+      "title": "The Self in Black and White Race and Subjectivity in",
+      "authors": [
+        "Duganne, Erina"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Self in Black and White_ Race and Subjectivity in -- Duganne, Erina -- Interfaces _ studies in visual culture, Interfaces, studies -- Hanover, -- isbn13 9781584658023 -- e4bb8ce2a4e609f8a800a6aa1a51fc96 -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781584658023"
+    },
+    {
+      "id": "auto-an-eclectic-focus-photographs-from-the-vernon-collection",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "An eclectic focus photographs from the Vernon collection ;",
+      "authors": [
+        "Penelope Salinger",
+        "Leonard Vernon",
+        "Marjorie Vernon"
+      ],
+      "year": 1999,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/An eclectic focus _ photographs from the Vernon collection ; -- Penelope Salinger; Leonard Vernon; Marjorie Vernon; -- Santa Barbara, Calif, 1999 -- isbn13 9780899511023 -- 21240682bb5577ee27102b789c40001d --  (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780899511023"
+    },
+    {
+      "id": "auto-an-eclectic-focus-photographs-from-the-vernon-collection-1",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "An eclectic focus photographs from the Vernon collection ;",
+      "authors": [
+        "Penelope Salinger",
+        "Leonard Vernon",
+        "Marjorie Vernon"
+      ],
+      "year": 1999,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/An eclectic focus _ photographs from the Vernon collection ; -- Penelope Salinger; Leonard Vernon; Marjorie Vernon; -- Santa Barbara, Calif, 1999 -- isbn13 9780899511023 -- 21240682bb5577ee27102b789c40001d -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780899511023"
+    },
+    {
+      "id": "auto-august-sander-citizens-of-the-twentieth-century-portrait",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "August Sander citizens of the twentieth century portrait",
+      "authors": [
+        "August Sander",
+        "edited by Gunther Sander",
+        "text by Ulrich"
+      ],
+      "year": 1986,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/August Sander _ citizens of the twentieth century _ portrait -- August Sander; edited by Gunther Sander; text by Ulrich -- Reprint, 1986 -- MIT Press; -- isbn13 9780262192484 -- afbef0a4082eb9c12bb799bae0326474 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780262192484"
+    },
+    {
+      "id": "auto-august-sander-photographies-reproduites-en-duotone-notices",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "August Sander photographies reproduites en duotone, notices",
+      "authors": [
+        "Susanne Lange",
+        "August Sander"
+      ],
+      "year": 2008,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/August Sander_ photographies reproduites en duotone, notices -- Susanne Lange; August Sander -- Photo poche, Quatrième édition, Arles, 2008 -- ACTES -- isbn13 9782742777631 -- 96b318e64d12ab88f4f46a393db3f01a -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9782742777631"
+    },
+    {
+      "id": "auto-in-focus-august-sander-photographs-from-the-j-paul-getty",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "In Focus August Sander Photographs from the J Paul Getty",
+      "authors": [
+        "Sander, August, J_ Paul Getty Museum"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/In Focus_ August Sander_ Photographs from the J_ Paul Getty -- Sander, August, J_ Paul Getty Museum -- In focus (J_ Paul Getty Museum), Los Angeles, -- isbn13 9780892365678 -- aff9042c2a5626dedcd661b4099c2aa4 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780892365678"
+    },
+    {
+      "id": "auto-sehp-aag-jan",
+      "created_at": "2026-06-15T16:09:56Z",
+      "updated_at": "2026-06-15T16:09:56Z",
+      "title": "Sehp Aag Jan",
+      "authors": [],
+      "year": 2026,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/sehp-aag-jan-2026.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-artificial-light-photography-basic-photo-5",
+      "created_at": "2026-06-15T16:23:29Z",
+      "updated_at": "2026-06-15T16:23:29Z",
+      "title": "Artificial-Light Photography (Basic Photo 5)",
+      "authors": [
+        "Ansel Adams"
+      ],
+      "year": 1971,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Artificial-Light Photography (Basic Photo 5) -- Ansel Adams -- 1971-01-01 -- Morgan and Morgan -- b853f22efb9619b8f0a11b7c98f14ca6 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-avant-garde-photography-in-germany-1919-1939",
+      "created_at": "2026-06-15T16:23:29Z",
+      "updated_at": "2026-06-15T16:23:29Z",
+      "title": "Avant-garde photography in Germany, 1919-1939",
+      "authors": [
+        "Coke, Van Deren"
+      ],
+      "year": 1982,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Avant-garde photography in Germany, 1919-1939 -- Coke, Van Deren, 1921-2004 -- 1st American ed_, New York, New York State, 1982 -- New York _ Pantheon -- isbn13 9780394525228 -- ddca561d6c6aabe4cc35703c29a0078f --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780394525228"
+    },
+    {
+      "id": "auto-the-basic-photo-book",
+      "created_at": "2026-06-15T16:23:29Z",
+      "updated_at": "2026-06-15T16:23:29Z",
+      "title": "The basic photo book",
+      "authors": [
+        "Davis, Phil"
+      ],
+      "year": 1992,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The basic photo book -- Davis, Phil, 1921-2007 -- Dubuque, IA, Iowa, 1992 -- Dubuque, IA _ Wm_ C_ Brown Pub_ -- isbn13 9780697114808 -- 292b813bf70a855e9e58cd7ad4226ee3 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780697114808"
+    },
+    {
+      "id": "auto-basic-photo",
+      "created_at": "2026-06-15T16:28:57Z",
+      "updated_at": "2026-06-15T16:28:57Z",
+      "title": "Basic photo",
+      "authors": [
+        "Adams, Ansel, 1902-"
+      ],
+      "year": 1948,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Basic photo -- Adams, Ansel, 1902- -- [1st ed_], New York, New York State, 1948 -- New York, Morgan and Lester -- oclc 1028671504 -- 141a8f4b2d157f0d2c0aeecc51cfe269 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-camera-and-lens-the-creative-approach-studio-laboratory",
+      "created_at": "2026-06-15T16:28:57Z",
+      "updated_at": "2026-06-15T16:28:57Z",
+      "title": "Camera and lens The creative approach studio, laboratory,",
+      "authors": [
+        "Adams, Ansel"
+      ],
+      "year": 1976,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Camera and lens_ The creative approach _ studio, laboratory, -- Adams, Ansel, 1902-1984 -- Basic photo ; 1, Rev_ ed_, Boston, Massachusetts, 1976 -- isbn13 9780821207161 -- 715fcb89f3f63006ad634d61bd81fed5 --  (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780821207161"
+    },
+    {
+      "id": "auto-natural-light-photography",
+      "created_at": "2026-06-15T16:28:57Z",
+      "updated_at": "2026-06-15T16:28:57Z",
+      "title": "Natural-light photography",
+      "authors": [
+        "Ansel Adams"
+      ],
+      "year": 1952,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Natural-light photography -- Ansel Adams -- Basic photo -- no_ 4, New York, New York State, 1952 -- Morgan and Lester -- 7ee3e0ee74a8b881901c32a99055f9c4 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-negative-exposure-and-development",
+      "created_at": "2026-06-15T16:28:57Z",
+      "updated_at": "2026-06-15T16:28:57Z",
+      "title": "The negative exposure and development",
+      "authors": [
+        "Adams, Ansel"
+      ],
+      "year": 1948,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The negative _ exposure and development -- Adams, Ansel, 1902-1984 -- Basic photo -- 2, Boston, Massachusetts, 1948 -- Boston _ New York Graphic -- oclc 1036823747 -- 4ee0bb14b9f829fe2606d3741bb2583c -- Anna’s Arc.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-alternative-photographic-processes-preparation-of-digital",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Alternative Photographic Processes Preparation of Digital",
+      "authors": [
+        "Mike Ware"
+      ],
+      "year": 2019,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Alternative Photographic Processes_ Preparation of Digital -- Mike Ware -- 2019 -- 9c68ba74519cbec99ec7a8be2af8f025 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-because-i-am-human",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Because I am human!",
+      "authors": [
+        "Buscaglia, Leo F, Ferguson, Bruce, ill, Ferguson, Bruce, ill"
+      ],
+      "year": 1972,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Because I am human! -- Buscaglia, Leo F, Ferguson, Bruce, ill, Ferguson, Bruce, ill -- [Thorofare, N_J, New Jersey, 1972 -- [Thorofare, N_J_, C_B_ -- oclc 1028670462 -- 472266725f66fb7023652bccec58635f -- Anna’s A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-before-photography-painting-and-the-invention-of",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Before photography painting and the invention of",
+      "authors": [
+        "Galassi, Peter, Museum of Modern Art (New York, N_Y_)"
+      ],
+      "year": 1981,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Before photography _ painting and the invention of -- Galassi, Peter, Museum of Modern Art (New York, N_Y_) -- New York, Boston, New York State, 1981 -- isbn13 9780870702532 -- 69b98f874d235a05f5fa434c80420f31 -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780870702532"
+    },
+    {
+      "id": "auto-believing-is-seeing-observations-on-the-mysteries-of",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Believing is seeing (observations on the mysteries of",
+      "authors": [
+        "Morris, Errol"
+      ],
+      "year": 2011,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Believing is seeing _ (observations on the mysteries of -- Morris, Errol -- New York, New York State, 2011 -- New York _ Penguin Press -- isbn13 9781594203015 -- cf7b402d9028d2cf9bbed2f9950d9362 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781594203015"
+    },
+    {
+      "id": "auto-ben-shahn-s-new-york-the-photography-of-modern-times-in",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Ben Shahn's New York the photography of modern times ; [in",
+      "authors": [
+        "Shahn, Ben, 1898-1969, Kao, Deborah Martin",
+        "Katzman, Laura"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Ben Shahn's New York _ the photography of modern times ; [in -- Shahn, Ben, 1898-1969, Kao, Deborah Martin; Katzman, Laura; -- New Haven (Conn_) ; -- isbn13 9780300083156 -- fac9873310e713e9004da3fc0d08bb23 -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780300083156"
+    },
+    {
+      "id": "auto-benjamin-brecknell-turner-rural-england-through-a",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Benjamin Brecknell Turner rural England through a",
+      "authors": [
+        "Barnes, Martin, 1971- author, None, Turner, Benjamin"
+      ],
+      "year": 2001,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Benjamin Brecknell Turner _ rural England through a -- Barnes, Martin, 1971- author, None, Turner, Benjamin -- London, New York, 2001 -- London _ V & -- isbn13 9780810965836 -- 2b6e131219c3c88e7bc7149afe429f2e -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780810965836"
+    },
+    {
+      "id": "auto-berenice-abbott-changing-new-york",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "berenice abbott changing new york",
+      "authors": [
+        "Unknown"
+      ],
+      "year": 1800,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/berenice abbott_ changing new york -- Unknown -- 1800 -- a32243aca6c2d5dd64e5411948a22fd4 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-beyond-basic-photography-a-technical-manual",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Beyond basic photography a technical manual",
+      "authors": [
+        "Henry Horenstein",
+        "with photos_ by the author and drawings by"
+      ],
+      "year": 1977,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Beyond basic photography _ a technical manual -- Henry Horenstein; with photos_ by the author and drawings by -- 1st ed_, Boston, Massachusetts, 1977 -- isbn13 9780316373128 -- 1940cfa52a813a303b9c6fa178a1f000 -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780316373128"
+    },
+    {
+      "id": "auto-beyond-decorum-the-photography-of-ik-ud-exhibition",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Beyond decorum the photography of Iké Udé [exhibition",
+      "authors": [
+        "Ude, Ike, Bessire, Mark",
+        "Firstenberg, Lauri",
+        "Maine College"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Beyond decorum _ the photography of Iké Udé _ [exhibition -- Ude, Ike, Bessire, Mark; Firstenberg, Lauri; Maine College -- Updated edition, February -- isbn13 9780262522809 -- 05a4581baae98bdfa359eef8e9b1ede9 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780262522809"
+    },
+    {
+      "id": "auto-black-white-photography-the-timeless-art-of-monochrome",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Black & White Photography The timeless art of monochrome",
+      "authors": [
+        "Michael Freeman"
+      ],
+      "year": 2017,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Black & White Photography_ The timeless art of monochrome -- Michael Freeman -- 1, 2017 -- Ilex, Octopus Publishing; Hachette UK -- 260087d0deb96089bc2612b95c3f55d1 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-black-sun-the-eyes-of-four-roots-and-innovations-in",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Black sun the eyes of four roots and innovations in",
+      "authors": [
+        "Holborn, Mark, Museum of Modern Art (Oxford, England)"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Black sun _ the eyes of four _ roots and innovations in -- Holborn, Mark, Museum of Modern Art (Oxford, England); -- Aperture, no_ 102, New York, N_Y, -- isbn13 9780893811853 -- 7b174aff7b76638dd0acc9acfb497aa1 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780893811853"
+    },
+    {
+      "id": "auto-brancusi-photographer",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Brancusi photographer",
+      "authors": [
+        "Constantin Brancusi",
+        "Isabelle Monod-Fontaine",
+        "Marielle"
+      ],
+      "year": 1979,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Brancusi _ photographer -- Constantin Brancusi; Isabelle Monod-Fontaine; Marielle -- An agrinde book, American edition, New York, 1979 -- Agrinde -- isbn13 9780960106820 -- 99ced03e21780626b419539ac5f2fd71 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780960106820"
+    },
+    {
+      "id": "auto-breakthrough-100-astronomical-images-that-changed-the",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Breakthrough! 100 Astronomical Images That Changed the",
+      "authors": [
+        "Robert Gendler",
+        "R_ Jay GaBany"
+      ],
+      "year": 2015,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Breakthrough! _ 100 Astronomical Images That Changed the -- Robert Gendler; R_ Jay GaBany -- Springer Nature, Cham, 2015 -- Springer International -- isbn13 9783319209722 -- 98ccbef4429436ae98dd0a4e01a89ada -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9783319209722"
+    },
+    {
+      "id": "auto-brought-to-light-photography-and-the-invisible-1840-1900-1",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Brought to light photography and the invisible, 1840-1900",
+      "authors": [
+        "Keller, Corey",
+        "San Francisco Museum of Modern Art"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Brought to light _ photography and the invisible, 1840-1900 -- Keller, Corey; San Francisco Museum of Modern Art; -- San Francisco], New Haven -- isbn13 9780300142105 -- dbb93c03ee2dea7e3e4d4702f85d181c -- Ann (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780300142105"
+    },
+    {
+      "id": "auto-burning-with-desire-the-conception-of-photography-1",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Burning with desire the conception of photography",
+      "authors": [
+        "Batchen, Geoffrey"
+      ],
+      "year": 1997,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Burning with desire _ the conception of photography -- Batchen, Geoffrey -- Cambridge, Mass, Massachusetts, 1997 -- Cambridge, Mass_ _ The MIT Press -- isbn13 9780262024273 -- 8b0b244aedad83812cc87de9c8790e24  (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780262024273"
+    },
+    {
+      "id": "auto-digital-negatives-using-photoshop-to-create-digital",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Digital Negatives Using Photoshop To Create Digital",
+      "authors": [
+        "Brad Hinkel, Ron Reeder"
+      ],
+      "year": 2006,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Digital Negatives_ Using Photoshop To Create Digital -- Brad Hinkel, Ron Reeder -- November 14, 2006 -- FOCAL PRESS IS AN IMPRINT OF ELSEVIER -- isbn13 9780080488721 -- 986bba791e22af09761081c0bd495314 -- Anna’s A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780080488721"
+    },
+    {
+      "id": "auto-photography-beyond-technique-essays-from-f295-by",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Photography beyond technique essays from F295 by",
+      "authors": [
+        "Tom Persinger",
+        "F295 (Organization)"
+      ],
+      "year": 2014,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography beyond technique _ essays from F295 by -- Tom Persinger; F295 (Organization) -- Taylor & Francis (Unlimited), Burlington, MA, 2014 -- isbn13 9780415817561 -- 06116439ae770ba12c4fdb72b6c5ccd8 -- Anna’s .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780415817561"
+    },
+    {
+      "id": "auto-preservation101",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "Preservation101",
+      "authors": [],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Preservation101.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-the-blue-and-gray-in-black-and-white-a-history-of-civil",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "The blue and gray in black and white a history of Civil",
+      "authors": [
+        "Zeller, Bob, 1952- author"
+      ],
+      "year": 2005,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The blue and gray in black and white _ a history of Civil -- Zeller, Bob, 1952- author -- Westport, Conn, Connecticut, 2005 -- Westport, Connecticut_ -- isbn13 9780275982430 -- 1be0ede692c1f8b71e3e2ada304d1b1e -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780275982430"
+    },
+    {
+      "id": "auto-the-book-of-alternative-photographic-processes",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "The Book of Alternative Photographic Processes",
+      "authors": [
+        "Christopher James"
+      ],
+      "year": 2015,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Book of Alternative Photographic Processes -- Christopher James -- 3_ ed, Clifton Park, NY, 2015 -- Course Technology -- isbn13 9781285089317 -- 56adfbf5e9114da5563df677edcc5e9d -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781285089317"
+    },
+    {
+      "id": "auto-the-burden-of-representation-essays-on-photographies-and-1",
+      "created_at": "2026-06-25T01:04:53Z",
+      "updated_at": "2026-06-25T01:04:53Z",
+      "title": "The burden of representation essays on photographies and",
+      "authors": [
+        "John Tagg (auth_)"
+      ],
+      "year": 1988,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The burden of representation _ essays on photographies and -- John Tagg (auth_) -- Communications and culture, Basingstoke, 1988 -- Macmillan -- isbn13 9780333418239 -- 14d777ab56ba90b6d8e7665d19db49af -- Anna’s A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780333418239"
+    },
+    {
+      "id": "auto-cabaret-the-illustrated-book-and-lyrics",
+      "created_at": "2026-06-25T01:09:08Z",
+      "updated_at": "2026-06-25T01:09:08Z",
+      "title": "Cabaret the illustrated book and lyrics",
+      "authors": [
+        "Kander, John, composer, Masteroff, Joe",
+        "Ebb, Fred",
+        "Marcus"
+      ],
+      "year": 1999,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Cabaret _ the illustrated book and lyrics -- Kander, John, composer, Masteroff, Joe; Ebb, Fred; Marcus, -- 1 ed, New York, Partridge Green, 1999 -- isbn13 9781557043832 -- bd7d3627cf5e88d3be6026d7b3fcc269 -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781557043832"
+    },
+    {
+      "id": "auto-camera-a-history-of-photography-from-daguerreotype-to",
+      "created_at": "2026-06-25T01:09:08Z",
+      "updated_at": "2026-06-25T01:09:08Z",
+      "title": "Camera a history of photography from daguerreotype to",
+      "authors": [
+        "Gustavson, Todd, George Eastman House"
+      ],
+      "year": 2009,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Camera _ a history of photography from daguerreotype to -- Gustavson, Todd, George Eastman House -- New York, 2009 -- New York _ Sterling Signature -- isbn13 9781402756566 -- ed15e105b50283bb06c0ec51d30da81d -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781402756566"
+    },
+    {
+      "id": "auto-camera-indica-the-social-life-of-indian-photographs",
+      "created_at": "2026-06-25T01:09:08Z",
+      "updated_at": "2026-06-25T01:09:08Z",
+      "title": "Camera Indica The Social Life of Indian Photographs",
+      "authors": [
+        "Christopher Pinney"
+      ],
+      "year": 1997,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Camera Indica_ The Social Life of Indian Photographs -- Christopher Pinney -- Envisioning Asia, London, Eng, 1997 -- University Of Chicago Press -- isbn13 9781780231525 -- 6e9eba2fb5c3ec7913ec2602868b6676 -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781780231525"
+    },
+    {
+      "id": "auto-the-camera-as-historian-amateur-photographers-and",
+      "created_at": "2026-06-25T01:09:08Z",
+      "updated_at": "2026-06-25T01:09:08Z",
+      "title": "The Camera as Historian Amateur Photographers and",
+      "authors": [
+        "Elizabeth Edwards",
+        "Nicholas Thomas"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Camera as Historian_ Amateur Photographers and -- Elizabeth Edwards; Nicholas Thomas -- Objects_histories, Objects_histories, Durham, NC, North -- isbn13 9780822350903 -- cebaa0d29c21389465ca97dd9fbece3d -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780822350903"
+    },
+    {
+      "id": "auto-capturing-the-criminal-image-from-mug-shot-to-surveillance",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Capturing the criminal image from mug shot to surveillance",
+      "authors": [
+        "Jonathan M_ Finn"
+      ],
+      "year": 2009,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Capturing the criminal image _ from mug shot to surveillance -- Jonathan M_ Finn -- University of Minnesota Press, Minneapolis, Minn, 2009 -- isbn13 9780816650699 -- 2590759b9ea9224df61a0e254750c979 -- Anna’s Arch.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780816650699"
+    },
+    {
+      "id": "auto-celebration-with-ana-s-nin",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Celebration! with Anaïs Nin",
+      "authors": [
+        "tc_, 1972"
+      ],
+      "year": 1973,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Celebration! _ with Anaïs Nin -- tc_, 1972, 1903-1977 -- [Riverside, Conn, Connecticut, 1973 -- Magic Circle Press -- isbn13 9780913660041 -- 2f44d73a8920365640ce1c879261c30a -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780913660041"
+    },
+    {
+      "id": "auto-chile-from-within-1973-1988-seen-from-within",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Chile from Within, 1973-1988 Seen from Within",
+      "authors": [
+        "Errázuriz, Paz",
+        "Parra, Marco Antonio de la",
+        "Dorfman, Ariel"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Chile from Within, 1973-1988_ Seen from Within -- Errázuriz, Paz; Parra, Marco Antonio de la; Dorfman, Ariel; -- 1st ed_, New York, New York State, -- isbn13 9780393028171 -- a02e675bf026619b9632d1b31aee9342 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780393028171"
+    },
+    {
+      "id": "auto-chronicle-of-a-camera-the-arriflex-35-in-north-america",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Chronicle of a Camera The Arriflex 35 in North America,",
+      "authors": [
+        "Norris Pope"
+      ],
+      "year": 2013,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Chronicle of a Camera _ The Arriflex 35 in North America, -- Norris Pope -- University Press of Mississippi, Jackson, 2013 -- University Press of -- isbn13 9781496814685 -- 961d5a95a4d3b5c4d8899d5d23b23ea4 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781496814685"
+    },
+    {
+      "id": "auto-cindy-sherman-the-complete-untitled-film-stills",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Cindy Sherman the complete untitled film stills",
+      "authors": [
+        "Cindy Sherman",
+        "Peter Galassi"
+      ],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Cindy Sherman _ the complete untitled film stills -- Cindy Sherman; Peter Galassi -- New York, New York State, 2003 -- The Museum of Modern Art, New -- isbn13 9780870705076 -- 62a75d25aec7bb21984773278157d7da -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780870705076"
+    },
+    {
+      "id": "auto-civil-imagination-a-political-ontology-of-photography",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "Civil imagination a political ontology of photography",
+      "authors": [
+        "Azoulay, Ariella Aïsha",
+        "Bethlehem, Louise"
+      ],
+      "year": 2015,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Civil imagination _ a political ontology of photography -- Azoulay, Ariella Aïsha; Bethlehem, Louise -- Reprint, 2015 -- Verso Books -- isbn13 9781784783013 -- 6540c9bd4d78da93f8a0295b1336f937 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781784783013"
+    },
+    {
+      "id": "auto-the-chinese-photobook-from-the-1900s-to-the-present-the",
+      "created_at": "2026-06-25T01:23:25Z",
+      "updated_at": "2026-06-25T01:23:25Z",
+      "title": "The Chinese photobook from the 1900s to the present ; [the",
+      "authors": [
+        "compiled by Martin Parr and WassinkLundgren",
+        "texts by Gu"
+      ],
+      "year": 2015,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Chinese photobook _ from the 1900s to the present ; [the -- compiled by Martin Parr and WassinkLundgren ; texts by Gu -- 1_ ed, New York, 2015 -- isbn13 9781597112284 -- a1bc7c9aa7e7a42fa9ecfb91c8837939 -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781597112284"
+    },
+    {
+      "id": "auto-lt-the-gt-contest-of-meaning-critical-histories-of",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "&lt;The&gt; contest of meaning critical histories of",
+      "authors": [
+        "edited by Richard Bolton"
+      ],
+      "year": 1992,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/&lt;The&gt; contest of meaning critical histories of -- edited by Richard Bolton -- Reprint, US, 1992 -- MIT Press; The MIT Press -- isbn13 9780262022880 -- a5b77bcbf7059bea8d1776d1929e7c1b -- Anna’s Archive (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780262022880"
+    },
+    {
+      "id": "auto-a-sense-of-place",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "A sense of place",
+      "authors": [
+        "David Plowden",
+        "foreword by David Crosson"
+      ],
+      "year": 1988,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A sense of place -- David Plowden; foreword by David Crosson -- 1st ed_, New York, New York State, 1988 -- New York_ Published by the State Historical -- isbn13 9780393026184 -- 046bf31c0bc4f3c9c75e87d8f8e93671 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780393026184"
+    },
+    {
+      "id": "auto-affective-images-post-apartheid-documentary-perspectives",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Affective Images Post-apartheid Documentary Perspectives",
+      "authors": [
+        "Marietta Kesting"
+      ],
+      "year": 2017,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Affective Images_ Post-apartheid Documentary Perspectives -- Marietta Kesting -- Reprint, PS, 2017 -- State University of New York Press (SUNY Press) -- isbn13 9781438467849 -- a2e844e800e218e507cd9008df5382e4 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781438467849"
+    },
+    {
+      "id": "auto-classical-essays-on-photography",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Classical Essays on photography",
+      "authors": [
+        "Trachtenberg, Alan"
+      ],
+      "year": 1980,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Classical Essays on photography -- Trachtenberg, Alan -- New Haven, Conn, Connecticut, 1980 -- New Haven, Conn_ _ Leete's Island Books -- isbn13 9780918172075 -- 208b586a9664b0c744b56fd1870d36d6 -- Anna’s Arch (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780918172075"
+    },
+    {
+      "id": "auto-collecting-and-valuing-old-photographs",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Collecting and valuing old photographs",
+      "authors": [
+        "Castle, Peter"
+      ],
+      "year": 1979,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Collecting and valuing old photographs -- Castle, Peter -- 2nd rev_ ed_, London, United Kingdom, 1979 -- London _ Bell & Hyman -- isbn13 9780713511192 -- 3650d4c1f683efc7cb3cdc60ec8f8dd5 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780713511192"
+    },
+    {
+      "id": "auto-composition-in-portraiture-the-literature-of-photography",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Composition in Portraiture (The Literature of Photography",
+      "authors": [
+        "Hartmann, Sadakichi"
+      ],
+      "year": 1909,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Composition in Portraiture (The Literature of Photography -- Hartmann, Sadakichi , 1867-1944 -- The literature of photography, Repr_ of the 1909 ed, -- isbn13 9780405049149 -- 18c3c5c273ba11c3c009df6d1163d1d6 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780405049149"
+    },
+    {
+      "id": "auto-confounding-images-photography-and-portraiture-in",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Confounding Images Photography and Portraiture in",
+      "authors": [
+        "Williams, Susan S_"
+      ],
+      "year": 2016,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Confounding Images _ Photography and Portraiture in -- Williams, Susan S_ -- Reprint 2016, 1997 jan 31 -- University of Pennsylvania Press Anniversary -- isbn13 9780812233971 -- 0bdb48bdbcdf0f7ba1f22fe6db404b18 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780812233971"
+    },
+    {
+      "id": "auto-contemporary-spanish-photography-english-and-spanish",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Contemporary Spanish Photography (English and Spanish",
+      "authors": [
+        "Joan Fontcuberta",
+        "Betty Hahn",
+        "University of New Mexico Art"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Contemporary Spanish Photography (English and Spanish -- Joan Fontcuberta; Betty Hahn; University of New Mexico Art -- 1st ed_, Albuquerque, New -- isbn13 9780826309822 -- 2ee98a40125ad94736e236ef4b1d538d -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780826309822"
+    },
+    {
+      "id": "auto-contesting-images-photography-and-the-world-s-columbian-1",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Contesting images photography and the World's Columbian",
+      "authors": [
+        "Brown, Julie K_, author"
+      ],
+      "year": 1994,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Contesting images _ photography and the World's Columbian -- Brown, Julie K_, author -- First Edition, PS, 1994 -- Tucson _ University of Arizona -- isbn13 9780816513826 -- 89761b906ea25f96f873d262d6f44c0f --  (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780816513826"
+    },
+    {
+      "id": "auto-crisis-of-the-real-writings-on-photography-since-1974",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Crisis of the Real Writings on Photography Since 1974",
+      "authors": [
+        "Andy Grundberg"
+      ],
+      "year": 2005,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Crisis of the Real_ Writings on Photography Since 1974 -- Andy Grundberg -- Aperture Writers & Artists on Photography, 2, 2005 -- Aperture Foundation, -- isbn13 9780893818548 -- 150bf2c93853dab2395a6ad586eb3d56 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780893818548"
+    },
+    {
+      "id": "auto-critical-focus-photography-in-the-international-image",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Critical focus photography in the international image",
+      "authors": [
+        "Coleman, A_ D_"
+      ],
+      "year": 1995,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Critical focus _ photography in the international image -- Coleman, A_ D_ -- First Edition, PS, 1995 -- Maurer, Sarah, und Christopher Pichler_ -- isbn13 9783923922260 -- 152f5ea9e63674e862e12eff19a7c5ef -- Anna’s.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9783923922260"
+    },
+    {
+      "id": "auto-criticizing-photographs-an-introduction-to-understanding",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Criticizing photographs an introduction to understanding",
+      "authors": [
+        "Terry, 1945- Barrett"
+      ],
+      "year": 2000,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Criticizing photographs _ an introduction to understanding -- Terry, 1945- Barrett -- 3rd ed_, Mountain View, Calif, California, 2000 -- McGraw-Hill -- isbn13 9780767411868 -- 713e369058177194fb0be0614ecac261 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780767411868"
+    },
+    {
+      "id": "auto-daring-to-look-dorothea-lange-s-photographs-and-reports",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Daring to look Dorothea Lange's photographs and reports",
+      "authors": [
+        "Anne Whiston Spirn",
+        "Dorothea Lange"
+      ],
+      "year": 2008,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Daring to look _ Dorothea Lange's photographs and reports -- Anne Whiston Spirn; Dorothea Lange -- 1st Edition, First Edition, PT, 2008 -- University -- isbn13 9780226769844 -- 99ca0be56abe7d470991daa98bbea52d -- .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780226769844"
+    },
+    {
+      "id": "auto-defining-eye-women-photographers-of-the-20th-century",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Defining eye women photographers of the 20th century",
+      "authors": [
+        "Lahs-Gonzales, Olivia, Lippard, Lucy R",
+        "St_ Louis Art Museum"
+      ],
+      "year": 1513,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Defining eye _ women photographers of the 20th century _ -- Lahs-Gonzales, Olivia, Lippard, Lucy R; St_ Louis Art Museum -- Erscheinungsort nicht -- isbn13 9780891780472 -- 38b16ed1e5d091533cb6c1513c3c6889 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780891780472"
+    },
+    {
+      "id": "auto-degrees-of-guidance-essays-on-twentieth-century-american",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Degrees of guidance essays on twentieth-century American",
+      "authors": [
+        "Bunnell, Peter C_"
+      ],
+      "year": 1993,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Degrees of guidance _ essays on twentieth-century American -- Bunnell, Peter C_ -- Cambridge, New York, NY, USA, England, 1993 -- Cambridge ; New -- isbn13 9780521327510 -- 9bf5d6a0bda1b4cd4b0d8cdb63d5755c -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780521327510"
+    },
+    {
+      "id": "auto-depth-of-field-essays-on-photography-mass-media-and-lens",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Depth of field essays on photography, mass media, and lens",
+      "authors": [
+        "Coleman, A_ D_"
+      ],
+      "year": 1998,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Depth of field _ essays on photography, mass media, and lens -- Coleman, A_ D_ -- 1st ed_, Albuquerque, NM, New Mexico, 1998 -- Albuquerque, NM _ -- isbn13 9780826318152 -- 46eace9cba832a2c95e144ae7a5c14c8 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780826318152"
+    },
+    {
+      "id": "auto-photography-s-other-histories-objects-histories-1",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Photography's Other Histories (Objects Histories)",
+      "authors": [
+        "Christopher Pinney (editor)",
+        "Nicolas Peterson (editor)"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Photography's Other Histories (Objects_Histories) -- Christopher Pinney (editor); Nicolas Peterson (editor); -- Objects_histories _ critical -- isbn13 9780822331131 -- c795346d364098035eaab63fbb9011a4 -- Anna’ (1).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780822331131"
+    },
+    {
+      "id": "auto-seizing-the-light-a-history-of-photography",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Seizing the light a history of photography",
+      "authors": [
+        "Hirsch, Robert, 1949-"
+      ],
+      "year": 1999,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Seizing the light _ a history of photography -- Hirsch, Robert, 1949- -- 1 edition, October 22, 1999 -- McGraw-Hill Humanities_Social -- isbn13 9780697143617 -- 158622e3a87e16d6ec173d105be986cb -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780697143617"
+    },
+    {
+      "id": "auto-small-town-america",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Small Town America",
+      "authors": [
+        "photographs and text by David Plowden",
+        "introduction by David"
+      ],
+      "year": 1994,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Small Town America -- photographs and text by David Plowden; introduction by David -- New York, New York State, 1994 -- Harry N Abrams Inc -- isbn13 9780810938427 -- c0f0977eab390fed1c9f912ddede205a -- Anna’s Arch.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780810938427"
+    },
+    {
+      "id": "auto-the-collection-of-alfred-stieglitz-fifty-pioneers-of-modern",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The Collection of Alfred Stieglitz Fifty Pioneers of Modern",
+      "authors": [
+        "Metropolitan Museum of Art (New York, N_Y_), Naef, Weston"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Collection of Alfred Stieglitz_ Fifty Pioneers of Modern -- Metropolitan Museum of Art (New York, N_Y_), Naef, Weston -- A Studio Book, First -- isbn13 9780670670512 -- fa3360fe090dfdb68c5f75b5e58f68a2 -- Anna.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780670670512"
+    },
+    {
+      "id": "auto-the-collodion-process-and-the-ferrotype-three-accounts",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The Collodion Process And The Ferrotype Three Accounts,",
+      "authors": [
+        "Sobieszek, Robert A_, 1943- , cn, Archer, Frederick Scott_"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Collodion Process And The Ferrotype_ Three Accounts, -- Sobieszek, Robert A_, 1943- , cn, Archer, Frederick Scott_ -- Literature of photography, 3 -- isbn13 9780405049002 -- d791bba2dddd930b240a99b8a6b0a7f (3).pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780405049002"
+    },
+    {
+      "id": "auto-the-commissar-vanishes-the-falsification-of-photographs-and",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The commissar vanishes the falsification of photographs and",
+      "authors": [
+        "David King",
+        "preface by Stephen F_ Cohen",
+        "photographs from"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The commissar vanishes_ the falsification of photographs and -- David King; preface by Stephen F_ Cohen; photographs from -- 1st ed_, New York, New -- isbn13 9780805052947 -- 75f7fc7aab5584abdb88478d484eb27d -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780805052947"
+    },
+    {
+      "id": "auto-the-corporate-eye-photography-and-the-rationalization-of",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The Corporate Eye Photography and the Rationalization of",
+      "authors": [
+        "Elspeth H_ Brown"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Corporate Eye_ Photography and the Rationalization of -- Elspeth H_ Brown -- Studies in industry and society, John Hopkins pbk_ ed, -- Johns -- isbn13 9780801880995 -- 238a0b7c65ee250a10423d8181a687b6 -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780801880995"
+    },
+    {
+      "id": "auto-the-criticism-of-photography-as-art-the-photographs-of",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The Criticism of Photography As Art The Photographs of",
+      "authors": [
+        "Ward, John L"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Criticism of Photography As Art_ The Photographs of -- Ward, John L -- University of Florida monographs, monograph no_ 32, -- Gainesville _ -- isbn13 9780813003030 -- 8459b71ebe9aca50f9c6a1ac50d809ad -- Anna’s.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780813003030"
+    },
+    {
+      "id": "auto-the-cruel-radiance-photography-and-political-violence",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The Cruel Radiance Photography and Political Violence",
+      "authors": [
+        "Susie Linfield"
+      ],
+      "year": 2010,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Cruel Radiance _ Photography and Political Violence -- Susie Linfield -- First Edition, 2010 -- The University of Chicago Press -- isbn13 9780226482507 -- f8c350d33a2ca52d10baee4aad730414 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780226482507"
+    },
+    {
+      "id": "auto-the-daguerreotype-in-america",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "The daguerreotype in America",
+      "authors": [
+        "Newhall, Beaumont"
+      ],
+      "year": 1976,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The daguerreotype in America -- Newhall, Beaumont, 1908-1993 -- 3d rev_ ed_, New York, New York State, 1976 -- New York _ Dover Publications -- isbn13 9780486233222 -- d7c6f57070b9da5f0687714d45f25369 -- Anna’s Ar.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780486233222"
+    },
+    {
+      "id": "auto-tugboat-text-and-photographs",
+      "created_at": "2026-06-26T01:41:46Z",
+      "updated_at": "2026-06-26T01:41:46Z",
+      "title": "Tugboat text and photographs",
+      "authors": [
+        "by David Plowden"
+      ],
+      "year": 1976,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Tugboat _ text and photographs -- by David Plowden -- New York, New York State, 1976 -- New York_ Macmillan -- isbn13 9780027745504 -- 398d22cacffc7b9639f4fd629fa580a4 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780027745504"
+    },
+    {
+      "id": "auto-a-different-light-the-photography-of-sebasti-o-salgado",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "A Different Light The Photography of Sebastião Salgado",
+      "authors": [
+        "Parvati Nair"
+      ],
+      "year": 2011,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A Different Light _ The Photography of Sebastião Salgado -- Parvati Nair -- Duke University Press, Durham [N_C_], 2011 -- Duke University -- isbn13 9780822350316 -- ed38704d0bee13621beabfb778043e41 -- Anna’s Archi.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780822350316"
+    },
+    {
+      "id": "auto-developing-animals-wildlife-and-early-american-photography",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Developing animals wildlife and early American photography",
+      "authors": [
+        "Matthew Brower",
+        "ProQuest (Firm)"
+      ],
+      "year": 2011,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Developing animals _ wildlife and early American photography -- Matthew Brower; ProQuest (Firm) -- University of Minnesota Press, Minneapolis, 2011 -- isbn13 9780816654789 -- 6c692739fd00cee43e9c53bbb8a3be67 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780816654789"
+    },
+    {
+      "id": "auto-dialogue-with-photography",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "dialogue with photography",
+      "authors": [
+        "Unknown"
+      ],
+      "year": 1979,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/dialogue with photography -- Unknown -- 1979 -- 1aa90c7cdf37318930d56d6c48c0e5e1 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-diana-and-nikon-essays-on-photography",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Diana and Nikon Essays on Photography",
+      "authors": [
+        "Malcolm, Janet"
+      ],
+      "year": 1997,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Diana and Nikon_ Essays on Photography -- Malcolm, Janet -- 1st Aperture ed_, New York, N_Y, Massachusetts, 1997 -- New York, N_Y_ _ Aperture -- isbn13 9780893817275 -- 9f09f13c307b65e4f5468be4f2a69dd1 -- Anna’s A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780893817275"
+    },
+    {
+      "id": "auto-diane-arbus-revelations-published-in-conjunction-with-the",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Diane Arbus revelations [published in conjunction with the",
+      "authors": [
+        "Arbus, Diane, 1923-1971, San Francisco Museum of Modern Art"
+      ],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Diane Arbus _ revelations [published in conjunction with the -- Arbus, Diane, 1923-1971, San Francisco Museum of Modern Art -- 1st ed, New York, ©2003 -- isbn13 9780375506208 -- 07a72a383a9006aa511f37f7e73b7302 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780375506208"
+    },
+    {
+      "id": "auto-digital-photography-special-effects",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Digital photography special effects",
+      "authors": [
+        "Freeman, Michael, 1945-"
+      ],
+      "year": 2003,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Digital photography _ special effects -- Freeman, Michael, 1945- -- London, England, 2003 -- London _ Thames & Hudson -- isbn13 9780500542668 -- 230a88c2640e5b16a61421032b42596d -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780500542668"
+    },
+    {
+      "id": "auto-digital-photography-for-3d-imaging-and-animation",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Digital Photography for 3D Imaging and Animation",
+      "authors": [
+        "Dan Ablan"
+      ],
+      "year": 2007,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Digital Photography for 3D Imaging and Animation -- Dan Ablan -- Pap_DVD, 2007 -- Wiley Publishing, Inc -- isbn13 9780470095836 -- 7f874063e8f8d34866c8cf2603aaa63e -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780470095836"
+    },
+    {
+      "id": "auto-distinctly-american-the-photography-of-wright-morris",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Distinctly American the photography of Wright Morris ;",
+      "authors": [
+        "Trachtenberg, Alan",
+        "Morris, Wright, 1910-",
+        "Lieberman, Ralph"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Distinctly American _ the photography of Wright Morris ; -- Trachtenberg, Alan; Morris, Wright, 1910-; Lieberman, Ralph; -- London, New York, England, -- isbn13 9781858941752 -- e7fcbc27ac1dfb31fa26acca115b4498 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781858941752"
+    },
+    {
+      "id": "auto-documentary-photography",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Documentary photography",
+      "authors": [
+        "Rothstein, Arthur"
+      ],
+      "year": 1986,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Documentary photography -- Rothstein, Arthur, 1915-1985 -- Boston, London, United States, 1986 -- Boston _ Focal Press -- isbn13 9780240517544 -- a5563b11ccd05492cec86d11f9320d23 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780240517544"
+    },
+    {
+      "id": "auto-documentary-photography-reconsidered-history-theory-and",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Documentary Photography Reconsidered History, Theory and",
+      "authors": [
+        "Michelle Bogre",
+        "Bloomsbury Publishing"
+      ],
+      "year": 2020,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Documentary Photography Reconsidered _ History, Theory and -- Michelle Bogre; Bloomsbury Publishing -- 2020;2019 -- Bloomsbury Visual Arts -- isbn13 9780367717940 -- 1b1c1ef29d14ffd9008802fa4523d.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780367717940"
+    },
+    {
+      "id": "auto-dorothea-lange-a-life-beyond-limits",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange a life beyond limits",
+      "authors": [
+        "Gordon, Linda, author"
+      ],
+      "year": 2010,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange _ a life beyond limits -- Gordon, Linda, author -- London, New York, United Kingdom, 2010 -- New York ; London _ W_W_ Norton -- isbn13 9780393339055 -- 504f3b540c204e87402451391cddcf6c -- Anna’s Arc.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780393339055"
+    },
+    {
+      "id": "auto-dorothea-lange-a-visual-life",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange a visual life",
+      "authors": [
+        "Lange, Dorothea, Partridge, Elizabeth"
+      ],
+      "year": 1994,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange _ a visual life -- Lange, Dorothea, Partridge, Elizabeth -- Washington, District of Columbia, 1994 -- Washington _ Smithsonian -- isbn13 9781560983507 -- 50910d9e4cecdb0b7bc8b4ad1eba5b36 -- Anna’s A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781560983507"
+    },
+    {
+      "id": "auto-dorothea-lange-archive-of-an-artist",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange archive of an artist",
+      "authors": [
+        "Tsujimoto, Karen, Oakland Museum"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange _ archive of an artist -- Tsujimoto, Karen, Oakland Museum -- Oakland, Calif_ (1000 Oak St_, Oakland 94607-4892), -- Oakland, Calif_ -- oclc 1148953399 -- 7576aa6fc5264319aea83af9092f0f6f -- Anna’s .pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-dorothea-lange-photographer-with-a-heart",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange photographer with a heart",
+      "authors": [
+        "Wooten, Sara McIntosh"
+      ],
+      "year": 2009,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange _ photographer with a heart -- Wooten, Sara McIntosh -- Bookshop_ Level L, Bookshop, New York, New York State, 2009 -- New York _ Mondo -- isbn13 9781602019959 -- 85b74cc256f5464ea46e09aaf560218b --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781602019959"
+    },
+    {
+      "id": "auto-dorothea-lange-s-ireland-ireland",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange's Ireland Ireland",
+      "authors": [
+        "text by Gerry Mullins",
+        "essay by Daniel Dixon",
+        "photographs"
+      ],
+      "year": 1998,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange's Ireland _ Ireland -- text by Gerry Mullins; essay by Daniel Dixon; photographs -- Boulder, Colo, United States, 1998 -- Roberts -- isbn13 9781570981821 -- fc4f33876c4ee1a6bad679aa4a189dc7 -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781570981821"
+    },
+    {
+      "id": "auto-dorothea-lange-grab-a-hunk-of-lightning-her-lifetime-in",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange, grab a hunk of lightning her lifetime in",
+      "authors": [
+        "Partridge, Elizabeth"
+      ],
+      "year": 2013,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange, grab a hunk of lightning _ her lifetime in -- Partridge, Elizabeth -- Open Road Integrated Media, Inc_, San Francisco, CA, 2013 -- isbn13 9781452122168 -- a98c9f203ed45503c2a7445490b44177 -- Anna’.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781452122168"
+    },
+    {
+      "id": "auto-dorothea-lange-with-an-introductory-essay-by-george-p",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Dorothea Lange with an Introductory Essay by George P",
+      "authors": [
+        "Unknown"
+      ],
+      "year": 1800,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Dorothea Lange_ with an Introductory Essay by George P_ -- Unknown -- 1800 -- 1afb5044ff6f66d8227aaddf4c8f6f34 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-in-focus-dorothea-lange-photographs-from-the-j-paul-getty",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "In Focus Dorothea Lange Photographs from the J Paul Getty",
+      "authors": [
+        "Judith Keller",
+        "Dorothea Lange",
+        "J_ Paul Getty Museum"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/In Focus_ Dorothea Lange_ Photographs from the J_ Paul Getty -- Judith Keller; Dorothea Lange; J_ Paul Getty Museum -- OJJDP in focus, Los Angeles, -- isbn13 9780892366750 -- db74ec7478440a07ebe715a690c4cf08 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780892366750"
+    },
+    {
+      "id": "auto-picturing-modernity-highlights-from-the-photography",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "Picturing modernity highlights from the photography",
+      "authors": [
+        "San Francisco Museum of Modern Art, Nickel, Douglas R_"
+      ],
+      "year": 1998,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Picturing modernity _ highlights from the photography -- San Francisco Museum of Modern Art, Nickel, Douglas R_ -- San Francisco, California, 1998 -- isbn13 9780918471468 -- 28293ff0f391ffd1b32825d9c429a20e -- Ann.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780918471468"
+    },
+    {
+      "id": "auto-the-digital-eye-photographic-art-in-the-electronic-age",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "The digital eye photographic art in the electronic age",
+      "authors": [
+        "Wolf, Sylvia, 1957-, Henry Art Gallery"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The digital eye _ photographic art in the electronic age -- Wolf, Sylvia, 1957-, Henry Art Gallery -- Munich, Germany, New York, NY, Seattle, Germany, -- isbn13 9783791343181 -- 9c823e0a3881f19fa4c5ac963997e225 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9783791343181"
+    },
+    {
+      "id": "auto-the-dinner-party-from-creation-to-preservation",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "The dinner party from creation to preservation",
+      "authors": [
+        "Chicago, Judy, 1939-, Elizabeth A_ Sackler Center for"
+      ],
+      "year": 2007,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The dinner party _ from creation to preservation -- Chicago, Judy, 1939-, Elizabeth A_ Sackler Center for -- London, New York, England, 2007 -- London -- isbn13 9781858943701 -- 5713540a0704b899b1b895d9239aee8a --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9781858943701"
+    },
+    {
+      "id": "auto-the-disciplinary-frame-photographic-truths-and-the-capture-2",
+      "created_at": "2026-07-02T03:19:19Z",
+      "updated_at": "2026-07-02T03:19:19Z",
+      "title": "The Disciplinary Frame Photographic Truths and the Capture",
+      "authors": [
+        "John Tagg"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Disciplinary Frame_ Photographic Truths and the Capture -- John Tagg -- G - Reference, Information and Interdisciplinary Subjects, -- University -- isbn13 9780816642878 -- e2b936d1c249f6ffb69fbce046b62834 -- A.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780816642878"
+    },
+    {
+      "id": "auto-a-life-in-photography-an-exhibit-of-the-work-of-edward",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "A Life in Photography An Exhibit of the Work of Edward",
+      "authors": [
+        "Edward Steichen"
+      ],
+      "year": 1963,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/A Life in Photography_ An Exhibit of the Work of Edward -- Edward Steichen -- 1963 -- Doubleday & Company, Inc_ -- 7bbb29066d59cf4aff8a94df88eebf96 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-edward-steichen-history-of-photography",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "Edward Steichen (History of Photography)",
+      "authors": [
+        "Steichen, Edward"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Edward Steichen (History of Photography) -- Steichen, Edward, 1879-1973 -- The Aperture history of photography series ; 9, Millerton, -- Millerton, -- isbn13 9780893810061 -- 8a1f3d9cbe0830b1b3e3047f7b9c3835 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780893810061"
+    },
+    {
+      "id": "auto-edward-steichen-the-royal-photographic-society-collection",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "Edward Steichen the Royal Photographic Society Collection",
+      "authors": [
+        "Steichen, Edward, 1879-1973, Royal Photographic Society of"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Edward Steichen _ the Royal Photographic Society Collection -- Steichen, Edward, 1879-1973, Royal Photographic Society of -- Reprinted_, Milan, Italy, -- isbn13 9788881581054 -- 055fd217af2a67e56085eaebadcf9baf --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9788881581054"
+    },
+    {
+      "id": "auto-edward-weston-seventy-photographs-biography",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "Edward Weston seventy photographs biography",
+      "authors": [
+        "Maddow, Ben, 1909-1992, Weston, Edward, 1886-1958_ Edward"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Edward Weston _ seventy photographs _ biography -- Maddow, Ben, 1909-1992, Weston, Edward, 1886-1958_ Edward -- An Aperture book, 1st paperback ed, -- isbn13 9780821207383 -- f50b858210fa22fa0d4e4146f3e8cc61 -- An.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780821207383"
+    },
+    {
+      "id": "auto-power-in-the-pacific",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "power in the pacific",
+      "authors": [
+        "Edward Steichen"
+      ],
+      "year": null,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/power in the pacific -- Edward Steichen -- bcd10b84fbe8daa5db7e21914c2bf255 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
+    },
+    {
+      "id": "auto-supreme-instants-the-photographiy-of-edward-weston",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "Supreme instants the photographiy of Edward Weston",
+      "authors": [
+        "Beaumont Newhall",
+        "Edward Weston"
+      ],
+      "year": 1986,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Supreme instants _ the photographiy of Edward Weston -- Beaumont Newhall; Edward Weston -- London Thames and Hudson, 1986 -- London_ Thames and Hudson -- isbn13 9780500541227 -- f91c5fbceea40ef4de6d7f4b354a2c36 --.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9780500541227"
+    },
+    {
+      "id": "auto-the-family-of-man",
+      "created_at": "2026-07-03T01:15:48Z",
+      "updated_at": "2026-07-03T01:15:48Z",
+      "title": "The Family of Man",
+      "authors": [
+        "Edward Steichen"
+      ],
+      "year": 1955,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/The Family of Man -- Edward Steichen -- 1955 -- Museum of Modern Art -- 9cd5f7e28ae1a4716b76a07d769f3091 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
     }
   ]
 }
