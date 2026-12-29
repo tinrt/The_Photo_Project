@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "module": "galleries_publishers",
-  "updated_at": "2026-05-11T00:00:00Z",
+  "updated_at": "2026-07-22T00:00:00Z",
   "items": [
     {
       "id": "19th-century-rare-book-photograph-shop",
@@ -3333,7 +3333,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "museum", "new-england"],
+      "tags": [
+        "nonprofit",
+        "museum",
+        "new-england"
+      ],
       "notes": ""
     },
     {
@@ -3359,7 +3363,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "residency", "upstate-ny"],
+      "tags": [
+        "nonprofit",
+        "residency",
+        "upstate-ny"
+      ],
       "notes": ""
     },
     {
@@ -3387,7 +3395,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "museum", "nyc", "lower-east-side"],
+      "tags": [
+        "nonprofit",
+        "museum",
+        "nyc",
+        "lower-east-side"
+      ],
       "notes": ""
     },
     {
@@ -3412,7 +3425,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "nyc", "darkroom", "alternative-processes"],
+      "tags": [
+        "nonprofit",
+        "nyc",
+        "darkroom",
+        "alternative-processes"
+      ],
       "notes": ""
     },
     {
@@ -3439,7 +3457,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "nyc", "bronx", "documentary"],
+      "tags": [
+        "nonprofit",
+        "nyc",
+        "bronx",
+        "documentary"
+      ],
       "notes": ""
     },
     {
@@ -3464,7 +3487,10 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "west-coast"],
+      "tags": [
+        "nonprofit",
+        "west-coast"
+      ],
       "notes": ""
     },
     {
@@ -3489,7 +3515,10 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "texas"],
+      "tags": [
+        "nonprofit",
+        "texas"
+      ],
       "notes": ""
     },
     {
@@ -3514,7 +3543,10 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "new-england"],
+      "tags": [
+        "nonprofit",
+        "new-england"
+      ],
       "notes": ""
     },
     {
@@ -3539,7 +3571,10 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "northwest"],
+      "tags": [
+        "nonprofit",
+        "northwest"
+      ],
       "notes": ""
     },
     {
@@ -3566,7 +3601,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "west-coast", "darkroom", "community"],
+      "tags": [
+        "nonprofit",
+        "west-coast",
+        "darkroom",
+        "community"
+      ],
       "notes": ""
     },
     {
@@ -3592,7 +3632,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "residency", "upstate-ny", "publisher"],
+      "tags": [
+        "nonprofit",
+        "residency",
+        "upstate-ny",
+        "publisher"
+      ],
       "notes": "Publishes Contact Sheet. Artist-in-residence program is highly regarded."
     },
     {
@@ -3618,7 +3663,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["museum", "chicago", "contemporary"],
+      "tags": [
+        "museum",
+        "chicago",
+        "contemporary"
+      ],
       "notes": "Part of Columbia College Chicago."
     },
     {
@@ -3643,7 +3692,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["museum", "canada", "archives"],
+      "tags": [
+        "museum",
+        "canada",
+        "archives"
+      ],
       "notes": ""
     },
     {
@@ -3669,7 +3722,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["museum", "nyc", "flatiron", "contemporary"],
+      "tags": [
+        "museum",
+        "nyc",
+        "flatiron",
+        "contemporary"
+      ],
       "notes": "Originally from Stockholm; NYC location opened 2021."
     },
     {
@@ -3696,7 +3754,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["nonprofit", "upstate-ny", "artists-books", "education"],
+      "tags": [
+        "nonprofit",
+        "upstate-ny",
+        "artists-books",
+        "education"
+      ],
       "notes": ""
     },
     {
@@ -3723,7 +3786,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["museum", "upstate-ny", "archives", "history"],
+      "tags": [
+        "museum",
+        "upstate-ny",
+        "archives",
+        "history"
+      ],
       "notes": "World's oldest photography museum. Major archive and collection."
     },
     {
@@ -3750,7 +3818,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "noho", "photobooks"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "noho",
+        "photobooks"
+      ],
       "notes": ""
     },
     {
@@ -3777,7 +3850,13 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "chelsea", "artists-books", "zines"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "chelsea",
+        "artists-books",
+        "zines"
+      ],
       "notes": "Essential for zines, artists' books, and small press photography publications."
     },
     {
@@ -3803,7 +3882,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "lower-east-side"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "lower-east-side"
+      ],
       "notes": "Located inside the ICP Museum."
     },
     {
@@ -3828,7 +3911,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "chelsea"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "chelsea"
+      ],
       "notes": "On-site at Aperture Foundation."
     },
     {
@@ -3853,7 +3940,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "east-village"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "east-village"
+      ],
       "notes": ""
     },
     {
@@ -3878,7 +3969,12 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "east-village", "used-books"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "east-village",
+        "used-books"
+      ],
       "notes": ""
     },
     {
@@ -3902,7 +3998,10 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc"],
+      "tags": [
+        "bookstore",
+        "nyc"
+      ],
       "notes": "Multiple NYC locations. Good art and photography section."
     },
     {
@@ -3929,7 +4028,11 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "flatiron"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "flatiron"
+      ],
       "notes": ""
     },
     {
@@ -3956,8 +4059,4013 @@
       "current_show_event_id": null,
       "represented_artist_ids": [],
       "visit_log": [],
-      "tags": ["bookstore", "nyc", "queens", "moma-ps1"],
+      "tags": [
+        "bookstore",
+        "nyc",
+        "queens",
+        "moma-ps1"
+      ],
       "notes": "Located inside MoMA PS1."
+    },
+    {
+      "id": "1053-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "1053 Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1053 Main St",
+        "neighborhood": "",
+        "city": "Fleischmanns",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2773-church-street-studios",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "2773 Church Street Studios",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2773 Church St",
+        "neighborhood": "",
+        "city": "Pine Plains",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "68-prince-st-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "68 Prince St Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "68 Prince St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "all-one-one-all-aooa-farm",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "All One One All (AOOA) Farm",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "221 Craigville Rd",
+        "neighborhood": "",
+        "city": "Goshen",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "alpana-bawa",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Alpana Bawa",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "159 Canal St",
+        "neighborhood": "",
+        "city": "Ellenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ann-street-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ann Street Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "104 Ann St",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "architectural-interventions",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Architectural Interventions",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "257 State St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "army-of-frogs-studio",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Army Of Frogs Studio",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "282 Mohonk Rd",
+        "neighborhood": "",
+        "city": "High Falls",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "art-omi",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Art Omi",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1405 County Rte 22",
+        "neighborhood": "",
+        "city": "Ghent",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "art-sales-and-research",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "ART SALES & RESEARCH",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "99 Willow Ln",
+        "neighborhood": "",
+        "city": "Clinton Corners",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "art06870-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "ART06870 gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "50 Camp Ridge Rd",
+        "neighborhood": "",
+        "city": "Wallkill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "artport-kingston",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Artport Kingston",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "80 Smith Ave",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "arts-on-the-lake",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Arts on the Lake",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "640 Rte 52",
+        "neighborhood": "",
+        "city": "Kent Lakes",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "arts-society-of-kingston",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Arts Society of Kingston",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "97 Broadway",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "artsandrec-osmos-station",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Arts&Rec / OSMOS Station",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "20 Railroad Ave",
+        "neighborhood": "",
+        "city": "Stamford",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "artswestchester",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "ArtsWestchester",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "31 Mamaroneck Ave, 3rd floor",
+        "neighborhood": "",
+        "city": "White Plains",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ashley-garrett-and-brian-wood-studio",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ashley Garrett & Brian Wood Studio",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "626 County Rte 5",
+        "neighborhood": "",
+        "city": "East Chatham",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "assembly",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Assembly",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "236 Wall St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "athens-cultural-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Athens Cultural Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "24 Second St",
+        "neighborhood": "",
+        "city": "Athens",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "bau-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "BAU Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "506 Main St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "bcmt-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "BCMT GALLERY",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "79 Hurley Ave, Suite 110a",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "beattie-powers-place",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Beattie-Powers Place",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "10 Powers Pl",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "bethany-arts-community",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Bethany Arts Community",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "40 Somerstown Rd",
+        "neighborhood": "",
+        "city": "Ossining",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "bosco-s-mercantile",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Bosco's Mercantile",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "38 John St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "boscobel-house-and-gardens",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Boscobel House and Gardens",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1601 Rte 9D",
+        "neighborhood": "",
+        "city": "Garrison",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "caramoor-center-for-music-and-the-arts",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Caramoor Center for Music and the Arts",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "149 Girdle Ridge Rd",
+        "neighborhood": "",
+        "city": "Katonah",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "carolee-schneemann-foundation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Carolee Schneemann Foundation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "668 Rte 213",
+        "neighborhood": "",
+        "city": "Rosendale",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "carrie-haddad-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Carrie Haddad Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "622 Warren St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "catskill-art-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Catskill Art Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "48 Main St",
+        "neighborhood": "",
+        "city": "Livingston Manor",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "catskill-octagon-house",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Catskill Octagon House",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "21 Walnut St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "chanorth-chashama-north",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "ChaNorth (Chashama North)",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2600 Rte 199",
+        "neighborhood": "",
+        "city": "Pine Plains",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "chapel-of-sacred-mirrors",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Chapel of Sacred Mirrors",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "65 Deer Hill Rd",
+        "neighborhood": "",
+        "city": "Wappingers Falls",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "charlotte-woolf-at-foxtrot-farm-and-flowers",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Charlotte Woolf at Foxtrot Farm & Flowers",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "6854 NY-82",
+        "neighborhood": "",
+        "city": "Stanfordville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "cold-spring-ceramics",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Cold Spring Ceramics",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "165 Main St",
+        "neighborhood": "",
+        "city": "Cold Spring",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "colorwheels",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "ColorWheels",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2037 Lucas Turnpike",
+        "neighborhood": "",
+        "city": "High Falls",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "community-hinterland",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Community Hinterland",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "3107 State Rte 28",
+        "neighborhood": "",
+        "city": "Shokan",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "contra-projects",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Contra Projects",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "50 Salisbury Turnpike",
+        "neighborhood": "",
+        "city": "Rhinebeck",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "cpw",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "CPW",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "25 Dederick St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "cronin-gallery-and-trimper-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Cronin Gallery + Trimper Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "350 Libertyville Rd",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "deborah-masters-studio",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Deborah Masters Studio",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "253 Slate Hill Rd",
+        "neighborhood": "",
+        "city": "Chatham",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "delaware-valley-arts-alliance",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Delaware Valley Arts Alliance",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "37 Main St",
+        "neighborhood": "",
+        "city": "Narrowsburg",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "dia-art-foundation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Dia Art Foundation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "3 Beekman St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "distortion-society",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Distortion Society",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "155 Main St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "east-branch-nature-preserve-outdoor-sculpture-series",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "East Branch Nature Preserve-Outdoor Sculpture Series",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "669 Highway 38",
+        "neighborhood": "",
+        "city": "Arkville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "edward-hopper-house-museum-and-study-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Edward Hopper House Museum & Study Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "82 N. Broadway",
+        "neighborhood": "",
+        "city": "Nyack",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "fabhaus",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "FABHAUS",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "26 Liberty St",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "farm-and-field",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Farm & Field",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "338 Punsit Rd",
+        "neighborhood": "",
+        "city": "Chatham",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "forged-hands",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Forged Hands",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "24 Old Kaaterskill Ave",
+        "neighborhood": "",
+        "city": "Palenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "foreland",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Foreland",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "111 Water St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "frances-lehman-loeb-art-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Frances Lehman Loeb Art Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "124 Raymond Ave, Fllac, Box 703",
+        "neighborhood": "",
+        "city": "Poughkeepsie",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "freewheelin",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Freewheelin'",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2407 State Rte 66",
+        "neighborhood": "",
+        "city": "Ghent",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "friday-arts",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Friday Arts",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "57 Sheffield Rd",
+        "neighborhood": "",
+        "city": "Amenia",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "friends-of-river-hook",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Friends of River Hook",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "611 N. Midland Ave",
+        "neighborhood": "",
+        "city": "Upper Nyack",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "front-room-gallery-expanded-field",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Front Room Gallery - Expanded Field",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "446 Delaware Ave",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "frost-valley-ymca",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Frost Valley YMCA",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2000 Frost Valley Rd",
+        "neighborhood": "",
+        "city": "Claryville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "garner-arts-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "GARNER Arts Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "Building 18, Studio 5, 55 West Railroad Avenue",
+        "neighborhood": "",
+        "city": "Garnerville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "garrison-art-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Garrison Art Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "23 Garrison's Landing",
+        "neighborhood": "",
+        "city": "Garrison",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "gatherwild-ranch",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Gatherwild Ranch",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "331 Round Top Rd",
+        "neighborhood": "",
+        "city": "Germantown",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "glasshouse-project-inc",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Glasshouse Project Inc.",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "251 Springtown Rd",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "glogg-glogg",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Glogg Glogg",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "591 Zena Rd",
+        "neighborhood": "",
+        "city": "Woodstock",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "good-naked-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Good Naked Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "308 Cragsmoor Rd",
+        "neighborhood": "",
+        "city": "Pine Bush",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "goshen-green-farm",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Goshen Green Farm",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "3301-3317 Rte 207",
+        "neighborhood": "",
+        "city": "Goshen",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "hammond-museum-and-japanese-stroll-garden",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Hammond Museum & Japanese Stroll Garden",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "28 Deveau Rd",
+        "neighborhood": "",
+        "city": "North Salem",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "headstone-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Headstone Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "28 Hurley Ave",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "hessel-museum-of-art-bard-college",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Hessel Museum of Art, Bard College",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "33 Garden Rd",
+        "neighborhood": "",
+        "city": "Annandale-on-Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "howland-cultural-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Howland Cultural Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "477 Main St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "hudson-hall",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Hudson Hall",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "327 Warren St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "hudson-valley-moca",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Hudson Valley MOCA",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1701 Main St",
+        "neighborhood": "",
+        "city": "Peekskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "hudson-valley-seed-company",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Hudson Valley Seed Company",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "11 Airport Rd",
+        "neighborhood": "",
+        "city": "Accord",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "interlude-artist-residency",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Interlude Artist Residency",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "171 Old Rte 82",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "international-museum-of-dinnerware-design",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "International Museum of Dinnerware Design",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "524 Broadway",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "jack-shainman-gallery-the-school",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Jack Shainman Gallery / The School",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "25 Broad St",
+        "neighborhood": "",
+        "city": "Kinderhook",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "jacob-burns-film-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Jacob Burns Film Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "364 Manville Rd",
+        "neighborhood": "",
+        "city": "Pleasantville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "jane-st-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Jane St. Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "11 Jane St, Suite A",
+        "neighborhood": "",
+        "city": "Saugerties",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "john-cage-trust-bard-library",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "John Cage Trust / Bard Library",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1 Library Rd",
+        "neighborhood": "",
+        "city": "Annandale-on-Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "jw1301-and-1301-guest-house",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "JW1301 & 1301 Guest House",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1301 County Rte 7",
+        "neighborhood": "",
+        "city": "Ancram",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kaatsbaan-cultural-park",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Kaatsbaan Cultural Park",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "120 Broadway",
+        "neighborhood": "",
+        "city": "Tivoli",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "katonah-museum-of-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Katonah Museum of Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "134 Jay St",
+        "neighborhood": "",
+        "city": "Katonah",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kayrock-editions",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Kayrock Editions",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "87 N Chestnut St #106",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kent-fine-art-llc",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "KENT FINE ART LLC",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2854 Church St",
+        "neighborhood": "",
+        "city": "Pine Plains",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kinderhook-knitting-mill",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Kinderhook Knitting Mill",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "8 Hudson St",
+        "neighborhood": "",
+        "city": "Kinderhook",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kingsland-editions",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Kingsland Editions",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "152 West Bridge St",
+        "neighborhood": "",
+        "city": "Saugerties",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "kingsaito-art-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "KingSaito Art Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "115 7th St",
+        "neighborhood": "",
+        "city": "Verplanck",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ligenza-moore-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ligenza Moore Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "78 Trout Brook Rd",
+        "neighborhood": "",
+        "city": "Cold Spring",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "lite-brite-neon-x-queer-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Lite Brite Neon x Queer|Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "26 Downs St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "loading-invitational",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Loading... Invitational",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "60 South Front St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "loom",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "LOOM",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "27 Summit St",
+        "neighborhood": "",
+        "city": "Philmont",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "lynn-and-lorraine",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Lynn & Lorraine",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "5 Stony Kill Rd",
+        "neighborhood": "",
+        "city": "Accord",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "magazzino-italian-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Magazzino Italian Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2700 Rte 9",
+        "neighborhood": "",
+        "city": "Cold Spring",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "manitoga-the-russel-wright-design-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Manitoga / The Russel Wright Design Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "584 NY-9D",
+        "neighborhood": "",
+        "city": "Garrison",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "maria-vera-skin-care",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Maria Vera Skin Care",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "36 John St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "marly-hammer-and-jasper-richmus",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Marly Hammer + Jasper Richmus",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1300 Ulster Ave",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "material-projects-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Material Projects Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "6 Market St",
+        "neighborhood": "",
+        "city": "Ellenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "millbrook-arts-group",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Millbrook Arts Group",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "3 Friendly Ln",
+        "neighborhood": "",
+        "city": "Millbrook",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mother-in-law-s",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Mother-in-Law's",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "140 Church Ave",
+        "neighborhood": "",
+        "city": "Germantown",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "n-a-project-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "N/A Project Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "137 Martin Sweedish Rd",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "nervous-system",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Nervous System",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "3292 Rte 23a Rear",
+        "neighborhood": "",
+        "city": "Palenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "olana-state-historic-site",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Olana State Historic Site",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "5720 State Rte 9G",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "open-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Open Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2410 Hurley Mountain Rd",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ornamentation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ornamentation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "506 Warren St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "peep-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Peep Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "92 Central Ave, Ground Floor",
+        "neighborhood": "",
+        "city": "Tarrytown",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pictorial-foundation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Pictorial Foundation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "105 Ann St, Unit 1",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ps21-center-for-contemporary-performance",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "PS21 : Center for Contemporary Performance",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2980 State Rte 66",
+        "neighborhood": "",
+        "city": "Chatham",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "puf-studios-community-printmaking-studio-at-the-poughkeepsie-underwear-factory",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "PUF Studios Community Printmaking Studio at the Poughkeepsie Underwear Factory",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "8 North Cherry St",
+        "neighborhood": "",
+        "city": "Poughkeepsie",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "raphael-moser-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Raphael Moser Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "75 Bridge St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ravenwood",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "RAVENWOOD",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "579 Samsonville Rd",
+        "neighborhood": "",
+        "city": "Kerhonkson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "river-valley-arts-collective",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "River Valley Arts Collective",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "23 Big Rock Loop",
+        "neighborhood": "",
+        "city": "Katonah",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "rohmer-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Rohmer Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "84 Partition St",
+        "neighborhood": "",
+        "city": "Saugerties",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "roost-arts-hudson-valley",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Roost Arts Hudson Valley",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "122 Main St",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "rural-projects",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Rural Projects",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "650 County Rte 11",
+        "neighborhood": "",
+        "city": "Gallatin",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ruthann",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "RUTHANN",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "453 Main St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "savage-wonderground",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Savage Wonderground",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "139 Main St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "september",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "SEPTEMBER",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "4 Hudson St 3rd Fl",
+        "neighborhood": "",
+        "city": "Kinderhook",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "shadow-walls",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Shadow Walls",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "413 Silver Spur Rd",
+        "neighborhood": "",
+        "city": "West Purling",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "shaker-museum",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Shaker Museum",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "4 Depot Square",
+        "neighborhood": "",
+        "city": "Chatham",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "shigeko-kubota-video-art-foundation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Shigeko Kubota Video Art Foundation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "20 West Main St",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sky-high-farm",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Sky High Farm",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "675 Hall Hill Rd",
+        "neighborhood": "",
+        "city": "Pine Plains",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "somad-x-upstate-films",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "SoMad x Upstate Films",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "Kestrel Tavern, 21 Oneil St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sometimes-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Sometimes Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "314 Old Rte 22",
+        "neighborhood": "",
+        "city": "Wassaic",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "soon-is-now",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Soon is Now",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "8 Long Dock Rd",
+        "neighborhood": "",
+        "city": "Beacon",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "space-clover-arts",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Space Clover Arts",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1642 Rt 9J",
+        "neighborhood": "",
+        "city": "Stuyvesant",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sqrypt-atelier-inn-way-art-co-op",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Sqrypt Atelier : Inn Way Art Co-op",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "7 Liberty Square",
+        "neighborhood": "",
+        "city": "Ellenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "station",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Station",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "394 Hasbrouck Ave",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "stony-kill-studios",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Stony Kill Studios",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "681 Granite Rd",
+        "neighborhood": "",
+        "city": "Kerhonkson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "storm-king-art-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Storm King Art Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "20 Old Pleasant Hill Rd",
+        "neighborhood": "",
+        "city": "New Windsor",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "strongroom-soto",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "STRONGROOM: Soto",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "Renwick & Liberty Streets, South/East Corner",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "strongroom-young",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "STRONGROOM: Young",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "S100 Ann St",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "studio-tashtego",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Studio Tashtego",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "158 Main St",
+        "neighborhood": "",
+        "city": "Cold Spring",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sunfair",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Sunfair",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "210 Cold Spring Rd",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "t-space-steven-myron-holl-foundation",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "T' Space | Steven Myron Holl Foundation",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "60 Round Lake Rd",
+        "neighborhood": "",
+        "city": "Rhinebeck",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "tanja-grunert-gallery",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Tanja Grunert Gallery",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "21 Prospect Ave",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "tannersville-works",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Tannersville Works",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "6041 Main St",
+        "neighborhood": "",
+        "city": "Tannersville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ten-barn-farm",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ten Barn Farm",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1142 Country Rte 22",
+        "neighborhood": "",
+        "city": "Ghent",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-108",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The 108",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "108 Main St",
+        "neighborhood": "",
+        "city": "Narrowsburg",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-barn-on-berme",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Barn on Berme",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1250 Berme Rd",
+        "neighborhood": "",
+        "city": "Kerhonkson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-campus-upstate",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Campus Upstate",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "341 NY-217",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-capa-space",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Capa Space",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2467 Quaker Church Rd",
+        "neighborhood": "",
+        "city": "Yorktown",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-church-in-staatsburg",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Church in Staatsburg",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "5 Market St",
+        "neighborhood": "",
+        "city": "Staatsburg",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-department-of-things",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Department of Things",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "115 Abeel St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-dorsky-museum-of-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Dorsky Museum of Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1 Hawk Drive",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-gallery-at-citiot",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Gallery at Citiot",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "404 Main St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-gallery-at-yellow-studio",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Gallery at Yellow Studio",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "792 Rte 35",
+        "neighborhood": "",
+        "city": "Cross River",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-hudson-hangar-x-gray-nivas",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Hudson Hangar x Gray Nivas",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1819 Berme Rd",
+        "neighborhood": "",
+        "city": "Kerhonkson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-pal-collaborative",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Pal Collaborative",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "18 Old Kaaterskill Ave",
+        "neighborhood": "",
+        "city": "Palenville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-pocantico-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Pocantico Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "200 Lake Rd",
+        "neighborhood": "",
+        "city": "Tarrytown",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-post-office",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Post Office",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "158 W. Main St",
+        "neighborhood": "",
+        "city": "Port Ewen",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-re-institute",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Re Institute",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "1395 Boston Corners Rd",
+        "neighborhood": "",
+        "city": "Millerton",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "the-sphinx-x-basilica-hudson",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "The Sphinx x Basilica Hudson",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "110 Front St",
+        "neighborhood": "",
+        "city": "Hudson",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "thomas-cole-national-historic-site",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Thomas Cole National Historic Site",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "218 Spring St",
+        "neighborhood": "",
+        "city": "Catskill",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "transart-gallery-at-107",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "TRANSART/Gallery @ 107",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "107 Henry St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "uaw-hq",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "UAW HQ",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "236 Wall St, Rm 103",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ugly-mud-studio",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Ugly Mud Studio",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2407 Rte 66",
+        "neighborhood": "",
+        "city": "Ghent",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "unison-arts",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Unison Arts",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "9 Paradies Ln",
+        "neighborhood": "",
+        "city": "New Paltz",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "utopia",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "UTOPIA",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "35 North Front St",
+        "neighborhood": "",
+        "city": "Kingston",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "vallis-school-art-center",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Vallis / School Art Center",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2392 Co Route 8",
+        "neighborhood": "",
+        "city": "Elizaville",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "vantage-points-ads-warehouse",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Vantage Points ADS WAREHOUSE",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "105 Ann Street",
+        "neighborhood": "",
+        "city": "Newburgh",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "villa-isis",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Villa Isis",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "618 Plutarch Rd",
+        "neighborhood": "",
+        "city": "Highland",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "wassaic-project",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Wassaic Project",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "37 Furnace Bank Rd",
+        "neighborhood": "",
+        "city": "Wassaic",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "woodstock-artists-association-and-museum",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Woodstock Artists Association & Museum",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "28 Tinker St",
+        "neighborhood": "",
+        "city": "Woodstock",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "woodstock-school-of-art",
+      "created_at": "2026-07-22T00:00:00Z",
+      "updated_at": "2026-07-22T00:00:00Z",
+      "name": "Woodstock School of Art",
+      "type": "gallery",
+      "source": "Hudson Valley art map",
+      "location": {
+        "address": "2470 Rte 212",
+        "neighborhood": "",
+        "city": "Woodstock",
+        "state": "NY",
+        "country": "USA"
+      },
+      "focus_areas": [],
+      "url": "",
+      "hours": "",
+      "current_show_event_id": null,
+      "represented_artist_ids": [],
+      "visit_log": [],
+      "tags": [
+        "hudson-valley"
+      ],
+      "notes": ""
     }
   ]
 }

@@ -4483,6 +4483,43 @@
       ],
       "auto_imported": true,
       "isbn": ""
+    },
+    {
+      "id": "auto-iranian-photography-now",
+      "created_at": "2026-12-29T22:46:20Z",
+      "updated_at": "2026-12-29T22:46:20Z",
+      "title": "Iranian Photography Now",
+      "authors": [
+        "Rose Issa",
+        "Peter Stepan"
+      ],
+      "year": 2008,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Iranian Photography Now -- Rose Issa; Peter Stepan -- Ostfildern, Germany, ©2008 -- Hatje Cantz Publishers -- isbn13 9783775722575 -- b8adaee3dc0fcb701998e81e2c2889c9 -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": "9783775722575"
+    },
+    {
+      "id": "auto-women-s-agency-and-ontology-in-nineteenth-century-iranian",
+      "created_at": "2026-12-29T22:46:20Z",
+      "updated_at": "2026-12-29T22:46:20Z",
+      "title": "Women’s Agency and Ontology in Nineteenth-Century Iranian",
+      "authors": [
+        "Scheiwiller, Staci Gem"
+      ],
+      "year": 2025,
+      "type": "pdf",
+      "reading_status": "unread",
+      "pdf_path": "pdfs/Women’s Agency and Ontology in Nineteenth-Century Iranian -- Scheiwiller, Staci Gem -- 2025 -- Routledge -- b305adca36659c03ebbdc67a17a4c9bd -- Anna’s Archive.pdf",
+      "tags": [
+        "uncatalogued"
+      ],
+      "auto_imported": true,
+      "isbn": ""
     }
   ]
 }
